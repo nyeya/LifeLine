@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emergency Contacts - Quick access to police, ambulance, fire service">
+    <title>Emergency Contacts - LifeLine</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/mobile-native.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🆘</span>
+                <span class="brand-text">LifeLine</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="emergency.html" class="nav-link active">Emergency Contacts</a></li>
+                <li><a href="nearby.html" class="nav-link">Nearby Services</a></li>
+                <li><a href="guides.html" class="nav-link">First Aid</a></li>
+                <li><a href="disaster.html" class="nav-link">Disaster Prep</a></li>
+                <li><a href="saved.html" class="nav-link">Saved</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="settings.html" class="nav-link">Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title gradient-text">Emergency Contacts</h1>
+                <p class="page-description">Quick access to essential emergency services in Ghana</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="search-bar glass-card">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="searchInput" placeholder="Search contacts..." class="search-input">
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="addContactBtn">
+                        <span>➕</span> Add Custom Contact
+                    </button>
+                </div>
+
+                <div class="contacts-grid" id="contactsGrid">
+                    <!-- Contacts will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add Contact Modal -->
+    <div class="modal" id="addContactModal">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h2 class="modal-title">Add Custom Contact</h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName" class="form-label">Contact Name</label>
+                        <input type="text" id="contactName" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactPhone" class="form-label">Phone Number</label>
+                        <input type="tel" id="contactPhone" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactCategory" class="form-label">Category</label>
+                        <select id="contactCategory" class="form-input">
+                            <option value="emergency">Emergency</option>
+                            <option value="medical">Medical</option>
+                            <option value="utility">Utility</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactDescription" class="form-label">Description (Optional)</label>
+                        <textarea id="contactDescription" class="form-input" rows="3"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Contact</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">🆘</span>
+                    <span class="brand-text">LifeLine</span>
+                </div>
+                <p class="footer-text">Built with ❤️ for communities in need</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/data-loader.js"></script>
+    <script src="js/emergency.js"></script>
+</body>
+</html>

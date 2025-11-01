@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your saved guides and custom notes">
+    <title>Saved Guides - LifeLine</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/mobile-native.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🆘</span>
+                <span class="brand-text">LifeLine</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
+                <li><a href="nearby.html" class="nav-link">Nearby Services</a></li>
+                <li><a href="guides.html" class="nav-link">First Aid</a></li>
+                <li><a href="disaster.html" class="nav-link">Disaster Prep</a></li>
+                <li><a href="saved.html" class="nav-link active">Saved</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="settings.html" class="nav-link">Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title gradient-text">Saved Guides & Notes</h1>
+                <p class="page-description">Quick access to your bookmarked content</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="addNoteBtn">
+                        <span>📝</span> Add Note
+                    </button>
+                    <button class="btn btn-secondary" id="clearAllBtn">
+                        <span>🗑️</span> Clear All
+                    </button>
+                </div>
+
+                <div class="saved-content" id="savedContent">
+                    <!-- Saved items will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add Note Modal -->
+    <div class="modal" id="addNoteModal">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h2 class="modal-title">Add Custom Note</h2>
+                <button class="modal-close" id="closeNoteModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="noteForm">
+                    <div class="form-group">
+                        <label for="noteTitle" class="form-label">Note Title</label>
+                        <input type="text" id="noteTitle" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="noteContent" class="form-label">Note Content</label>
+                        <textarea id="noteContent" class="form-input" rows="6" required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancelNoteBtn">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Note</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">🆘</span>
+                    <span class="brand-text">LifeLine</span>
+                </div>
+                <p class="footer-text">Built with ❤️ for communities in need</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/saved.js"></script>
+</body>
+</html>

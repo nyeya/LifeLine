@@ -1,0 +1,308 @@
+[
+    {
+        "id": "flood",
+        "title": "Flood Safety",
+        "icon": "🌊",
+        "sections": [
+            {
+                "title": "Before a Flood",
+                "content": [
+                    "Know your area's flood risk and evacuation routes",
+                    "Prepare an emergency kit with water, food, medicine, and important documents",
+                    "Keep important documents in waterproof containers",
+                    "Install check valves in plumbing to prevent backflow",
+                    "Consider flood insurance for your property",
+                    "Create a family communication plan",
+                    "Identify safe places to go if evacuation is necessary"
+                ]
+            },
+            {
+                "title": "During a Flood",
+                "content": [
+                    "Move immediately to higher ground if flooding occurs",
+                    "Never walk, swim, or drive through flood waters (15cm can knock you down, 60cm can sweep away vehicles)",
+                    "Stay away from bridges over fast-moving water",
+                    "If trapped in a building, go to the highest level but not into a closed attic",
+                    "Listen to emergency broadcasts for updates",
+                    "Turn off utilities if instructed to do so",
+                    "Do not touch electrical equipment if wet or standing in water"
+                ]
+            },
+            {
+                "title": "After a Flood",
+                "content": [
+                    "Return home only when authorities say it is safe",
+                    "Avoid floodwater as it may be contaminated",
+                    "Document property damage with photos for insurance",
+                    "Clean and disinfect everything that got wet",
+                    "Watch for animals, especially snakes",
+                    "Be aware of areas where floodwaters have receded (roads may be weakened)",
+                    "Throw away food that has come in contact with floodwater"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "fire",
+        "title": "Fire Outbreak Response",
+        "icon": "🔥",
+        "sections": [
+            {
+                "title": "Fire Prevention",
+                "content": [
+                    "Install smoke alarms on every level of your home and test monthly",
+                    "Keep fire extinguishers accessible and know how to use them",
+                    "Never leave cooking unattended",
+                    "Keep flammable materials away from heat sources",
+                    "Do not overload electrical outlets",
+                    "Store matches and lighters out of children's reach",
+                    "Have chimneys and heating systems inspected annually"
+                ]
+            },
+            {
+                "title": "If Fire Breaks Out",
+                "content": [
+                    "Alert everyone immediately by shouting \"Fire!\"",
+                    "Call Fire Service (192) as soon as possible",
+                    "Get out fast - do not stop to collect belongings",
+                    "Feel doors before opening (if hot, use another exit)",
+                    "Crawl low under smoke to avoid inhaling toxic fumes",
+                    "Close doors behind you to slow fire spread",
+                    "Once out, stay out - never go back inside",
+                    "Meet at your designated family meeting point"
+                ]
+            },
+            {
+                "title": "If Trapped",
+                "content": [
+                    "Close all doors between you and the fire",
+                    "Seal cracks around doors with cloth or tape",
+                    "Call 192 and tell them your exact location",
+                    "Signal for help at a window with a light-colored cloth",
+                    "If possible, open windows slightly at top and bottom",
+                    "Stay low to the floor where air is clearer",
+                    "Do not break windows unless absolutely necessary"
+                ]
+            },
+            {
+                "title": "Stop, Drop, and Roll",
+                "content": [
+                    "If your clothes catch fire, do not run",
+                    "STOP immediately where you are",
+                    "DROP to the ground and cover your face",
+                    "ROLL over and over to smother the flames",
+                    "Cool burns with water and seek medical help"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "gas-leak",
+        "title": "Gas Leak Procedures",
+        "icon": "⚠️",
+        "sections": [
+            {
+                "title": "Recognizing a Gas Leak",
+                "content": [
+                    "Smell of rotten eggs or sulfur (added to natural gas)",
+                    "Hissing or whistling sound near gas lines",
+                    "Dead or dying vegetation over pipeline areas",
+                    "Bubbles in standing water",
+                    "Dust or white cloud near a pipeline",
+                    "Physical symptoms: dizziness, nausea, headaches, fatigue"
+                ]
+            },
+            {
+                "title": "Immediate Actions",
+                "content": [
+                    "Do not turn on/off any lights or electrical devices",
+                    "Do not use phones inside the building",
+                    "Do not light matches or create any spark",
+                    "Leave the building immediately",
+                    "Leave doors and windows open as you exit",
+                    "Do not start vehicles if parked in garage",
+                    "Move to a safe distance (at least 100 meters away)"
+                ]
+            },
+            {
+                "title": "After Evacuating",
+                "content": [
+                    "Call emergency services (192 or 191) from a safe location",
+                    "Call your gas company emergency line",
+                    "Warn neighbors and keep others away",
+                    "Do not return until authorities say it is safe",
+                    "Have gas company check all appliances before use",
+                    "Ventilate the building thoroughly before re-entering"
+                ]
+            },
+            {
+                "title": "Prevention Tips",
+                "content": [
+                    "Have gas appliances inspected annually by professionals",
+                    "Install carbon monoxide detectors",
+                    "Know where your gas shut-off valve is located",
+                    "Learn how to turn off gas supply in emergency",
+                    "Keep gas appliances well-maintained",
+                    "Ensure proper ventilation when using gas appliances"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "electrical",
+        "title": "Electrical Hazard Safety",
+        "icon": "⚡",
+        "sections": [
+            {
+                "title": "Electrical Fire Safety",
+                "content": [
+                    "Never use water on electrical fires",
+                    "Use a Class C fire extinguisher for electrical fires",
+                    "Turn off power at the breaker if safe to do so",
+                    "Unplug the device if you can do so safely",
+                    "Call Fire Service (192) immediately",
+                    "Evacuate if fire spreads or you cannot control it",
+                    "Do not touch anyone in contact with electrical source"
+                ]
+            },
+            {
+                "title": "Power Outage Response",
+                "content": [
+                    "Turn off and unplug all sensitive electronic equipment",
+                    "Leave one light on to know when power returns",
+                    "Keep refrigerator and freezer doors closed",
+                    "Use flashlights instead of candles when possible",
+                    "Never use generators indoors or in enclosed spaces",
+                    "Report outage to ECG (0302611611)",
+                    "Check on elderly neighbors who may need assistance"
+                ]
+            },
+            {
+                "title": "Downed Power Lines",
+                "content": [
+                    "Always assume downed lines are live and dangerous",
+                    "Stay at least 10 meters away from downed lines",
+                    "Do not touch anything in contact with power lines",
+                    "Do not drive over downed power lines",
+                    "Call ECG emergency (0302611611) immediately",
+                    "Warn others to stay away",
+                    "If in a vehicle touching a line, stay inside unless fire risk"
+                ]
+            },
+            {
+                "title": "Electrical Shock Response",
+                "content": [
+                    "Do not touch the person if still in contact with electricity",
+                    "Turn off power source if possible",
+                    "Call emergency services (193) immediately",
+                    "Use a non-conductive object to separate person from source",
+                    "Check for breathing and pulse once safe",
+                    "Begin CPR if needed and you are trained",
+                    "Treat for shock and burns while waiting for help"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "earthquake",
+        "title": "Earthquake Safety",
+        "icon": "🏚️",
+        "sections": [
+            {
+                "title": "Before an Earthquake",
+                "content": [
+                    "Secure heavy furniture and appliances to walls",
+                    "Store heavy items on lower shelves",
+                    "Identify safe spots in each room (under sturdy tables, against interior walls)",
+                    "Practice \"Drop, Cover, and Hold On\" drills",
+                    "Prepare emergency supplies and first aid kit",
+                    "Know how to turn off gas, water, and electricity",
+                    "Make a family emergency communication plan"
+                ]
+            },
+            {
+                "title": "During an Earthquake",
+                "content": [
+                    "DROP to hands and knees immediately",
+                    "COVER your head and neck under sturdy furniture",
+                    "HOLD ON until shaking stops",
+                    "If no shelter nearby, cover head and neck with arms",
+                    "Stay away from windows, mirrors, and heavy objects",
+                    "If in bed, stay there and cover head with pillow",
+                    "If outdoors, move away from buildings, trees, and power lines",
+                    "If driving, pull over safely and stay in vehicle"
+                ]
+            },
+            {
+                "title": "After an Earthquake",
+                "content": [
+                    "Check yourself and others for injuries",
+                    "Be prepared for aftershocks",
+                    "Inspect home for damage before entering",
+                    "Turn off utilities if damage is suspected",
+                    "Clean up hazardous materials immediately",
+                    "Listen to emergency broadcasts for information",
+                    "Stay out of damaged buildings",
+                    "Help neighbors who may need assistance"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "disease-outbreak",
+        "title": "Disease Outbreak Preparedness",
+        "icon": "🦠",
+        "sections": [
+            {
+                "title": "Prevention Measures",
+                "content": [
+                    "Wash hands frequently with soap and water for 20 seconds",
+                    "Use hand sanitizer when soap is not available",
+                    "Avoid touching face, especially eyes, nose, and mouth",
+                    "Practice social distancing during outbreaks",
+                    "Wear face masks as recommended by health authorities",
+                    "Cover coughs and sneezes with elbow or tissue",
+                    "Stay home when sick",
+                    "Keep vaccinations up to date"
+                ]
+            },
+            {
+                "title": "Home Preparedness",
+                "content": [
+                    "Stock up on essential supplies (2-week supply)",
+                    "Keep prescription medications filled",
+                    "Store non-perishable food and water",
+                    "Have thermometer and basic medical supplies",
+                    "Keep cleaning and disinfection supplies",
+                    "Maintain list of emergency contacts",
+                    "Know your local health department contact information"
+                ]
+            },
+            {
+                "title": "If You Get Sick",
+                "content": [
+                    "Stay home except to get medical care",
+                    "Separate yourself from other household members",
+                    "Monitor your symptoms",
+                    "Call ahead before visiting doctor or hospital",
+                    "Wear a face mask when around others",
+                    "Cover coughs and sneezes",
+                    "Clean and disinfect frequently touched surfaces daily",
+                    "Avoid sharing personal items"
+                ]
+            },
+            {
+                "title": "Community Response",
+                "content": [
+                    "Follow guidance from Ghana Health Service",
+                    "Stay informed through reliable sources",
+                    "Help vulnerable neighbors while maintaining safety",
+                    "Support local healthcare workers",
+                    "Do not spread misinformation",
+                    "Participate in contact tracing if requested",
+                    "Follow quarantine and isolation guidelines"
+                ]
+            }
+        ]
+    }
+]

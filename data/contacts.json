@@ -1,0 +1,122 @@
+[
+    {
+        "id": "police",
+        "name": "Ghana Police Service",
+        "phone": "191",
+        "category": "emergency",
+        "description": "National emergency police hotline",
+        "custom": false
+    },
+    {
+        "id": "ambulance",
+        "name": "National Ambulance Service",
+        "phone": "193",
+        "category": "medical",
+        "description": "Emergency medical services and ambulance",
+        "custom": false
+    },
+    {
+        "id": "fire",
+        "name": "Ghana National Fire Service",
+        "phone": "192",
+        "category": "emergency",
+        "description": "Fire emergencies and rescue services",
+        "custom": false
+    },
+    {
+        "id": "ecg",
+        "name": "ECG Emergency",
+        "phone": "0302611611",
+        "category": "utility",
+        "description": "Electricity Company of Ghana emergency line",
+        "custom": false
+    },
+    {
+        "id": "gwcl",
+        "name": "Ghana Water Company",
+        "phone": "0302228460",
+        "category": "utility",
+        "description": "Water supply emergencies",
+        "custom": false
+    },
+    {
+        "id": "korle-bu",
+        "name": "Korle Bu Teaching Hospital",
+        "phone": "0302674191",
+        "category": "medical",
+        "description": "Major teaching hospital in Accra",
+        "custom": false
+    },
+    {
+        "id": "ridge",
+        "name": "Ridge Hospital",
+        "phone": "0302776124",
+        "category": "medical",
+        "description": "Emergency medical care in Accra",
+        "custom": false
+    },
+    {
+        "id": "37-military",
+        "name": "37 Military Hospital",
+        "phone": "0302777397",
+        "category": "medical",
+        "description": "Military hospital with emergency services",
+        "custom": false
+    },
+    {
+        "id": "poison-center",
+        "name": "National Poison Center",
+        "phone": "0302665167",
+        "category": "medical",
+        "description": "Poison control and toxicology information",
+        "custom": false
+    },
+    {
+        "id": "disaster-management",
+        "name": "NADMO Emergency",
+        "phone": "0302228908",
+        "category": "emergency",
+        "description": "National Disaster Management Organization",
+        "custom": false
+    },
+    {
+        "id": "child-helpline",
+        "name": "Child Helpline",
+        "phone": "0800100100",
+        "category": "support",
+        "description": "24/7 support for children in distress",
+        "custom": false
+    },
+    {
+        "id": "domestic-violence",
+        "name": "Domestic Violence Hotline",
+        "phone": "0302521527",
+        "category": "support",
+        "description": "Support for domestic violence victims",
+        "custom": false
+    },
+    {
+        "id": "mental-health",
+        "name": "Mental Health Helpline",
+        "phone": "0244348336",
+        "category": "support",
+        "description": "Mental health crisis support",
+        "custom": false
+    },
+    {
+        "id": "tamale-teaching",
+        "name": "Tamale Teaching Hospital",
+        "phone": "0372022545",
+        "category": "medical",
+        "description": "Major teaching hospital in Northern Region",
+        "custom": false
+    },
+    {
+        "id": "komfo-anokye",
+        "name": "Komfo Anokye Teaching Hospital",
+        "phone": "0322022301",
+        "category": "medical",
+        "description": "Major teaching hospital in Kumasi",
+        "custom": false
+    }
+]

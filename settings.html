@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customize your LifeLine experience">
+    <title>Settings - LifeLine</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/mobile-native.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🆘</span>
+                <span class="brand-text">LifeLine</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
+                <li><a href="nearby.html" class="nav-link">Nearby Services</a></li>
+                <li><a href="guides.html" class="nav-link">First Aid</a></li>
+                <li><a href="disaster.html" class="nav-link">Disaster Prep</a></li>
+                <li><a href="saved.html" class="nav-link">Saved</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="settings.html" class="nav-link active">Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title gradient-text">Settings</h1>
+                <p class="page-description">Customize your LifeLine experience</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="settings-grid">
+                    <div class="settings-card glass-card">
+                        <h2 class="settings-title">Appearance</h2>
+                        
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Dark Mode</span>
+                                <span class="setting-description">Toggle dark theme</span>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="darkModeToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Color Theme</span>
+                                <span class="setting-description">Choose your preferred color scheme</span>
+                            </div>
+                            <select id="themeSelect" class="setting-select">
+                                <option value="blue">Ocean Blue</option>
+                                <option value="emerald">Emerald Green</option>
+                                <option value="violet">Violet Purple</option>
+                                <option value="rose">Rose Pink</option>
+                            </select>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Font Size</span>
+                                <span class="setting-description">Adjust text size for better readability</span>
+                            </div>
+                            <div class="font-size-controls">
+                                <button class="btn-icon" id="decreaseFontBtn">A-</button>
+                                <span class="font-size-value" id="fontSizeValue">Medium</span>
+                                <button class="btn-icon" id="increaseFontBtn">A+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-card glass-card">
+                        <h2 class="settings-title">Accessibility</h2>
+                        
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Reduce Motion</span>
+                                <span class="setting-description">Minimize animations and transitions</span>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="reduceMotionToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">High Contrast</span>
+                                <span class="setting-description">Increase contrast for better visibility</span>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="highContrastToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Text-to-Speech</span>
+                                <span class="setting-description">Enable voice reading for guides</span>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="ttsToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-card glass-card">
+                        <h2 class="settings-title">Data & Storage</h2>
+                        
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Storage Used</span>
+                                <span class="setting-description" id="storageInfo">Calculating...</span>
+                            </div>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Clear Cache</span>
+                                <span class="setting-description">Remove temporary files</span>
+                            </div>
+                            <button class="btn btn-secondary" id="clearCacheBtn">Clear</button>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <span class="setting-label">Reset All Data</span>
+                                <span class="setting-description">Delete all saved contacts and notes</span>
+                            </div>
+                            <button class="btn btn-danger" id="resetDataBtn">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="settings-card glass-card">
+                        <h2 class="settings-title">About App</h2>
+                        
+                        <div class="app-info">
+                            <div class="info-item">
+                                <span class="info-label">Version</span>
+                                <span class="info-value">1.0.0</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Last Updated</span>
+                                <span class="info-value">November 2025</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Developer</span>
+                                <span class="info-value">Muhammad Kamaldeen</span>
+                            </div>
+                        </div>
+
+                        <div class="app-actions">
+                            <a href="about.html" class="btn btn-primary">About Developer</a>
+                            <a href="https://github.com/nyeya" target="_blank" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">🆘</span>
+                    <span class="brand-text">LifeLine</span>
+                </div>
+                <p class="footer-text">Built with ❤️ for communities in need</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
+    <script>
+        // Settings page specific functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const settings = StorageManager.getSettings();
+            
+            // Initialize all settings controls
+            document.getElementById('darkModeToggle').checked = settings.darkMode;
+            document.getElementById('themeSelect').value = settings.theme;
+            document.getElementById('reduceMotionToggle').checked = settings.reduceMotion;
+            document.getElementById('highContrastToggle').checked = settings.highContrast;
+            document.getElementById('ttsToggle').checked = settings.textToSpeech;
+            
+            // Update font size display
+            const fontSizes = ['Small', 'Medium', 'Large', 'Extra Large'];
+            document.getElementById('fontSizeValue').textContent = fontSizes[settings.fontSize];
+            
+            // Calculate storage usage
+            const storageSize = new Blob([JSON.stringify(localStorage)]).size;
+            document.getElementById('storageInfo').textContent = `${(storageSize / 1024).toFixed(2)} KB used`;
+            
+            // Clear cache button
+            document.getElementById('clearCacheBtn').addEventListener('click', () => {
+                if (confirm('Clear cached data? This will not delete your saved contacts or notes.')) {
+                    if ('caches' in window) {
+                        caches.keys().then(names => {
+                            names.forEach(name => caches.delete(name));
+                        });
+                    }
+                    alert('Cache cleared successfully!');
+                }
+            });
+            
+            // Reset data button
+            document.getElementById('resetDataBtn').addEventListener('click', () => {
+                if (confirm('Are you sure? This will delete all your custom contacts, saved guides, and notes. This action cannot be undone.')) {
+                    if (confirm('Final confirmation: Delete all data?')) {
+                        localStorage.clear();
+                        alert('All data has been reset. The page will now reload.');
+                        window.location.reload();
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

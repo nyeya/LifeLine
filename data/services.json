@@ -1,0 +1,164 @@
+[
+    {
+        "id": "tamale-teaching",
+        "name": "Tamale Teaching Hospital",
+        "type": "hospital",
+        "address": "Hospital Road, Tamale",
+        "lat": 9.4034,
+        "lng": -0.8424,
+        "phone": "0372022545"
+    },
+    {
+        "id": "tamale-west",
+        "name": "Tamale West Hospital",
+        "type": "hospital",
+        "address": "Changli, Tamale",
+        "lat": 9.3847,
+        "lng": -0.8680,
+        "phone": "0372095555"
+    },
+    {
+        "id": "tamale-central",
+        "name": "Tamale Central Hospital",
+        "type": "hospital",
+        "address": "Central Tamale",
+        "lat": 9.4075,
+        "lng": -0.8395,
+        "phone": "0372022222"
+    },
+    {
+        "id": "tamale-police-hq",
+        "name": "Tamale Police Headquarters",
+        "type": "police",
+        "address": "Bolgatanga Road, Tamale",
+        "lat": 9.4008,
+        "lng": -0.8393,
+        "phone": "0372022222"
+    },
+    {
+        "id": "tamale-police-central",
+        "name": "Central Police Station",
+        "type": "police",
+        "address": "Central Tamale",
+        "lat": 9.4100,
+        "lng": -0.8400,
+        "phone": "0372022333"
+    },
+    {
+        "id": "ernest-chemist-tamale",
+        "name": "Ernest Chemist",
+        "type": "pharmacy",
+        "address": "Hospital Road, Tamale",
+        "lat": 9.4025,
+        "lng": -0.8410,
+        "phone": "0372027777"
+    },
+    {
+        "id": "medipharm-tamale",
+        "name": "Medipharm",
+        "type": "pharmacy",
+        "address": "Bolgatanga Road, Tamale",
+        "lat": 9.4050,
+        "lng": -0.8380,
+        "phone": "0372028888"
+    },
+    {
+        "id": "korle-bu",
+        "name": "Korle Bu Teaching Hospital",
+        "type": "hospital",
+        "address": "Guggisberg Avenue, Accra",
+        "lat": 5.5401,
+        "lng": -0.2260,
+        "phone": "0302674191"
+    },
+    {
+        "id": "ridge-hospital",
+        "name": "Ridge Hospital",
+        "type": "hospital",
+        "address": "Castle Road, Ridge, Accra",
+        "lat": 5.5679,
+        "lng": -0.1969,
+        "phone": "0302776124"
+    },
+    {
+        "id": "37-military",
+        "name": "37 Military Hospital",
+        "type": "hospital",
+        "address": "Liberation Road, Accra",
+        "lat": 5.5892,
+        "lng": -0.1800,
+        "phone": "0302777397"
+    },
+    {
+        "id": "accra-police-hq",
+        "name": "Ghana Police Headquarters",
+        "type": "police",
+        "address": "Ring Road Central, Accra",
+        "lat": 5.5600,
+        "lng": -0.2057,
+        "phone": "0302773906"
+    },
+    {
+        "id": "cantonment-police",
+        "name": "Cantonment Police Station",
+        "type": "police",
+        "address": "Cantonments, Accra",
+        "lat": 5.5850,
+        "lng": -0.1750,
+        "phone": "0302776791"
+    },
+    {
+        "id": "ernest-chemist-osu",
+        "name": "Ernest Chemist - Osu",
+        "type": "pharmacy",
+        "address": "Oxford Street, Osu",
+        "lat": 5.5600,
+        "lng": -0.1800,
+        "phone": "0302777888"
+    },
+    {
+        "id": "medipharm-accra",
+        "name": "Medipharm - Accra Mall",
+        "type": "pharmacy",
+        "address": "Accra Mall, Tetteh Quarshie",
+        "lat": 5.6500,
+        "lng": -0.1700,
+        "phone": "0302817777"
+    },
+    {
+        "id": "komfo-anokye",
+        "name": "Komfo Anokye Teaching Hospital",
+        "type": "hospital",
+        "address": "Bantama, Kumasi",
+        "lat": 6.6885,
+        "lng": -1.6244,
+        "phone": "0322022301"
+    },
+    {
+        "id": "kumasi-south",
+        "name": "Kumasi South Hospital",
+        "type": "hospital",
+        "address": "Atonsu, Kumasi",
+        "lat": 6.6500,
+        "lng": -1.6300,
+        "phone": "0322024444"
+    },
+    {
+        "id": "kumasi-police-hq",
+        "name": "Ashanti Regional Police HQ",
+        "type": "police",
+        "address": "Kejetia, Kumasi",
+        "lat": 6.6954,
+        "lng": -1.6250,
+        "phone": "0322022222"
+    },
+    {
+        "id": "ernest-chemist-kumasi",
+        "name": "Ernest Chemist - Adum",
+        "type": "pharmacy",
+        "address": "Adum, Kumasi",
+        "lat": 6.6950,
+        "lng": -1.6200,
+        "phone": "0322025555"
+    }
+]

@@ -1,0 +1,28 @@
+This folder should contain the following icon files for the PWA:
+
+Required Icons:
+- icon-72.png (72x72 pixels)
+- icon-96.png (96x96 pixels)
+- icon-128.png (128x128 pixels)
+- icon-144.png (144x144 pixels)
+- icon-152.png (152x152 pixels)
+- icon-192.png (192x192 pixels)
+- icon-384.png (384x384 pixels)
+- icon-512.png (512x512 pixels)
+
+You can create these icons using:
+1. Online tools like favicon.io or realfavicongenerator.net
+2. Design software like Figma, Adobe Illustrator, or Canva
+3. Use the emergency symbol (🆘) or a medical cross as the icon design
+
+Recommended icon design:
+- Use the LifeLine brand colors (blue/purple gradient)
+- Include a recognizable emergency symbol
+- Ensure good contrast for visibility
+- Make it simple and clear at small sizes
+
+For screenshots (optional but recommended):
+- screenshot1.png (540x720 pixels) - Homepage view
+- screenshot2.png (540x720 pixels) - Emergency contacts or guides view
+
+These will enhance the PWA installation experience.

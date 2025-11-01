@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find nearby emergency services using your location">
+    <title>Nearby Services - LifeLine</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/mobile-native.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🆘</span>
+                <span class="brand-text">LifeLine</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
+                <li><a href="nearby.html" class="nav-link active">Nearby Services</a></li>
+                <li><a href="guides.html" class="nav-link">First Aid</a></li>
+                <li><a href="disaster.html" class="nav-link">Disaster Prep</a></li>
+                <li><a href="saved.html" class="nav-link">Saved</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="settings.html" class="nav-link">Settings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title gradient-text">Nearby Services</h1>
+                <p class="page-description">Find emergency services near your location</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="location-status glass-card" id="locationStatus">
+                    <span class="status-icon">📍</span>
+                    <span class="status-text">Click "Find My Location" to discover nearby services</span>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="findLocationBtn">
+                        <span>📍</span> Find My Location
+                    </button>
+                </div>
+
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All Services</button>
+                    <button class="filter-tab" data-filter="hospital">🏥 Hospitals</button>
+                    <button class="filter-tab" data-filter="police">👮 Police</button>
+                    <button class="filter-tab" data-filter="pharmacy">💊 Pharmacies</button>
+                </div>
+
+                <div class="services-list" id="servicesList">
+                    <div class="empty-state">
+                        <div class="empty-icon">📍</div>
+                        <h3 class="empty-title">Location Required</h3>
+                        <p class="empty-description">Enable location access to find nearby emergency services</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">🆘</span>
+                    <span class="brand-text">LifeLine</span>
+                </div>
+                <p class="footer-text">Built with ❤️ for communities in need</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/data-loader.js"></script>
+    <script src="js/geo.js"></script>
+</body>
+</html>
