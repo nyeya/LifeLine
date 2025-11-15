@@ -1,122 +1,326 @@
 [
-    {
-        "id": "police",
-        "name": "Ghana Police Service",
-        "phone": "191",
-        "category": "emergency",
-        "description": "National emergency police hotline",
-        "custom": false
-    },
-    {
-        "id": "ambulance",
-        "name": "National Ambulance Service",
-        "phone": "193",
-        "category": "medical",
-        "description": "Emergency medical services and ambulance",
-        "custom": false
-    },
-    {
-        "id": "fire",
-        "name": "Ghana National Fire Service",
-        "phone": "192",
-        "category": "emergency",
-        "description": "Fire emergencies and rescue services",
-        "custom": false
-    },
-    {
-        "id": "ecg",
-        "name": "ECG Emergency",
-        "phone": "0302611611",
-        "category": "utility",
-        "description": "Electricity Company of Ghana emergency line",
-        "custom": false
-    },
-    {
-        "id": "gwcl",
-        "name": "Ghana Water Company",
-        "phone": "0302228460",
-        "category": "utility",
-        "description": "Water supply emergencies",
-        "custom": false
-    },
-    {
-        "id": "korle-bu",
-        "name": "Korle Bu Teaching Hospital",
-        "phone": "0302674191",
-        "category": "medical",
-        "description": "Major teaching hospital in Accra",
-        "custom": false
-    },
-    {
-        "id": "ridge",
-        "name": "Ridge Hospital",
-        "phone": "0302776124",
-        "category": "medical",
-        "description": "Emergency medical care in Accra",
-        "custom": false
-    },
-    {
-        "id": "37-military",
-        "name": "37 Military Hospital",
-        "phone": "0302777397",
-        "category": "medical",
-        "description": "Military hospital with emergency services",
-        "custom": false
-    },
-    {
-        "id": "poison-center",
-        "name": "National Poison Center",
-        "phone": "0302665167",
-        "category": "medical",
-        "description": "Poison control and toxicology information",
-        "custom": false
-    },
-    {
-        "id": "disaster-management",
-        "name": "NADMO Emergency",
-        "phone": "0302228908",
-        "category": "emergency",
-        "description": "National Disaster Management Organization",
-        "custom": false
-    },
-    {
-        "id": "child-helpline",
-        "name": "Child Helpline",
-        "phone": "0800100100",
-        "category": "support",
-        "description": "24/7 support for children in distress",
-        "custom": false
-    },
-    {
-        "id": "domestic-violence",
-        "name": "Domestic Violence Hotline",
-        "phone": "0302521527",
-        "category": "support",
-        "description": "Support for domestic violence victims",
-        "custom": false
-    },
-    {
-        "id": "mental-health",
-        "name": "Mental Health Helpline",
-        "phone": "0244348336",
-        "category": "support",
-        "description": "Mental health crisis support",
-        "custom": false
-    },
-    {
-        "id": "tamale-teaching",
-        "name": "Tamale Teaching Hospital",
-        "phone": "0372022545",
-        "category": "medical",
-        "description": "Major teaching hospital in Northern Region",
-        "custom": false
-    },
-    {
-        "id": "komfo-anokye",
-        "name": "Komfo Anokye Teaching Hospital",
-        "phone": "0322022301",
-        "category": "medical",
-        "description": "Major teaching hospital in Kumasi",
-        "custom": false
-    }
+  {
+    "id": "gh_unified_112",
+    "name": "Ghana Unified Emergency Dispatch",
+    "phone": "112",
+    "category": "emergency",
+    "region": "national",
+    "description": "24/7 Toll-Free National Hotline for Police, Fire, and Ambulance dispatch nationwide across all networks.",
+    "custom": false
+  },
+  {
+    "id": "gh_ambulance_193",
+    "name": "National Ambulance Service (NAS)",
+    "phone": "193",
+    "category": "emergency",
+    "region": "national",
+    "description": "Direct dispatch for medical evacuation, road traffic trauma, and critical patient transfer.",
+    "custom": false
+  },
+  {
+    "id": "gh_fire_192",
+    "name": "Ghana National Fire Service (GNFS)",
+    "phone": "192",
+    "category": "emergency",
+    "region": "national",
+    "description": "Rescue operations, building and market fires, vehicle extrication, and hazardous material spills.",
+    "custom": false
+  },
+  {
+    "id": "gh_police_191",
+    "name": "Ghana Police Service Emergency Hotline",
+    "phone": "191",
+    "category": "police",
+    "region": "national",
+    "description": "Toll-free emergency crime reporting, rapid security response, and highway robbery intervention.",
+    "custom": false
+  },
+  {
+    "id": "gh_police_18555",
+    "name": "Police Shortcode Line (MTN / Telecel)",
+    "phone": "18555",
+    "category": "police",
+    "region": "national",
+    "description": "Direct auxiliary toll-free police contact for mobile users.",
+    "custom": false
+  },
+  {
+    "id": "gh_dovvsu",
+    "name": "DOVVSU - Domestic Violence & Victim Support",
+    "phone": "0551000900",
+    "category": "support",
+    "region": "national",
+    "description": "Protection, legal support, and immediate intervention for domestic abuse, assault, and child welfare.",
+    "custom": false
+  },
+  {
+    "id": "gh_nadmo",
+    "name": "NADMO National Disaster Operations",
+    "phone": "0302964884",
+    "category": "emergency",
+    "region": "national",
+    "description": "Disaster rescue coordination, Bagre Dam spillage relief, flood evacuation, and crisis shelters.",
+    "custom": false
+  },
+  {
+    "id": "gh_poison_control",
+    "name": "Ghana National Poison Information Center",
+    "phone": "0302665167",
+    "category": "medical",
+    "region": "national",
+    "description": "Toxicology specialists for snake/scorpion venom, chemical exposure, pesticide, and drug overdoses.",
+    "custom": false
+  },
+  {
+    "id": "gh_mental_health",
+    "name": "Ghana Mental Health Authority Helpline",
+    "phone": "0200009997",
+    "category": "support",
+    "region": "national",
+    "description": "24/7 confidential psychosocial counseling, suicide prevention, and emotional crisis intervention.",
+    "custom": false
+  },
+  {
+    "id": "gh_child_helpline",
+    "name": "Child Helpline Ghana",
+    "phone": "0800100100",
+    "category": "support",
+    "region": "national",
+    "description": "Toll-free dedicated support for child protection, trafficking, exploitation, and youth in crisis.",
+    "custom": false
+  },
+  {
+    "id": "gh_red_cross",
+    "name": "Ghana Red Cross Society HQ",
+    "phone": "0302662298",
+    "category": "support",
+    "region": "national",
+    "description": "Community first aid response, disaster relief teams, and emergency blood donation coordination.",
+    "custom": false
+  },
+  {
+    "id": "gh_ecg_emergency",
+    "name": "Electricity Company of Ghana (ECG) Emergency",
+    "phone": "0302611611",
+    "category": "utility",
+    "region": "national",
+    "description": "Report downed high-voltage power cables, transformer explosions, power outages, and electrical sparks.",
+    "custom": false
+  },
+  {
+    "id": "gh_gwcl_emergency",
+    "name": "Ghana Water Company (GWCL) Crisis Line",
+    "phone": "080040000",
+    "category": "utility",
+    "region": "national",
+    "description": "Report major pipeline bursts, contamination alerts, and urgent hydrant supply requests.",
+    "custom": false
+  },
+  {
+    "id": "tth_tamale",
+    "name": "Tamale Teaching Hospital (TTH) Accident & Emergency",
+    "phone": "0591854221",
+    "category": "medical",
+    "region": "northern",
+    "description": "Major tertiary referral center and 24/7 trauma directorate for Northern, North East & Savanna regions.",
+    "custom": false
+  },
+  {
+    "id": "tamale_west_hospital",
+    "name": "Tamale West Hospital Emergency",
+    "phone": "0372022545",
+    "category": "medical",
+    "region": "northern",
+    "description": "District hospital emergency admission and maternal-child care, Hospital Road, Tamale.",
+    "custom": false
+  },
+  {
+    "id": "police_northern_tamale",
+    "name": "Northern Regional Police Command (Tamale)",
+    "phone": "0372022889",
+    "category": "police",
+    "region": "northern",
+    "description": "Regional police operations center and strike force headquarters, Tamale.",
+    "custom": false
+  },
+  {
+    "id": "fire_northern_tamale",
+    "name": "Northern Region Fire Service Control Room",
+    "phone": "0595171008",
+    "category": "emergency",
+    "region": "northern",
+    "description": "Regional fire headquarters control room for Tamale, Sagnarigu, and northern districts.",
+    "custom": false
+  },
+  {
+    "id": "korlebu_accra",
+    "name": "Korle Bu Teaching Hospital (Accident & Emergency)",
+    "phone": "0302739510",
+    "category": "medical",
+    "region": "greater-accra",
+    "description": "Premier national referral hospital, intensive care, burn unit, and trauma directorate, Guggisberg Ave, Accra.",
+    "custom": false
+  },
+  {
+    "id": "ridge_hospital_accra",
+    "name": "Greater Accra Regional Hospital (Ridge)",
+    "phone": "0302428460",
+    "category": "medical",
+    "region": "greater-accra",
+    "description": "24/7 modern ultra-equipped trauma and emergency medical center, Castle Road, Adabraka, Accra.",
+    "custom": false
+  },
+  {
+    "id": "military_37_accra",
+    "name": "37 Military Hospital Trauma Directorate",
+    "phone": "0302767691",
+    "category": "medical",
+    "region": "greater-accra",
+    "description": "Armed forces medical center, designated national disaster response hospital, Liberation Road, Accra.",
+    "custom": false
+  },
+  {
+    "id": "ugmc_legon",
+    "name": "University of Ghana Medical Centre (UGMC)",
+    "phone": "0302550840",
+    "category": "medical",
+    "region": "greater-accra",
+    "description": "Quaternary medical facility, advanced cardiovascular, neurosurgical, and intensive care, Legon, Accra.",
+    "custom": false
+  },
+  {
+    "id": "police_accra_command",
+    "name": "Greater Accra Regional Police Operations",
+    "phone": "0302662441",
+    "category": "police",
+    "region": "greater-accra",
+    "description": "Regional police commissioner's operations desk and central CID, Accra.",
+    "custom": false
+  },
+  {
+    "id": "kath_kumasi",
+    "name": "Komfo Anokye Teaching Hospital (KATH) A&E",
+    "phone": "0556490029",
+    "category": "medical",
+    "region": "ashanti",
+    "description": "Major referral hospital and 24/7 accident & emergency trauma center for Middle & Northern Ghana, Kumasi.",
+    "custom": false
+  },
+  {
+    "id": "kumasi_south_hospital",
+    "name": "Kumasi South Regional Hospital",
+    "phone": "0322024000",
+    "category": "medical",
+    "region": "ashanti",
+    "description": "24/7 secondary emergency hospital, surgery, and intensive care, Atonsu Agogo, Kumasi.",
+    "custom": false
+  },
+  {
+    "id": "police_ashanti_kumasi",
+    "name": "Ashanti Regional Police Information Room",
+    "phone": "0322022323",
+    "category": "police",
+    "region": "ashanti",
+    "description": "Ashanti regional police command dispatch room and anti-robbery response unit, Kumasi.",
+    "custom": false
+  },
+  {
+    "id": "fire_ashanti_kumasi",
+    "name": "Ashanti Regional Fire Service Control",
+    "phone": "0322022221",
+    "category": "emergency",
+    "region": "ashanti",
+    "description": "Central fire dispatch for Kumasi Metropolis, Kejetia Market, and surrounding Ashanti districts.",
+    "custom": false
+  },
+  {
+    "id": "ccth_cape_coast",
+    "name": "Cape Coast Teaching Hospital (CCTH)",
+    "phone": "0554776225",
+    "category": "medical",
+    "region": "central",
+    "description": "Tertiary referral center and 24/7 accident & emergency department, Interbeton, Cape Coast.",
+    "custom": false
+  },
+  {
+    "id": "police_central_capecoast",
+    "name": "Central Regional Police Command",
+    "phone": "0332132401",
+    "category": "police",
+    "region": "central",
+    "description": "Central region police headquarters and highway patrol division, Cape Coast.",
+    "custom": false
+  },
+  {
+    "id": "effia_nkwanta_hospital",
+    "name": "Effia Nkwanta Regional Hospital",
+    "phone": "0312022700",
+    "category": "medical",
+    "region": "western",
+    "description": "Major referral hospital and emergency surgical trauma center for Western Region, Sekondi-Takoradi.",
+    "custom": false
+  },
+  {
+    "id": "police_western_takoradi",
+    "name": "Western Regional Police Command",
+    "phone": "0312046121",
+    "category": "police",
+    "region": "western",
+    "description": "Western region police operations and harbor security division, Sekondi-Takoradi.",
+    "custom": false
+  },
+  {
+    "id": "hth_ho",
+    "name": "Ho Teaching Hospital (HTH) Emergency Dept",
+    "phone": "0208515689",
+    "category": "medical",
+    "region": "volta",
+    "description": "24/7 tertiary emergency hospital, pediatric intensive care, and trauma service, Ho, Volta Region.",
+    "custom": false
+  },
+  {
+    "id": "police_volta_ho",
+    "name": "Volta Regional Police Command",
+    "phone": "0362026322",
+    "category": "police",
+    "region": "volta",
+    "description": "Regional police operations center and border patrol coordination, Ho.",
+    "custom": false
+  },
+  {
+    "id": "eastern_regional_hospital",
+    "name": "Eastern Regional Hospital (Koforidua)",
+    "phone": "0342023021",
+    "category": "medical",
+    "region": "eastern",
+    "description": "Major referral and accident emergency hospital for Eastern Region, Hospital Road, Koforidua.",
+    "custom": false
+  },
+  {
+    "id": "sunyani_teaching_hospital",
+    "name": "Sunyani Teaching Hospital (STH)",
+    "phone": "0352095600",
+    "category": "medical",
+    "region": "bono",
+    "description": "24/7 regional referral hospital and emergency surgical center for Bono & Ahafo regions, Sunyani.",
+    "custom": false
+  },
+  {
+    "id": "bolgatanga_regional_hospital",
+    "name": "Bolgatanga Regional Hospital",
+    "phone": "0382022461",
+    "category": "medical",
+    "region": "upper-east",
+    "description": "Upper East regional referral hospital, emergency trauma and snakebite anti-venom center, Bolgatanga.",
+    "custom": false
+  },
+  {
+    "id": "upper_west_regional_hospital",
+    "name": "Upper West Regional Hospital (Wa)",
+    "phone": "0594742193",
+    "category": "medical",
+    "region": "upper-west",
+    "description": "Modern ultra-equipped regional emergency referral hospital, Wa.",
+    "custom": false
+  }
 ]
