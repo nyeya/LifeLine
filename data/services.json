@@ -1,164 +1,312 @@
 [
-    {
-        "id": "tamale-teaching",
-        "name": "Tamale Teaching Hospital",
-        "type": "hospital",
-        "address": "Hospital Road, Tamale",
-        "lat": 9.4034,
-        "lng": -0.8424,
-        "phone": "0372022545"
-    },
-    {
-        "id": "tamale-west",
-        "name": "Tamale West Hospital",
-        "type": "hospital",
-        "address": "Changli, Tamale",
-        "lat": 9.3847,
-        "lng": -0.8680,
-        "phone": "0372095555"
-    },
-    {
-        "id": "tamale-central",
-        "name": "Tamale Central Hospital",
-        "type": "hospital",
-        "address": "Central Tamale",
-        "lat": 9.4075,
-        "lng": -0.8395,
-        "phone": "0372022222"
-    },
-    {
-        "id": "tamale-police-hq",
-        "name": "Tamale Police Headquarters",
-        "type": "police",
-        "address": "Bolgatanga Road, Tamale",
-        "lat": 9.4008,
-        "lng": -0.8393,
-        "phone": "0372022222"
-    },
-    {
-        "id": "tamale-police-central",
-        "name": "Central Police Station",
-        "type": "police",
-        "address": "Central Tamale",
-        "lat": 9.4100,
-        "lng": -0.8400,
-        "phone": "0372022333"
-    },
-    {
-        "id": "ernest-chemist-tamale",
-        "name": "Ernest Chemist",
-        "type": "pharmacy",
-        "address": "Hospital Road, Tamale",
-        "lat": 9.4025,
-        "lng": -0.8410,
-        "phone": "0372027777"
-    },
-    {
-        "id": "medipharm-tamale",
-        "name": "Medipharm",
-        "type": "pharmacy",
-        "address": "Bolgatanga Road, Tamale",
-        "lat": 9.4050,
-        "lng": -0.8380,
-        "phone": "0372028888"
-    },
-    {
-        "id": "korle-bu",
-        "name": "Korle Bu Teaching Hospital",
-        "type": "hospital",
-        "address": "Guggisberg Avenue, Accra",
-        "lat": 5.5401,
-        "lng": -0.2260,
-        "phone": "0302674191"
-    },
-    {
-        "id": "ridge-hospital",
-        "name": "Ridge Hospital",
-        "type": "hospital",
-        "address": "Castle Road, Ridge, Accra",
-        "lat": 5.5679,
-        "lng": -0.1969,
-        "phone": "0302776124"
-    },
-    {
-        "id": "37-military",
-        "name": "37 Military Hospital",
-        "type": "hospital",
-        "address": "Liberation Road, Accra",
-        "lat": 5.5892,
-        "lng": -0.1800,
-        "phone": "0302777397"
-    },
-    {
-        "id": "accra-police-hq",
-        "name": "Ghana Police Headquarters",
-        "type": "police",
-        "address": "Ring Road Central, Accra",
-        "lat": 5.5600,
-        "lng": -0.2057,
-        "phone": "0302773906"
-    },
-    {
-        "id": "cantonment-police",
-        "name": "Cantonment Police Station",
-        "type": "police",
-        "address": "Cantonments, Accra",
-        "lat": 5.5850,
-        "lng": -0.1750,
-        "phone": "0302776791"
-    },
-    {
-        "id": "ernest-chemist-osu",
-        "name": "Ernest Chemist - Osu",
-        "type": "pharmacy",
-        "address": "Oxford Street, Osu",
-        "lat": 5.5600,
-        "lng": -0.1800,
-        "phone": "0302777888"
-    },
-    {
-        "id": "medipharm-accra",
-        "name": "Medipharm - Accra Mall",
-        "type": "pharmacy",
-        "address": "Accra Mall, Tetteh Quarshie",
-        "lat": 5.6500,
-        "lng": -0.1700,
-        "phone": "0302817777"
-    },
-    {
-        "id": "komfo-anokye",
-        "name": "Komfo Anokye Teaching Hospital",
-        "type": "hospital",
-        "address": "Bantama, Kumasi",
-        "lat": 6.6885,
-        "lng": -1.6244,
-        "phone": "0322022301"
-    },
-    {
-        "id": "kumasi-south",
-        "name": "Kumasi South Hospital",
-        "type": "hospital",
-        "address": "Atonsu, Kumasi",
-        "lat": 6.6500,
-        "lng": -1.6300,
-        "phone": "0322024444"
-    },
-    {
-        "id": "kumasi-police-hq",
-        "name": "Ashanti Regional Police HQ",
-        "type": "police",
-        "address": "Kejetia, Kumasi",
-        "lat": 6.6954,
-        "lng": -1.6250,
-        "phone": "0322022222"
-    },
-    {
-        "id": "ernest-chemist-kumasi",
-        "name": "Ernest Chemist - Adum",
-        "type": "pharmacy",
-        "address": "Adum, Kumasi",
-        "lat": 6.6950,
-        "lng": -1.6200,
-        "phone": "0322025555"
-    }
+  {
+    "id": "tth_facility",
+    "name": "Tamale Teaching Hospital (TTH)",
+    "type": "hospital",
+    "region": "northern",
+    "address": "Hospital Road, Tamale, Northern Region",
+    "lat": 9.4034,
+    "lng": -0.8424,
+    "phone": "0591854221"
+  },
+  {
+    "id": "tamale_west_facility",
+    "name": "Tamale West Hospital",
+    "type": "hospital",
+    "region": "northern",
+    "address": "Tamale Metro, Northern Region",
+    "lat": 9.4121,
+    "lng": -0.8562,
+    "phone": "0372022545"
+  },
+  {
+    "id": "police_tamale_hq",
+    "name": "Northern Regional Police Headquarters",
+    "type": "police",
+    "region": "northern",
+    "address": "Regional Police Barracks, Tamale",
+    "lat": 9.4075,
+    "lng": -0.8398,
+    "phone": "0372022889"
+  },
+  {
+    "id": "pharmacy_tamale_medipharm",
+    "name": "Medipharm 24/7 Pharmacy (Tamale)",
+    "type": "pharmacy",
+    "region": "northern",
+    "address": "Hospital Road near TTH Gate, Tamale",
+    "lat": 9.4042,
+    "lng": -0.8415,
+    "phone": "0244897722"
+  },
+  {
+    "id": "pharmacy_tamale_central",
+    "name": "24/7 Pharmacy Obarsi",
+    "type": "pharmacy",
+    "region": "northern",
+    "address": "Central High Street, Tamale",
+    "lat": 9.4019,
+    "lng": -0.8451,
+    "phone": "0242226555"
+  },
+  {
+    "id": "korle_bu_facility",
+    "name": "Korle Bu Teaching Hospital (Trauma Center)",
+    "type": "hospital",
+    "region": "greater-accra",
+    "address": "Guggisberg Avenue, Korle Bu, Accra",
+    "lat": 5.5385,
+    "lng": -0.2282,
+    "phone": "0302739510"
+  },
+  {
+    "id": "ridge_facility",
+    "name": "Greater Accra Regional Hospital (Ridge)",
+    "type": "hospital",
+    "region": "greater-accra",
+    "address": "Castle Road, Adabraka, Accra",
+    "lat": 5.5600,
+    "lng": -0.2017,
+    "phone": "0302428460"
+  },
+  {
+    "id": "military_37_facility",
+    "name": "37 Military Hospital",
+    "type": "hospital",
+    "region": "greater-accra",
+    "address": "Liberation Road, 37 Area, Accra",
+    "lat": 5.5891,
+    "lng": -0.1834,
+    "phone": "0302767691"
+  },
+  {
+    "id": "ugmc_facility",
+    "name": "University of Ghana Medical Centre (UGMC)",
+    "type": "hospital",
+    "region": "greater-accra",
+    "address": "UG Medical Enclave, Legon Bypass, Accra",
+    "lat": 5.6508,
+    "lng": -0.1963,
+    "phone": "0302550840"
+  },
+  {
+    "id": "police_accra_hq",
+    "name": "Ghana Police National Headquarters",
+    "type": "police",
+    "region": "greater-accra",
+    "address": "Ring Road East, Cantonments, Accra",
+    "lat": 5.5724,
+    "lng": -0.1872,
+    "phone": "0302773906"
+  },
+  {
+    "id": "police_accra_central",
+    "name": "Accra Central Police Station",
+    "type": "police",
+    "region": "greater-accra",
+    "address": "Barnes Road, Central Business District, Accra",
+    "lat": 5.5492,
+    "lng": -0.2078,
+    "phone": "0302662441"
+  },
+  {
+    "id": "pharmacy_topup_accra",
+    "name": "Top-Up Pharmacy 24/7 (Accra / Tema)",
+    "type": "pharmacy",
+    "region": "greater-accra",
+    "address": "Community 1 & Spintex Road Branches, Accra-Tema",
+    "lat": 5.6321,
+    "lng": -0.0124,
+    "phone": "0242226555"
+  },
+  {
+    "id": "pharmacy_panacea_accra",
+    "name": "Panacea 24/7 Pharmacy (North Kaneshie)",
+    "type": "pharmacy",
+    "region": "greater-accra",
+    "address": "North Kaneshie / Westland High Street, Accra",
+    "lat": 5.5812,
+    "lng": -0.2341,
+    "phone": "0302230496"
+  },
+  {
+    "id": "pharmacy_carepoint_accra",
+    "name": "CarePoint Pharmacy 24/7 (Cantonments)",
+    "type": "pharmacy",
+    "region": "greater-accra",
+    "address": "Cantonments Road, Osu, Accra",
+    "lat": 5.5562,
+    "lng": -0.1843,
+    "phone": "0302774080"
+  },
+  {
+    "id": "kath_facility",
+    "name": "Komfo Anokye Teaching Hospital (KATH)",
+    "type": "hospital",
+    "region": "ashanti",
+    "address": "Bantama Road, Kumasi, Ashanti Region",
+    "lat": 6.6961,
+    "lng": -1.6306,
+    "phone": "0556490029"
+  },
+  {
+    "id": "kumasi_south_facility",
+    "name": "Kumasi South Regional Hospital",
+    "type": "hospital",
+    "region": "ashanti",
+    "address": "Atonsu Agogo, Kumasi",
+    "lat": 6.6578,
+    "lng": -1.5912,
+    "phone": "0322024000"
+  },
+  {
+    "id": "police_kumasi_central",
+    "name": "Ashanti Regional Police Command (Kumasi Central)",
+    "type": "police",
+    "region": "ashanti",
+    "address": "Harper Road, Adum, Kumasi",
+    "lat": 6.6908,
+    "lng": -1.6241,
+    "phone": "0322022323"
+  },
+  {
+    "id": "pharmacy_western_kumasi",
+    "name": "Western Pharmacy 24/7 (Bantama)",
+    "type": "pharmacy",
+    "region": "ashanti",
+    "address": "Komfo Anokye Roundabout, Bantama High St, Kumasi",
+    "lat": 6.6972,
+    "lng": -1.6318,
+    "phone": "0322034242"
+  },
+  {
+    "id": "pharmacy_ernest_kumasi",
+    "name": "Ernest Chemists 24/7 Emergency Outlet",
+    "type": "pharmacy",
+    "region": "ashanti",
+    "address": "Adum Commercial Street, Kumasi",
+    "lat": 6.6914,
+    "lng": -1.6235,
+    "phone": "0322034242"
+  },
+  {
+    "id": "ccth_facility",
+    "name": "Cape Coast Teaching Hospital (CCTH)",
+    "type": "hospital",
+    "region": "central",
+    "address": "Interbeton Road, Cape Coast, Central Region",
+    "lat": 5.1294,
+    "lng": -1.2825,
+    "phone": "0554776225"
+  },
+  {
+    "id": "police_cape_coast",
+    "name": "Central Regional Police Headquarters",
+    "type": "police",
+    "region": "central",
+    "address": "Commercial Street, Cape Coast",
+    "lat": 5.1082,
+    "lng": -1.2467,
+    "phone": "0332132401"
+  },
+  {
+    "id": "pharmacy_apex_capecoast",
+    "name": "Apex Pharmacy & Emergency Counter",
+    "type": "pharmacy",
+    "region": "central",
+    "address": "Kotokuraba Market Road, Cape Coast",
+    "lat": 5.1121,
+    "lng": -1.2493,
+    "phone": "0332132890"
+  },
+  {
+    "id": "effia_nkwanta_facility",
+    "name": "Effia Nkwanta Regional Hospital",
+    "type": "hospital",
+    "region": "western",
+    "address": "Hospital Road, Sekondi-Takoradi",
+    "lat": 4.9382,
+    "lng": -1.7231,
+    "phone": "0312022700"
+  },
+  {
+    "id": "police_takoradi",
+    "name": "Western Regional Police Command",
+    "type": "police",
+    "region": "western",
+    "address": "Market Circle Enclave, Takoradi",
+    "lat": 4.8964,
+    "lng": -1.7582,
+    "phone": "0312046121"
+  },
+  {
+    "id": "pharmacy_holyfamily_takoradi",
+    "name": "Holy Family 24/7 Pharmacy",
+    "type": "pharmacy",
+    "region": "western",
+    "address": "Market Circle High Street, Takoradi",
+    "lat": 4.8971,
+    "lng": -1.7570,
+    "phone": "0312023114"
+  },
+  {
+    "id": "hth_facility",
+    "name": "Ho Teaching Hospital (HTH)",
+    "type": "hospital",
+    "region": "volta",
+    "address": "Hospital Road, Ho, Volta Region",
+    "lat": 6.6110,
+    "lng": 0.4710,
+    "phone": "0208515689"
+  },
+  {
+    "id": "police_ho",
+    "name": "Volta Regional Police Headquarters",
+    "type": "police",
+    "region": "volta",
+    "address": "Civic Centre Road, Ho",
+    "lat": 6.6085,
+    "lng": 0.4735,
+    "phone": "0362026322"
+  },
+  {
+    "id": "eastern_regional_facility",
+    "name": "Eastern Regional Hospital (Koforidua)",
+    "type": "hospital",
+    "region": "eastern",
+    "address": "Hospital Road, Koforidua",
+    "lat": 6.0941,
+    "lng": -0.2608,
+    "phone": "0342023021"
+  },
+  {
+    "id": "sunyani_teaching_facility",
+    "name": "Sunyani Teaching Hospital (STH)",
+    "type": "hospital",
+    "region": "bono",
+    "address": "Hospital Road, Sunyani",
+    "lat": 7.3399,
+    "lng": -2.3268,
+    "phone": "0352095600"
+  },
+  {
+    "id": "bolgatanga_regional_facility",
+    "name": "Bolgatanga Regional Hospital",
+    "type": "hospital",
+    "region": "upper-east",
+    "address": "Hospital Road, Bolgatanga",
+    "lat": 10.7856,
+    "lng": -0.8514,
+    "phone": "0382022461"
+  },
+  {
+    "id": "upper_west_regional_facility",
+    "name": "Upper West Regional Hospital (Wa)",
+    "type": "hospital",
+    "region": "upper-west",
+    "address": "Wa Metro Enclave, Wa",
+    "lat": 10.0601,
+    "lng": -2.5099,
+    "phone": "0594742193"
+  }
 ]
