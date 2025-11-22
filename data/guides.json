@@ -2,432 +2,364 @@
     {
         "id": "cpr",
         "title": "CPR (Cardiopulmonary Resuscitation)",
-        "icon": "❤️",
-        "description": "Life-saving technique for cardiac arrest",
+        "category": "critical",
+        "icon": "heart",
+        "duration": "Immediate",
+        "description": "Essential emergency life-support technique for cardiac arrest and unresponsive victims.",
         "steps": [
             {
-                "title": "Check Responsiveness",
-                "description": "Tap the person firmly and shout \"Are you okay?\" Check if they respond or move. If no response, call emergency services immediately (193)."
+                "title": "1. Check Scene Safety & Responsiveness",
+                "description": "Ensure the scene is safe. Tap the victim firmly on the shoulders and shout: 'Are you okay?'. Check if the chest is moving naturally."
             },
             {
-                "title": "Position the Person",
-                "description": "Lay the person flat on their back on a firm surface. Kneel beside their chest."
+                "title": "2. Call Emergency Immediately (193 or 112)",
+                "description": "If the person is unresponsive and not breathing (or only gasping), call 193 (Ambulance) or 112 immediately, or instruct a bystander to call while you begin CPR."
             },
             {
-                "title": "Hand Placement",
-                "description": "Place the heel of one hand on the center of the chest (lower half of breastbone). Place your other hand on top and interlock fingers."
+                "title": "3. Proper Hand Placement",
+                "description": "Place the heel of one hand in the center of the victim's chest (lower half of breastbone). Interlock your other hand on top. Keep arms straight and shoulders directly above your hands."
             },
             {
-                "title": "Chest Compressions",
-                "description": "Push hard and fast in the center of the chest at least 2 inches deep. Perform 30 compressions at a rate of 100-120 per minute."
+                "title": "4. Perform Hard & Fast Compressions",
+                "description": "Push down at least 5 to 6 cm (2 inches) deep at a rhythmic pace of 100 to 120 compressions per minute (to the beat of 'Stayin' Alive'). Allow chest to fully recoil between compressions."
             },
             {
-                "title": "Open Airway",
-                "description": "Tilt the head back gently and lift the chin up to open the airway."
+                "title": "5. Give Rescue Breaths (If Trained)",
+                "description": "Tilt head gently back, lift chin, pinch the nose, and give 2 gentle breaths (1 second each) while watching for the chest to rise. Ratio: 30 compressions to 2 breaths."
             },
             {
-                "title": "Rescue Breaths",
-                "description": "Pinch the nose shut, make a complete seal over the mouth, and give 2 rescue breaths (1 second each). Watch for chest rise."
-            },
-            {
-                "title": "Continue Cycles",
-                "description": "Continue cycles of 30 compressions and 2 breaths until help arrives or the person starts breathing."
+                "title": "6. Hands-Only CPR (If Untrained)",
+                "description": "If untrained in rescue breathing, perform continuous uninterrupted chest compressions until emergency medical personnel arrive."
             }
         ]
     },
     {
         "id": "bleeding",
-        "title": "Severe Bleeding Control",
-        "icon": "🩸",
-        "description": "Stop severe bleeding and prevent shock",
+        "title": "Severe Bleeding & Hemorrhage Control",
+        "category": "trauma",
+        "icon": "shield-alert",
+        "duration": "Immediate",
+        "description": "Rapid techniques to halt heavy arterial or venous bleeding and prevent hypovolemic shock.",
         "steps": [
             {
-                "title": "Ensure Safety",
-                "description": "Wear gloves if available. Ensure the scene is safe for you and the victim."
+                "title": "1. Protect Yourself & Apply Direct Pressure",
+                "description": "Put on clean gloves or wrap plastic if available. Place sterile gauze, a clean cloth, or garment directly over the wound and apply firm, steady pressure with both hands."
             },
             {
-                "title": "Apply Direct Pressure",
-                "description": "Place a clean cloth or sterile gauze directly on the wound. Apply firm, continuous pressure for at least 10 minutes."
+                "title": "2. Maintain Unbroken Pressure",
+                "description": "Keep continuous firm pressure for at least 10–15 minutes without lifting the cloth to check. If blood soaks through, add more layers on top without removing the base dressing."
             },
             {
-                "title": "Elevate the Injury",
-                "description": "If possible, raise the injured area above the heart level to slow bleeding. Keep applying pressure."
+                "title": "3. Elevate & Immobilize",
+                "description": "If the injury is on an arm or leg and there is no obvious fracture, elevate the limb above heart level to reduce gravitational blood flow."
             },
             {
-                "title": "Add More Dressing",
-                "description": "If blood soaks through, add more cloth on top. Do not remove the original dressing."
+                "title": "4. Improvised Pressure Bandage",
+                "description": "Secure the cloth with a tight bandage, scarf, or cloth strip wrapped firmly around the limb. Ensure it is snug enough to control bleeding without completely turning fingers/toes blue."
             },
             {
-                "title": "Apply Pressure Points",
-                "description": "If bleeding continues, apply pressure to the artery between the wound and heart while maintaining direct pressure."
-            },
-            {
-                "title": "Treat for Shock",
-                "description": "Keep the person lying down, warm, and comfortable. Do not give anything to eat or drink."
-            },
-            {
-                "title": "Seek Medical Help",
-                "description": "Call emergency services (193) immediately for severe bleeding. Monitor breathing and consciousness."
-            }
-        ]
-    },
-    {
-        "id": "burns",
-        "title": "Burns Treatment",
-        "icon": "🔥",
-        "description": "Treat thermal, chemical, and electrical burns",
-        "steps": [
-            {
-                "title": "Remove from Source",
-                "description": "Move the person away from the heat source. For electrical burns, ensure power is off before touching the person."
-            },
-            {
-                "title": "Cool the Burn",
-                "description": "Run cool (not cold) water over the burn for 10-20 minutes. Do not use ice as it can cause more damage."
-            },
-            {
-                "title": "Remove Jewelry",
-                "description": "Remove rings, watches, and tight clothing before swelling begins. Do not remove clothing stuck to the burn."
-            },
-            {
-                "title": "Cover the Burn",
-                "description": "Use a sterile, non-stick bandage or clean cloth. Do not apply ointments, butter, or home remedies."
-            },
-            {
-                "title": "Manage Pain",
-                "description": "Give over-the-counter pain relievers if available. Keep the person comfortable and warm."
-            },
-            {
-                "title": "Watch for Shock",
-                "description": "Monitor for signs of shock: pale skin, rapid breathing, weakness. Lay person flat and elevate legs."
-            },
-            {
-                "title": "Seek Medical Care",
-                "description": "Get immediate medical help for large burns, burns on face/hands/feet/genitals, or burns that look deep or charred."
-            }
-        ]
-    },
-    {
-        "id": "choking",
-        "title": "Choking Response",
-        "icon": "😮",
-        "description": "Clear airway obstruction in adults and children",
-        "steps": [
-            {
-                "title": "Assess the Situation",
-                "description": "Ask \"Are you choking?\" If the person can cough or speak, encourage coughing. If they cannot breathe, act immediately."
-            },
-            {
-                "title": "Call for Help",
-                "description": "Have someone call emergency services (193) while you assist."
-            },
-            {
-                "title": "Give Back Blows",
-                "description": "Stand behind the person. Lean them forward and give 5 sharp blows between the shoulder blades with the heel of your hand."
-            },
-            {
-                "title": "Perform Abdominal Thrusts",
-                "description": "Stand behind the person. Make a fist above the navel. Grasp it with your other hand and give 5 quick upward thrusts."
-            },
-            {
-                "title": "Alternate Methods",
-                "description": "Continue alternating 5 back blows and 5 abdominal thrusts until the object is dislodged or person becomes unconscious."
-            },
-            {
-                "title": "If Unconscious",
-                "description": "Lower the person to the ground and begin CPR. Check mouth for object before giving rescue breaths."
-            },
-            {
-                "title": "After Recovery",
-                "description": "Even if the object is removed, seek medical attention as abdominal thrusts can cause internal injuries."
+                "title": "5. Prevent Shock & Seek Immediate Transport",
+                "description": "Lay the victim flat, elevate feet slightly (30 cm), keep them warm with a cloth, and rush to the nearest emergency trauma hospital (e.g. Korle Bu, KATH, TTH, Ridge)."
             }
         ]
     },
     {
         "id": "snake-bite",
-        "title": "Snake Bite Response",
-        "icon": "🐍",
-        "description": "Immediate care for venomous snake bites",
+        "title": "Snake Bite Management (Ghana Protocol)",
+        "category": "environmental",
+        "icon": "activity",
+        "duration": "Critical (Under 1 Hour)",
+        "description": "Life-saving first aid for venomous bites (Carpet Viper, Puff Adder, Black Cobra, Mambas).",
         "steps": [
             {
-                "title": "Move to Safety",
-                "description": "Move away from the snake to prevent another bite. Try to remember the snake's appearance for medical staff."
+                "title": "1. Move to Safety & Keep Victim Completely Still",
+                "description": "Move away from the snake to avoid further strikes. Reassure the victim. Total physical immobilization is critical—muscle movement spreads venom through lymphatic circulation."
             },
             {
-                "title": "Call Emergency",
-                "description": "Call emergency services (193) immediately. Snake bites require urgent medical treatment."
+                "title": "2. DO NOT Cut, Suck, or Apply Tourniquets",
+                "description": "CRITICAL: Never cut the wound with razor blades, never suck venom, never apply tight tourniquets (causes tissue necrosis/amputation), and never use herbs or black stones."
             },
             {
-                "title": "Keep Calm",
-                "description": "Keep the person calm and still. Movement increases venom spread through the body."
+                "title": "3. Remove Restrictive Items",
+                "description": "Immediately remove rings, bangles, watches, tight trousers, or shoes from the bitten limb before severe swelling begins."
             },
             {
-                "title": "Position Correctly",
-                "description": "Keep the bitten area below heart level if possible. Remove jewelry and tight clothing near the bite."
+                "title": "4. Immobilize the Limb with a Splint",
+                "description": "Keep the bitten limb below or at heart level. Splint the limb with a stick or rolled cardboard and a broad bandage to prevent movement."
             },
             {
-                "title": "Clean the Wound",
-                "description": "Gently wash the bite with soap and water if available. Cover with a clean, dry dressing."
-            },
-            {
-                "title": "Do NOT",
-                "description": "Do not cut the wound, try to suck out venom, apply ice, use a tourniquet, or give food/drink/medication."
-            },
-            {
-                "title": "Monitor Vital Signs",
-                "description": "Watch for breathing difficulties, swelling, or changes in consciousness. Be prepared to perform CPR if needed."
+                "title": "5. Immediate Hospital Evacuation for Anti-Venom",
+                "description": "Transport the victim immediately to the nearest District or Teaching Hospital with polyvalent anti-snake venom (ASV). Call ahead or dial 193/112."
             }
         ]
     },
     {
-        "id": "fracture",
-        "title": "Fracture Management",
-        "icon": "🦴",
-        "description": "Immobilize and care for broken bones",
+        "id": "burns",
+        "title": "Thermal, Chemical & Scald Burns",
+        "category": "trauma",
+        "icon": "flame",
+        "duration": "15-20 Mins",
+        "description": "Crucial protocols for hot water, oil, fire, and chemical burns.",
         "steps": [
             {
-                "title": "Assess the Injury",
-                "description": "Do not move the person unless necessary. Look for deformity, swelling, bruising, or inability to move the limb."
+                "title": "1. Cool Under Clean Running Water (15–20 Mins)",
+                "description": "Immediately place the burned area under cool (not freezing) running tap or borehole water for 15–20 minutes. This stops thermal damage from penetrating deeper layers."
             },
             {
-                "title": "Call for Help",
-                "description": "Call emergency services (193) for severe fractures, especially if bone is visible or person cannot move."
+                "title": "2. DO NOT Use Toothpaste, Oil, or Ice",
+                "description": "Never apply ice, toothpaste, raw eggs, butter, gentian violet, or engine oil—these trap heat and cause severe wound infections."
             },
             {
-                "title": "Control Bleeding",
-                "description": "If there is bleeding, apply gentle pressure with a clean cloth. Do not push on protruding bones."
+                "title": "3. Remove Constricting Items Gently",
+                "description": "Remove rings, bracelets, and loose clothing from the affected area before swelling sets in. Do NOT peel away clothing that is firmly stuck to melted skin."
             },
             {
-                "title": "Immobilize the Area",
-                "description": "Keep the injured area still. Do not try to realign the bone. Support the limb in the position found."
+                "title": "4. Cover with Clean Cling Film or Sterile Cloth",
+                "description": "Cover the burn loosely with clean plastic cling wrap or a sterile non-adherent cloth to shield exposed nerve endings and prevent airborne contamination."
             },
             {
-                "title": "Apply Splint",
-                "description": "If help is delayed, create a splint using rigid materials (board, rolled newspaper). Pad with cloth and secure above and below the fracture."
+                "title": "5. Seek Medical Evaluation",
+                "description": "All burns on the face, hands, joints, genitals, or covering more than the palm size require urgent hospital care."
+            }
+        ]
+    },
+    {
+        "id": "choking",
+        "title": "Choking (Heimlich Maneuver)",
+        "category": "critical",
+        "icon": "alert-circle",
+        "duration": "Immediate",
+        "description": "Clearing severe foreign-body airway obstruction in adults, children, and infants.",
+        "steps": [
+            {
+                "title": "1. Assess Airway Obstruction",
+                "description": "Ask: 'Are you choking?'. If the person can cough forcefully or speak, encourage them to keep coughing. If they cannot make sound or are clutching their throat, act immediately."
             },
             {
-                "title": "Apply Ice",
-                "description": "Apply ice wrapped in cloth to reduce swelling. Never apply ice directly to skin. Use for 15-20 minutes at a time."
+                "title": "2. Deliver 5 Firm Back Blows",
+                "description": "Stand behind the person, support their chest with one hand, lean them forward, and deliver 5 sharp blows between the shoulder blades using the heel of your hand."
             },
             {
-                "title": "Treat for Shock",
-                "description": "Keep the person warm and comfortable. Do not give food or drink in case surgery is needed."
+                "title": "3. Deliver 5 Abdominal Thrusts",
+                "description": "Wrap your arms around their waist. Make a fist with one hand and place the thumb side just above the navel (below ribcage). Grasp the fist with your other hand and pull sharply inward and upward."
+            },
+            {
+                "title": "4. Alternate 5 & 5",
+                "description": "Repeat 5 back blows followed by 5 abdominal thrusts until the lodged object is expelled or the person loses consciousness."
+            },
+            {
+                "title": "5. If Unconscious: Start CPR",
+                "description": "Lower the person to the ground, call 193/112, and start CPR compressions. Inspect the mouth before breaths and remove visible objects only with a finger sweep."
             }
         ]
     },
     {
         "id": "road-accident",
-        "title": "Road Accident First Aid",
-        "icon": "🚗",
-        "description": "Emergency response at accident scenes",
+        "title": "Highway & Road Traffic Trauma (Ghana Protocol)",
+        "category": "trauma",
+        "icon": "truck",
+        "duration": "Urgent",
+        "description": "Accident scene management on highways, VIP buses, and motorcycle (Okada) incidents.",
         "steps": [
             {
-                "title": "Ensure Scene Safety",
-                "description": "Park safely away from traffic. Turn on hazard lights. Set up warning triangles if available. Do not put yourself at risk."
+                "title": "1. Scene Safety & Warning Triangles",
+                "description": "Do not put yourself in danger. Turn on vehicle hazard lights and place warning triangles 50 meters ahead and behind the crash scene to alert speeding highway traffic."
             },
             {
-                "title": "Call Emergency Services",
-                "description": "Call 193 for ambulance and 191 for police. Provide exact location, number of casualties, and nature of injuries."
+                "title": "2. Call Ambulance (193) & Police (191 / 112)",
+                "description": "Give exact location (highway kilometer marker, nearby junction, town), number of vehicles, and approximate number of casualties."
             },
             {
-                "title": "Assess Casualties",
-                "description": "Check for consciousness and breathing. Do not move victims unless there is immediate danger (fire, explosion risk)."
+                "title": "3. DO NOT Move Victims with Suspected Spine Injury",
+                "description": "Keep victims still inside vehicles unless there is imminent fire or explosion hazard. Stabilize the head and neck in neutral alignment."
             },
             {
-                "title": "Control Severe Bleeding",
-                "description": "Apply direct pressure to severe bleeding wounds. Use any clean cloth available."
+                "title": "4. Do NOT Remove Motorcycle Helmets",
+                "description": "Leave helmets on to protect cervical vertebrae, unless the victim is not breathing and airway clearance is impossible."
             },
             {
-                "title": "Maintain Airway",
-                "description": "If person is unconscious but breathing, place in recovery position unless spinal injury is suspected."
-            },
-            {
-                "title": "Do Not Remove Helmet",
-                "description": "Leave motorcycle helmets on unless person is not breathing. Only trained personnel should remove helmets."
-            },
-            {
-                "title": "Provide Comfort",
-                "description": "Talk to conscious victims. Keep them warm. Do not give food, drink, or cigarettes. Wait for professional help."
-            }
-        ]
-    },
-    {
-        "id": "heart-attack",
-        "title": "Heart Attack Response",
-        "icon": "💔",
-        "description": "Recognize and respond to heart attacks",
-        "steps": [
-            {
-                "title": "Recognize Symptoms",
-                "description": "Chest pain/pressure, pain in arm/jaw/back, shortness of breath, nausea, cold sweats, dizziness."
-            },
-            {
-                "title": "Call Emergency Immediately",
-                "description": "Call 193 right away. Do not wait to see if symptoms go away. Time is critical."
-            },
-            {
-                "title": "Help Person Rest",
-                "description": "Have the person sit down and rest. Loosen any tight clothing. Keep them calm."
-            },
-            {
-                "title": "Give Aspirin",
-                "description": "If person is not allergic and can swallow, give one regular aspirin (300mg) to chew slowly."
-            },
-            {
-                "title": "Monitor Condition",
-                "description": "Stay with the person. Monitor breathing and consciousness. Be ready to perform CPR."
-            },
-            {
-                "title": "If Unconscious",
-                "description": "If person becomes unconscious and stops breathing, begin CPR immediately."
-            },
-            {
-                "title": "Do Not",
-                "description": "Do not let the person deny symptoms. Do not leave them alone. Do not let them drive themselves to hospital."
+                "title": "5. Control External Hemorrhage",
+                "description": "Apply direct pressure with clean cloths to heavy bleeding wounds while waiting for NAS paramedics."
             }
         ]
     },
     {
         "id": "stroke",
-        "title": "Stroke Recognition (FAST)",
-        "icon": "🧠",
-        "description": "Identify and respond to stroke symptoms",
+        "title": "Stroke Recognition & FAST Action",
+        "category": "medical",
+        "icon": "activity",
+        "duration": "Under 3 Hours",
+        "description": "Rapid recognition of cerebrovascular stroke symptoms to prevent permanent paralysis.",
         "steps": [
             {
-                "title": "Face Drooping",
-                "description": "Ask the person to smile. Does one side of the face droop or feel numb?"
+                "title": "F - Face Drooping",
+                "description": "Ask the person to smile. Does one side of the face droop or appear uneven?"
             },
             {
-                "title": "Arm Weakness",
-                "description": "Ask the person to raise both arms. Does one arm drift downward or feel weak?"
+                "title": "A - Arm Weakness",
+                "description": "Ask the person to raise both arms straight ahead. Does one arm drift downward or feel numb?"
             },
             {
-                "title": "Speech Difficulty",
-                "description": "Ask the person to repeat a simple phrase. Is their speech slurred or strange?"
+                "title": "S - Speech Difficulty",
+                "description": "Ask them to repeat a simple phrase (e.g., 'The sky is blue in Tamale'). Is their speech slurred, strange, or unable to find words?"
             },
             {
-                "title": "Time to Call",
-                "description": "If you observe any of these signs, call 193 immediately. Note the time symptoms started."
+                "title": "T - Time to Call (193 / 112)",
+                "description": "If you notice ANY of these signs, dial 193/112 immediately. Note the exact time symptoms began. Do NOT give water, food, or aspirin (could be hemorrhagic stroke)."
             },
             {
-                "title": "Keep Person Comfortable",
-                "description": "Have them lie down with head and shoulders slightly raised. Loosen tight clothing."
+                "title": "Position Comfortably",
+                "description": "Keep the patient lying down on their side (recovery position if drowsy) with head and shoulders slightly elevated."
+            }
+        ]
+    },
+    {
+        "id": "heart-attack",
+        "title": "Heart Attack (Myocardial Infarction)",
+        "category": "medical",
+        "icon": "heart",
+        "duration": "Immediate",
+        "description": "Emergency steps for sudden chest pain, shortness of breath, and cardiovascular distress.",
+        "steps": [
+            {
+                "title": "1. Recognize Critical Symptoms",
+                "description": "Crushing chest tightness, pressure radiating to left arm, neck, jaw, back, cold sweats, nausea, and shortness of breath."
             },
             {
-                "title": "Do Not Give",
-                "description": "Do not give food, drink, or medication. Do not let them smoke."
+                "title": "2. Call Ambulance (193 / 112) Immediately",
+                "description": "Time is heart muscle. Call for emergency paramedic dispatch right away; do not let the victim drive themselves."
             },
             {
-                "title": "Monitor Closely",
-                "description": "Stay with the person. Monitor breathing and consciousness. Be prepared to perform CPR if needed."
+                "title": "3. Rest in a Semi-Seated Position",
+                "description": "Help the person sit on the floor with back supported against a wall and knees bent. Loosen tight collars, ties, and belts."
+            },
+            {
+                "title": "4. Administer Aspirin (If Not Allergic)",
+                "description": "If the person is conscious, not allergic, and has no active bleeding or stroke signs, have them slowly chew and swallow one adult aspirin (300mg)."
+            },
+            {
+                "title": "5. Monitor & Be Ready for CPR",
+                "description": "Stay by their side and reassure them. If they lose consciousness and stop breathing, start chest compressions immediately."
             }
         ]
     },
     {
         "id": "poisoning",
-        "title": "Poisoning Response",
-        "icon": "☠️",
-        "description": "Emergency care for poisoning incidents",
+        "title": "Poisoning & Ingestion Response",
+        "category": "environmental",
+        "icon": "alert-triangle",
+        "duration": "Immediate",
+        "description": "First aid for swallowed agrochemicals, household bleach, paraffin (kerosene), or toxic substances.",
         "steps": [
             {
-                "title": "Call Poison Control",
-                "description": "Call Ghana Poison Control Center (0302665051) or emergency services (193) immediately."
+                "title": "1. Call Ghana Poison Center: 0302 665 167",
+                "description": "Contact Ghana National Poison Information Center (0302 665 167) or emergency ambulance (193/112) for specialized guidance."
             },
             {
-                "title": "Identify the Poison",
-                "description": "Try to identify what was ingested, inhaled, or absorbed. Keep the container or substance for medical staff."
+                "title": "2. DO NOT Induce Vomiting (Especially for Kerosene/Acid)",
+                "description": "Never make the person vomit if they drank kerosene, bleach, caustic soda, or petrol—vomiting re-burns the esophagus and causes deadly lung aspiration."
             },
             {
-                "title": "If Swallowed",
-                "description": "Do not induce vomiting unless instructed by poison control. Remove any remaining substance from mouth."
+                "title": "3. Identify the Chemical or Toxin",
+                "description": "Preserve the original bottle, container, plant, or packaging to show attending physicians at the emergency room."
             },
             {
-                "title": "If on Skin",
-                "description": "Remove contaminated clothing. Rinse skin with running water for 15-20 minutes."
+                "title": "4. Skin or Eye Contamination",
+                "description": "If splashed on skin or eyes, flush continuously with clean running water for at least 15 minutes. Remove contaminated garments."
             },
             {
-                "title": "If Inhaled",
-                "description": "Move person to fresh air immediately. Open windows and doors. Do not endanger yourself."
+                "title": "5. Evacuate to Hospital",
+                "description": "Transport the patient immediately to the nearest hospital while keeping them on their side to prevent choking if they vomit spontaneously."
+            }
+        ]
+    },
+    {
+        "id": "fracture",
+        "title": "Bone Fractures & Sprains",
+        "category": "trauma",
+        "icon": "shield",
+        "duration": "Urgent",
+        "description": "Stabilizing broken limbs, preventing further nerve damage, and reducing trauma pain.",
+        "steps": [
+            {
+                "title": "1. Do Not Attempt to Straighten the Bone",
+                "description": "Leave the limb in the position found. Trying to force a broken bone into place can sever arteries and nerves."
             },
             {
-                "title": "If in Eyes",
-                "description": "Flush eyes with lukewarm water for 15-20 minutes. Remove contact lenses if present."
+                "title": "2. Control Bleeding in Open Fractures",
+                "description": "If bone protrudes through the skin, cover with a sterile dry dressing and apply gentle pressure around (not directly on) the bone."
             },
             {
-                "title": "Monitor and Support",
-                "description": "Keep the person comfortable. Monitor breathing and consciousness. Be ready to perform CPR."
+                "title": "3. Splint and Immobilize",
+                "description": "Use rigid objects (wood, folded cardboard, ruler) padded with soft cloth on both sides of the fracture. Tie securely above and below the injured joint."
+            },
+            {
+                "title": "4. Apply Ice / Cold Compress",
+                "description": "Apply a cold pack wrapped in a cloth to reduce swelling and ease pain. Do not apply ice directly onto raw skin."
+            },
+            {
+                "title": "5. Transport for X-Ray & Orthopedic Care",
+                "description": "Keep the victim calm, warm, and transport them to the nearest hospital for professional radiological imaging."
             }
         ]
     },
     {
         "id": "seizure",
-        "title": "Seizure Response",
-        "icon": "⚡",
-        "description": "Care for someone having a seizure",
+        "title": "Seizures & Convulsions",
+        "category": "medical",
+        "icon": "zap",
+        "duration": "2-5 Mins",
+        "description": "Safe management of epileptic seizures, febrile convulsions in children, and fainting spells.",
         "steps": [
             {
-                "title": "Stay Calm",
-                "description": "Most seizures stop on their own within 1-2 minutes. Stay calm and time the seizure."
+                "title": "1. Protect from Surrounding Hazards",
+                "description": "Clear away hard, sharp, or hot objects. Cushion the person's head with a folded jacket or pillow."
             },
             {
-                "title": "Protect from Injury",
-                "description": "Clear the area of hard or sharp objects. Cushion the head with something soft."
+                "title": "2. DO NOT Put Spoons or Fingers in the Mouth",
+                "description": "MYTH BUSTED: Never force anything into the victim's mouth (spoons, water, herbs). People cannot swallow their tongue; objects will break teeth or cause choking."
             },
             {
-                "title": "Turn on Side",
-                "description": "Gently turn the person on their side to keep airway clear and allow fluids to drain."
+                "title": "3. Do NOT Restrain the Person",
+                "description": "Do not hold them down or try to fight their muscular convulsions. Loosen tight neckwear or collars."
             },
             {
-                "title": "Do Not Restrain",
-                "description": "Do not hold the person down or try to stop movements. Do not put anything in their mouth."
+                "title": "4. Time the Duration",
+                "description": "Note the start time. If the seizure lasts longer than 5 minutes, repeats, or the person is pregnant/injured, call 193 immediately."
             },
             {
-                "title": "Time the Seizure",
-                "description": "Note how long the seizure lasts. Call 193 if it lasts more than 5 minutes."
-            },
-            {
-                "title": "After Seizure",
-                "description": "Stay with the person as they recover. They may be confused or sleepy. Speak calmly and reassure them."
-            },
-            {
-                "title": "Seek Medical Help If",
-                "description": "Seizure lasts over 5 minutes, person has multiple seizures, person is injured, pregnant, or has diabetes."
+                "title": "5. Post-Seizure Recovery Position",
+                "description": "When shaking stops, gently turn the person onto their side (recovery position) to keep their airway open and let fluids drain. Stay until they regain full awareness."
             }
         ]
     },
     {
         "id": "drowning",
-        "title": "Drowning Response",
-        "icon": "🌊",
-        "description": "Rescue and resuscitate drowning victims",
+        "title": "Drowning & Submersion Rescue",
+        "category": "critical",
+        "icon": "droplet",
+        "duration": "Immediate",
+        "description": "Rescue resuscitation protocol for beach, river, well, and swimming pool submersions.",
         "steps": [
             {
-                "title": "Ensure Your Safety",
-                "description": "Do not enter water unless you are a trained rescuer. Reach or throw, do not go."
+                "title": "1. Safe Rescue ('Reach or Throw, Don't Go')",
+                "description": "Use a pole, rope, branch, or floating buoy to pull the victim out. Only enter water if you are a trained swimmer with flotation equipment."
             },
             {
-                "title": "Remove from Water",
-                "description": "Get the person out of water as quickly and safely as possible. Support head and neck."
+                "title": "2. Check Breathing Once on Dry Land",
+                "description": "Place victim flat on their back. Check responsiveness and normal breathing. Call 193/112 immediately."
             },
             {
-                "title": "Call Emergency",
-                "description": "Call 193 immediately. Even if person seems fine, they need medical evaluation."
+                "title": "3. Start with 5 Rescue Breaths",
+                "description": "In drowning victims (hypoxic arrest), start with 5 rescue breaths (tilt head, pinch nose, deliver 5 breaths) before chest compressions."
             },
             {
-                "title": "Check Breathing",
-                "description": "Check if person is breathing. If not breathing, begin CPR immediately."
+                "title": "4. Continue 30:2 CPR Cycles",
+                "description": "Perform 30 hard chest compressions followed by 2 rescue breaths. Repeat without stopping until medical help arrives or the person vomits/breathes."
             },
             {
-                "title": "Start CPR",
-                "description": "Begin with 5 rescue breaths, then continue with 30 compressions and 2 breaths."
-            },
-            {
-                "title": "Keep Warm",
-                "description": "Remove wet clothing if possible. Cover with blankets or dry clothes to prevent hypothermia."
-            },
-            {
-                "title": "Monitor Closely",
-                "description": "Even if person recovers, watch for delayed complications. Seek medical attention immediately."
+                "title": "5. Prevent Hypothermia & Seek Mandatory Hospital Check",
+                "description": "Remove wet clothes, wrap in dry blankets. Anyone rescued from submersion must be checked at a hospital for delayed secondary pulmonary edema."
             }
         ]
     }
