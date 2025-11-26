@@ -1,306 +1,180 @@
 [
     {
-        "id": "flood",
-        "title": "Flood Safety",
+        "id": "ghana-floods",
+        "title": "Urban & Flash Flooding (Ghana Monsoon)",
         "icon": "🌊",
+        "severity": "High Risk (May - July)",
         "sections": [
             {
-                "title": "Before a Flood",
+                "title": "Before Flood Season",
                 "content": [
-                    "Know your area's flood risk and evacuation routes",
-                    "Prepare an emergency kit with water, food, medicine, and important documents",
-                    "Keep important documents in waterproof containers",
-                    "Install check valves in plumbing to prevent backflow",
-                    "Consider flood insurance for your property",
-                    "Create a family communication plan",
-                    "Identify safe places to go if evacuation is necessary"
+                    "Know local flood-prone basins: Odaw River, Kwame Nkrumah Circle, Alajo, Kaneshie, Dzorwulu (Accra), Aboabo (Kumasi), and low-lying Northern floodplains.",
+                    "Clear gutters and waterways around your residence; do not dump solid waste into open drains.",
+                    "Keep emergency documents, Ghana Card, passports, and medicines in sealed waterproof bags.",
+                    "Identify higher ground or neighborhood designated NADMO safe collection zones.",
+                    "Store a battery-powered radio, high-lumen torchlight, power bank, and clean drinking water."
                 ]
             },
             {
-                "title": "During a Flood",
+                "title": "During a Flash Flood",
                 "content": [
-                    "Move immediately to higher ground if flooding occurs",
-                    "Never walk, swim, or drive through flood waters (15cm can knock you down, 60cm can sweep away vehicles)",
-                    "Stay away from bridges over fast-moving water",
-                    "If trapped in a building, go to the highest level but not into a closed attic",
-                    "Listen to emergency broadcasts for updates",
-                    "Turn off utilities if instructed to do so",
-                    "Do not touch electrical equipment if wet or standing in water"
+                    "Never attempt to drive or walk through flood waters—just 15 cm of moving water can knock you off your feet, and 60 cm can carry away SUVs.",
+                    "Turn off electricity at the main breaker if water begins entering your premises; never touch switches while standing in water.",
+                    "Stay clear of open storm drains, open gutters, and downed ECG power cables.",
+                    "If trapped inside a building, move to the upper floor; do not climb into sealed roofs or attics without an exit route.",
+                    "Call NADMO Emergency on 0302228908 or 112 / 193 for search and rescue dispatch."
                 ]
             },
             {
-                "title": "After a Flood",
+                "title": "After Floodwaters Recede",
                 "content": [
-                    "Return home only when authorities say it is safe",
-                    "Avoid floodwater as it may be contaminated",
-                    "Document property damage with photos for insurance",
-                    "Clean and disinfect everything that got wet",
-                    "Watch for animals, especially snakes",
-                    "Be aware of areas where floodwaters have receded (roads may be weakened)",
-                    "Throw away food that has come in contact with floodwater"
+                    "Watch out for displaced reptiles (snakes, scorpions) seeking shelter in dry corners.",
+                    "Boil all municipal or sachet water before drinking; flood waters frequently contaminate shallow wells and broken pipe joints.",
+                    "Discard food items and perishable goods that came into direct contact with floodwaters.",
+                    "Have a certified electrician inspect your wiring before reconnecting power."
                 ]
             }
         ]
     },
     {
-        "id": "fire",
-        "title": "Fire Outbreak Response",
-        "icon": "🔥",
-        "sections": [
-            {
-                "title": "Fire Prevention",
-                "content": [
-                    "Install smoke alarms on every level of your home and test monthly",
-                    "Keep fire extinguishers accessible and know how to use them",
-                    "Never leave cooking unattended",
-                    "Keep flammable materials away from heat sources",
-                    "Do not overload electrical outlets",
-                    "Store matches and lighters out of children's reach",
-                    "Have chimneys and heating systems inspected annually"
-                ]
-            },
-            {
-                "title": "If Fire Breaks Out",
-                "content": [
-                    "Alert everyone immediately by shouting \"Fire!\"",
-                    "Call Fire Service (192) as soon as possible",
-                    "Get out fast - do not stop to collect belongings",
-                    "Feel doors before opening (if hot, use another exit)",
-                    "Crawl low under smoke to avoid inhaling toxic fumes",
-                    "Close doors behind you to slow fire spread",
-                    "Once out, stay out - never go back inside",
-                    "Meet at your designated family meeting point"
-                ]
-            },
-            {
-                "title": "If Trapped",
-                "content": [
-                    "Close all doors between you and the fire",
-                    "Seal cracks around doors with cloth or tape",
-                    "Call 192 and tell them your exact location",
-                    "Signal for help at a window with a light-colored cloth",
-                    "If possible, open windows slightly at top and bottom",
-                    "Stay low to the floor where air is clearer",
-                    "Do not break windows unless absolutely necessary"
-                ]
-            },
-            {
-                "title": "Stop, Drop, and Roll",
-                "content": [
-                    "If your clothes catch fire, do not run",
-                    "STOP immediately where you are",
-                    "DROP to the ground and cover your face",
-                    "ROLL over and over to smother the flames",
-                    "Cool burns with water and seek medical help"
-                ]
-            }
-        ]
-    },
-    {
-        "id": "gas-leak",
-        "title": "Gas Leak Procedures",
+        "id": "bagre-dam",
+        "title": "Bagre Dam Spillage (Northern & Savanna Regions)",
         "icon": "⚠️",
+        "severity": "Annual Spillage Alert",
         "sections": [
             {
-                "title": "Recognizing a Gas Leak",
+                "title": "Early Warning Protocol",
                 "content": [
-                    "Smell of rotten eggs or sulfur (added to natural gas)",
-                    "Hissing or whistling sound near gas lines",
-                    "Dead or dying vegetation over pipeline areas",
-                    "Bubbles in standing water",
-                    "Dust or white cloud near a pipeline",
-                    "Physical symptoms: dizziness, nausea, headaches, fatigue"
+                    "Monitor SONABEL and NADMO early warning broadcasts regarding water levels in Burkina Faso.",
+                    "Farmers along the White and Black Volta basins must harvest early and move livestock to higher plateaus.",
+                    "Form community watch teams in vulnerable districts (Bawku West, Talensi, West Mamprusi, Kumbungu, Central Gonja).",
+                    "Pack emergency dry food, mosquito nets, water purification tablets (AquaTabs), and essential supplies."
                 ]
             },
             {
-                "title": "Immediate Actions",
+                "title": "Evacuation & Active Spillage",
                 "content": [
-                    "Do not turn on/off any lights or electrical devices",
-                    "Do not use phones inside the building",
-                    "Do not light matches or create any spark",
-                    "Leave the building immediately",
-                    "Leave doors and windows open as you exit",
-                    "Do not start vehicles if parked in garage",
-                    "Move to a safe distance (at least 100 meters away)"
+                    "Evacuate floodplains immediately once spillage sirens or community announcements are sounded.",
+                    "Avoid crossing riverbanks or operating local canoes without certified life jackets.",
+                    "Cooperate with NADMO, local chiefs, and assembly members at designated upland camps."
                 ]
             },
             {
-                "title": "After Evacuating",
+                "title": "Post-Spillage Recovery",
                 "content": [
-                    "Call emergency services (192 or 191) from a safe location",
-                    "Call your gas company emergency line",
-                    "Warn neighbors and keep others away",
-                    "Do not return until authorities say it is safe",
-                    "Have gas company check all appliances before use",
-                    "Ventilate the building thoroughly before re-entering"
-                ]
-            },
-            {
-                "title": "Prevention Tips",
-                "content": [
-                    "Have gas appliances inspected annually by professionals",
-                    "Install carbon monoxide detectors",
-                    "Know where your gas shut-off valve is located",
-                    "Learn how to turn off gas supply in emergency",
-                    "Keep gas appliances well-maintained",
-                    "Ensure proper ventilation when using gas appliances"
+                    "Do not return to riverbanks until official NADMO clearance is broadcast.",
+                    "Disinfect water sources and treat for mosquito breeding grounds to prevent malaria and cholera spikes."
                 ]
             }
         ]
     },
     {
-        "id": "electrical",
-        "title": "Electrical Hazard Safety",
-        "icon": "⚡",
+        "id": "market-fire",
+        "title": "Market, Commercial & Domestic Fires",
+        "icon": "🔥",
+        "severity": "Critical Risk",
         "sections": [
             {
-                "title": "Electrical Fire Safety",
+                "title": "Fire Prevention & Readiness",
                 "content": [
-                    "Never use water on electrical fires",
-                    "Use a Class C fire extinguisher for electrical fires",
-                    "Turn off power at the breaker if safe to do so",
-                    "Unplug the device if you can do so safely",
-                    "Call Fire Service (192) immediately",
-                    "Evacuate if fire spreads or you cannot control it",
-                    "Do not touch anyone in contact with electrical source"
+                    "Never overload electrical sockets or use substandard extension cords for heavy appliances (freezers, irons, ACs).",
+                    "Turn off and unplug all non-essential equipment when closing shops in commercial markets (Makola, Kejetia, Kantamanto).",
+                    "Keep a certified ABC dry chemical powder fire extinguisher in your home, vehicle, and shop.",
+                    "Never leave cooking fires, kerosene stoves, or mosquito coils unattended near curtains or bedding."
                 ]
             },
             {
-                "title": "Power Outage Response",
+                "title": "If a Fire Breaks Out",
                 "content": [
-                    "Turn off and unplug all sensitive electronic equipment",
-                    "Leave one light on to know when power returns",
-                    "Keep refrigerator and freezer doors closed",
-                    "Use flashlights instead of candles when possible",
-                    "Never use generators indoors or in enclosed spaces",
-                    "Report outage to ECG (0302611611)",
-                    "Check on elderly neighbors who may need assistance"
+                    "Shout \"Fire! Fire!\" immediately to alert all occupants and neighbors.",
+                    "Dial Ghana National Fire Service immediately on 192 or 112. Provide landmarks and nearest access roads.",
+                    "Crawl low under smoke: toxic fumes and hot gases rise to the ceiling.",
+                    "Check door handles with the back of your hand before opening; if hot, do not open.",
+                    "Once you exit the premises, stay outside. Never re-enter a burning building for valuables."
                 ]
             },
             {
-                "title": "Downed Power Lines",
+                "title": "If Clothing Catches Fire",
                 "content": [
-                    "Always assume downed lines are live and dangerous",
-                    "Stay at least 10 meters away from downed lines",
-                    "Do not touch anything in contact with power lines",
-                    "Do not drive over downed power lines",
-                    "Call ECG emergency (0302611611) immediately",
-                    "Warn others to stay away",
-                    "If in a vehicle touching a line, stay inside unless fire risk"
-                ]
-            },
-            {
-                "title": "Electrical Shock Response",
-                "content": [
-                    "Do not touch the person if still in contact with electricity",
-                    "Turn off power source if possible",
-                    "Call emergency services (193) immediately",
-                    "Use a non-conductive object to separate person from source",
-                    "Check for breathing and pulse once safe",
-                    "Begin CPR if needed and you are trained",
-                    "Treat for shock and burns while waiting for help"
+                    "STOP where you are—running fans the flames.",
+                    "DROP immediately to the floor and cover your face with your hands.",
+                    "ROLL over repeatedly to smother the fire.",
+                    "Cool burn injuries with clean running tap water for 15-20 minutes; do NOT apply gentian violet, toothpaste, raw eggs, or palm oil."
                 ]
             }
         ]
     },
     {
-        "id": "earthquake",
-        "title": "Earthquake Safety",
-        "icon": "🏚️",
+        "id": "lpg-gas",
+        "title": "LPG Gas Cylinder Safety & Leak Response",
+        "icon": "🧯",
+        "severity": "Domestic & Commercial Safety",
         "sections": [
             {
-                "title": "Before an Earthquake",
+                "title": "Safe Cylinder Placement",
                 "content": [
-                    "Secure heavy furniture and appliances to walls",
-                    "Store heavy items on lower shelves",
-                    "Identify safe spots in each room (under sturdy tables, against interior walls)",
-                    "Practice \"Drop, Cover, and Hold On\" drills",
-                    "Prepare emergency supplies and first aid kit",
-                    "Know how to turn off gas, water, and electricity",
-                    "Make a family emergency communication plan"
+                    "Always keep gas cylinders outside kitchens in well-ventilated areas, protected from direct sunlight and rain.",
+                    "Never place gas cylinders horizontally or upside down to extract remaining gas.",
+                    "Inspect rubber hose pipes for cracks every 6 months; use soapy water on valves to detect leaks (bubbling indicates a leak)."
                 ]
             },
             {
-                "title": "During an Earthquake",
+                "title": "If You Smell Gas",
                 "content": [
-                    "DROP to hands and knees immediately",
-                    "COVER your head and neck under sturdy furniture",
-                    "HOLD ON until shaking stops",
-                    "If no shelter nearby, cover head and neck with arms",
-                    "Stay away from windows, mirrors, and heavy objects",
-                    "If in bed, stay there and cover head with pillow",
-                    "If outdoors, move away from buildings, trees, and power lines",
-                    "If driving, pull over safely and stay in vehicle"
-                ]
-            },
-            {
-                "title": "After an Earthquake",
-                "content": [
-                    "Check yourself and others for injuries",
-                    "Be prepared for aftershocks",
-                    "Inspect home for damage before entering",
-                    "Turn off utilities if damage is suspected",
-                    "Clean up hazardous materials immediately",
-                    "Listen to emergency broadcasts for information",
-                    "Stay out of damaged buildings",
-                    "Help neighbors who may need assistance"
+                    "DO NOT strike matches, turn on/off light switches, or operate electrical appliances—a switch spark can ignite gas.",
+                    "DO NOT answer or make phone calls inside the gas-filled room.",
+                    "Carefully turn off the cylinder regulator valve if safe to approach.",
+                    "Open all windows and doors wide to disperse the gas.",
+                    "Evacuate everyone from the building and call Fire Service (192 / 112) from a safe distance."
                 ]
             }
         ]
     },
     {
-        "id": "disease-outbreak",
-        "title": "Disease Outbreak Preparedness",
+        "id": "harmattan-hazards",
+        "title": "Harmattan Dry Season & Bushfire Safety",
+        "icon": "💨",
+        "severity": "Seasonal (Nov - Feb)",
+        "sections": [
+            {
+                "title": "Bushfire Control",
+                "content": [
+                    "Observe the strict ban on uncontrolled bush burning and slash-and-burn farming during dry winds.",
+                    "Create 5-meter firebreaks around farms, cashew orchards, thatched structures, and rural settlements.",
+                    "Never throw lit cigarette stubs or charcoal embers into dry grasslands or along highways."
+                ]
+            },
+            {
+                "title": "Health & Dust Protection",
+                "content": [
+                    "Wear protective dust masks (N95 or surgical) during heavy haze to prevent respiratory infections.",
+                    "Stay hydrated by drinking plenty of clean water; apply petroleum jelly to nostrils and lips to prevent cracking.",
+                    "Keep asthmatic inhalers and allergy medications readily accessible."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "cholera-waterborne",
+        "title": "Cholera & Waterborne Disease Outbreaks",
         "icon": "🦠",
+        "severity": "Health Emergency",
         "sections": [
             {
-                "title": "Prevention Measures",
+                "title": "Core Preventive Measures",
                 "content": [
-                    "Wash hands frequently with soap and water for 20 seconds",
-                    "Use hand sanitizer when soap is not available",
-                    "Avoid touching face, especially eyes, nose, and mouth",
-                    "Practice social distancing during outbreaks",
-                    "Wear face masks as recommended by health authorities",
-                    "Cover coughs and sneezes with elbow or tissue",
-                    "Stay home when sick",
-                    "Keep vaccinations up to date"
+                    "Wash hands thoroughly with soap under clean running water before eating and after using the washroom.",
+                    "Drink only boiled, treated, or verified potable water; avoid uncertified street iced drinks.",
+                    "Wash all fruits and vegetables thoroughly with salted water before eating raw.",
+                    "Ensure cooked foods are eaten hot and covered from flies."
                 ]
             },
             {
-                "title": "Home Preparedness",
+                "title": "Immediate Action for Acute Diarrhea",
                 "content": [
-                    "Stock up on essential supplies (2-week supply)",
-                    "Keep prescription medications filled",
-                    "Store non-perishable food and water",
-                    "Have thermometer and basic medical supplies",
-                    "Keep cleaning and disinfection supplies",
-                    "Maintain list of emergency contacts",
-                    "Know your local health department contact information"
-                ]
-            },
-            {
-                "title": "If You Get Sick",
-                "content": [
-                    "Stay home except to get medical care",
-                    "Separate yourself from other household members",
-                    "Monitor your symptoms",
-                    "Call ahead before visiting doctor or hospital",
-                    "Wear a face mask when around others",
-                    "Cover coughs and sneezes",
-                    "Clean and disinfect frequently touched surfaces daily",
-                    "Avoid sharing personal items"
-                ]
-            },
-            {
-                "title": "Community Response",
-                "content": [
-                    "Follow guidance from Ghana Health Service",
-                    "Stay informed through reliable sources",
-                    "Help vulnerable neighbors while maintaining safety",
-                    "Support local healthcare workers",
-                    "Do not spread misinformation",
-                    "Participate in contact tracing if requested",
-                    "Follow quarantine and isolation guidelines"
+                    "Begin Oral Rehydration Salts (ORS) immediately: 1 sachet in 1 liter of clean water (or home mix: 6 teaspoons sugar + 1/2 teaspoon salt in 1 liter water).",
+                    "Do NOT delay: severe dehydration from cholera can become fatal within hours.",
+                    "Rush the patient immediately to the nearest clinic or teaching hospital; call 193 for ambulance transport."
                 ]
             }
         ]
