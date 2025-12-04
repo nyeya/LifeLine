@@ -1,806 +1,231 @@
-/* Mobile Native App Styling - Flutter-like Material Design */
+/* Mobile Native App Experience - LifeLine Ghana */
+/* Sleek bottom navigation, slide-up action sheets, and touch ergonomics */
 
-/* Apply mobile-native styles only on mobile screens */
 @media (max-width: 768px) {
-    /* Reset body for mobile app feel */
     body {
-        background: var(--bg-primary);
-        overflow-x: hidden;
+        padding-bottom: 74px; /* Space for fixed bottom navigation */
         -webkit-tap-highlight-color: transparent;
     }
 
-    /* Mobile App Bar (Flutter AppBar style) */
+    /* Fixed App Bar */
     .navbar {
-        position: fixed;
+        position: sticky;
         top: 0;
-        left: 0;
-        right: 0;
-        height: 56px;
-        background: var(--primary);
-        backdrop-filter: none;
-        border-bottom: none;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         z-index: 1000;
+        backdrop-filter: blur(12px);
+        background: rgba(var(--bg-surface-rgb, 255, 255, 255), 0.92);
     }
 
     [data-theme="dark"] .navbar {
-        background: var(--bg-secondary);
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        background: rgba(17, 24, 39, 0.92);
     }
 
     .nav-container {
-        height: 56px;
-        padding: 0 16px;
-        max-width: 100%;
+        padding: 10px 16px;
     }
 
-    .nav-brand {
-        color: white;
-        font-size: 20px;
-        font-weight: 500;
-        letter-spacing: 0.15px;
+    .brand-badge {
+        width: 34px;
+        height: 34px;
     }
 
-    [data-theme="dark"] .nav-brand {
-        color: var(--text-primary);
+    .brand-badge svg {
+        width: 18px;
+        height: 18px;
     }
 
-    .brand-icon {
-        font-size: 24px;
+    .brand-title {
+        font-size: 1.125rem;
     }
 
-    /* Hamburger menu icon */
-    .nav-toggle {
-        display: flex;
-        padding: 8px;
-        border-radius: 50%;
-        transition: background-color 0.2s;
+    .brand-tagline {
+        font-size: 0.625rem;
     }
 
-    .nav-toggle:active {
-        background-color: rgba(255, 255, 255, 0.1);
-    }
-
-    .nav-toggle span {
-        background: white;
-    }
-
-    [data-theme="dark"] .nav-toggle span {
-        background: var(--text-primary);
-    }
-
-    /* Mobile Navigation Drawer (Flutter Drawer style) */
+    /* Mobile Drawer */
     .nav-menu {
+        display: flex;
         position: fixed;
         top: 0;
-        left: -100%;
+        right: -100%;
         width: 280px;
         height: 100vh;
-        background: var(--bg-primary);
-        box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
-        padding: 0;
+        background: var(--bg-surface);
         flex-direction: column;
-        transition: left 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        align-items: stretch;
+        padding: 24px 16px;
+        box-shadow: -4px 0 24px rgba(0, 0, 0, 0.2);
+        transition: right 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        z-index: 1500;
         overflow-y: auto;
-        z-index: 1100;
+        gap: 4px;
     }
 
     .nav-menu.active {
-        left: 0;
+        right: 0;
     }
 
-    /* Drawer header */
-    .nav-menu::before {
-        content: '';
-        display: block;
-        height: 180px;
-        background: var(--gradient-primary);
-        margin-bottom: 8px;
-    }
-
-    .nav-menu li {
-        width: 100%;
-    }
-
-    .nav-link {
+    .nav-drawer-header {
         display: flex;
         align-items: center;
-        padding: 16px 24px;
-        margin: 0;
-        border-radius: 0;
-        color: var(--text-primary);
-        font-size: 14px;
-        font-weight: 500;
-        letter-spacing: 0.1px;
-        transition: background-color 0.2s;
+        justify-content: space-between;
+        padding-bottom: 16px;
+        margin-bottom: 12px;
+        border-bottom: 1px solid var(--border);
     }
 
-    .nav-link:hover,
-    .nav-link:active {
-        background: var(--bg-tertiary);
-    }
-
-    .nav-link.active {
-        background: rgba(99, 102, 241, 0.12);
-        color: var(--primary);
-        border-left: 4px solid var(--primary);
-    }
-
-    /* Drawer overlay */
-    .nav-menu.active::after {
-        content: '';
+    .nav-drawer-backdrop {
+        display: none;
         position: fixed;
         top: 0;
-        left: 280px;
+        left: 0;
         right: 0;
         bottom: 0;
         background: rgba(0, 0, 0, 0.5);
-        z-index: -1;
+        backdrop-filter: blur(4px);
+        z-index: 1400;
     }
 
-    /* Main content with proper spacing */
-    .main-content {
-        margin-top: 56px;
-        min-height: calc(100vh - 56px);
-        padding: 0;
+    .nav-drawer-backdrop.active {
+        display: block;
     }
 
-    /* Container adjustments */
-    .container {
-        padding: 0 16px;
-        max-width: 100%;
+    .nav-link {
+        padding: 12px 16px;
+        border-radius: var(--radius-lg);
+        font-size: 0.9375rem;
     }
 
-    /* Hero section - mobile optimized */
-    .hero-section {
-        padding: 24px 0;
-        border-radius: 0;
+    /* Mobile Bottom Navigation Bar */
+    .mobile-bottom-nav {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 64px;
+        background: var(--bg-surface);
+        border-top: 1px solid var(--border);
+        z-index: 1200;
+        align-items: center;
+        justify-content: space-around;
+        padding: 0 8px;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
     }
 
-    .hero-title {
-        font-size: 28px;
-        line-height: 1.2;
-        margin-bottom: 12px;
+    [data-theme="dark"] .mobile-bottom-nav {
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
     }
 
-    .hero-subtitle {
-        font-size: 16px;
-        margin-top: 8px;
-    }
-
-    .hero-description {
-        font-size: 14px;
-        line-height: 1.5;
-        margin-bottom: 24px;
-    }
-
-    .hero-stats {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 8px;
-    }
-
-    .stat-card {
-        padding: 12px 8px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.2);
-        backdrop-filter: blur(10px);
-    }
-
-    .stat-icon {
-        font-size: 24px;
-    }
-
-    .stat-value {
-        font-size: 18px;
-    }
-
-    .stat-label {
-        font-size: 11px;
-    }
-
-    /* Material Design Cards */
-    .glass-card {
-        /* background: var(--bg-primary); */
-        backdrop-filter: none;
-        border: none;
-        border-radius: 12px;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        transition: box-shadow 0.2s;
-    }
-
-    [data-theme="dark"] .glass-card {
-        background: var(--bg-secondary);
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-    }
-
-    .hover-lift:active {
-        transform: scale(0.98);
-        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
-    }
-
-    /* Section spacing */
-    .content-section,
-    .quick-access-section,
-    .features-section {
-        padding: 16px 0;
-    }
-
-    .section-title {
-        font-size: 20px;
-        font-weight: 500;
-        margin-bottom: 16px;
-        text-align: left;
-        padding: 0 16px;
-    }
-
-    /* Quick access grid - mobile optimized */
-    .quick-access-grid {
+    .mobile-nav-item {
         display: flex;
         flex-direction: column;
-        gap: 12px;
-        padding: 0 16px;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+        height: 100%;
+        color: var(--text-secondary);
+        text-decoration: none;
+        font-size: 0.6875rem;
+        font-weight: 600;
+        gap: 3px;
+        transition: color var(--transition-fast);
+        user-select: none;
     }
 
-    .access-card {
-        padding: 16px;
-        border-radius: 12px;
+    .mobile-nav-item svg {
+        width: 22px;
+        height: 22px;
+        opacity: 0.8;
+        transition: transform var(--transition-fast);
     }
 
-    .card-icon {
-        font-size: 32px;
-        margin-bottom: 8px;
+    .mobile-nav-item:active {
+        transform: scale(0.92);
     }
 
-    .card-title {
-        font-size: 16px;
-        font-weight: 500;
-        margin-bottom: 4px;
+    .mobile-nav-item.active {
+        color: var(--primary);
     }
 
-    .card-description {
-        font-size: 13px;
-        line-height: 1.4;
-        margin-bottom: 8px;
+    .mobile-nav-item.active svg {
+        opacity: 1;
+        transform: translateY(-1px);
     }
 
-    /* Features grid */
-    .features-grid {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 0 16px;
-    }
-
-    .feature-card {
-        padding: 16px;
-        text-align: left;
-        display: flex;
-        gap: 16px;
-        align-items: flex-start;
-    }
-
-    .feature-icon {
-        font-size: 32px;
-        margin-bottom: 0;
-        flex-shrink: 0;
-    }
-
-    .feature-title {
-        font-size: 16px;
-        font-weight: 500;
-        margin-bottom: 4px;
-    }
-
-    .feature-description {
-        font-size: 13px;
-        line-height: 1.4;
-    }
-
-    /* Page header - mobile optimized */
-    .page-header {
-        padding: 24px 16px;
-        margin-bottom: 16px;
-        border-radius: 0;
-    }
-
-    .page-title {
-        font-size: 24px;
-        margin-bottom: 8px;
-    }
-
-    .page-description {
-        font-size: 14px;
-    }
-
-    /* Search bar - Material Design style */
-    .search-bar {
-        margin: 16px;
-        padding: 12px 16px;
-        border-radius: 28px;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    }
-
-    .search-input {
-        font-size: 16px;
-    }
-
-    /* Buttons - Material Design style */
-    .btn {
-        padding: 12px 24px;
-        border-radius: 8px;
-        font-size: 14px;
-        font-weight: 500;
-        letter-spacing: 0.5px;
-        text-transform: uppercase;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-    }
-
-    .btn:active {
-        transform: scale(0.96);
-    }
-
-    .btn-primary {
-        box-shadow: 0 2px 4px rgba(99, 102, 241, 0.3);
-    }
-
-    /* Floating Action Button (FAB) */
-    .fab {
-        position: fixed;
-        bottom: 16px;
-        right: 16px;
-        width: 56px;
-        height: 56px;
-        border-radius: 50%;
-        background: var(--primary);
-        color: white;
-        border: none;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    /* Mobile Center SOS Floating Button */
+    .mobile-nav-sos {
+        position: relative;
+        top: -14px;
+        width: 54px;
+        height: 54px;
+        border-radius: var(--radius-full);
+        background: var(--gradient-emergency);
+        color: #ffffff;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 24px;
+        box-shadow: var(--shadow-emergency);
+        border: 3px solid var(--bg-surface);
+        flex-shrink: 0;
         cursor: pointer;
-        z-index: 900;
-        transition: all 0.2s;
+        transition: transform var(--transition-bounce);
     }
 
-    .fab:active {
+    .mobile-nav-sos:active {
         transform: scale(0.9);
     }
 
-    /* Contact cards - mobile optimized */
-    .contacts-grid {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 0 16px;
+    .mobile-nav-sos svg {
+        width: 26px;
+        height: 26px;
+        animation: pulse 2s infinite;
     }
 
-    .contact-card {
-        padding: 16px;
-        border-radius: 12px;
-    }
-
-    .contact-phone {
-        font-size: 20px;
-    }
-
-    /* Filter tabs - mobile optimized */
-    .filter-tabs {
-        padding: 0 16px;
-        gap: 8px;
-        margin-bottom: 16px;
-        overflow-x: auto;
-        flex-wrap: nowrap;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-    }
-
-    .filter-tabs::-webkit-scrollbar {
-        display: none;
-    }
-
-    .filter-tab {
-        padding: 8px 16px;
-        font-size: 13px;
-        white-space: nowrap;
-        border-radius: 20px;
-    }
-
-    /* Guides grid - mobile optimized */
-    .guides-grid {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 0 16px;
-    }
-
-    .guide-card {
-        padding: 16px;
-        border-radius: 12px;
-    }
-
-    /* Modal - mobile optimized */
+    /* Bottom Sheet Modal on Mobile */
     .modal {
         padding: 0;
-    }
-
-    .modal-content {
-        max-width: 100%;
-        max-height: 100vh;
-        border-radius: 0;
-        margin: 0;
-    }
-
-    .modal.active {
         align-items: flex-end;
     }
 
     .modal-content {
-        border-radius: 16px 16px 0 0;
         max-height: 90vh;
+        border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+        animation: slideUpSheet 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        border-bottom: none;
     }
 
-    /* Settings - mobile optimized */
-    .settings-grid {
-        gap: 16px;
-        padding: 0 16px;
+    .modal-sheet-handle {
+        width: 36px;
+        height: 4px;
+        background: var(--border-hover);
+        border-radius: var(--radius-full);
+        margin: 8px auto 0;
     }
 
-    .settings-card {
-        padding: 16px;
-        border-radius: 12px;
+    /* Hero adjustments for Mobile */
+    .hero-section {
+        padding: var(--space-10) 0 var(--space-8);
     }
 
-    .settings-title {
-        font-size: 18px;
-        margin-bottom: 16px;
+    .container {
+        padding: 0 var(--space-4);
     }
 
-    .setting-item {
-        padding: 12px 0;
-    }
-
-    /* Footer - mobile optimized */
-    .footer {
-        padding: 24px 0;
-        margin-top: 24px;
-    }
-
-    .footer-text {
-        font-size: 12px;
-    }
-
-    /* About page - mobile optimized */
-    .about-hero {
-        padding: 24px 0 0 0;
-        min-height: auto !important;
-    }
-
-    .about-header {
-        padding: 20px 16px;
-        margin-bottom: 16px;
-    }
-
-    .about-icon {
-        font-size: 56px;
-        margin-bottom: 12px;
-    }
-
-    .about-title {
-        font-size: 26px !important;
-        margin-bottom: 8px;
-        line-height: 1.2;
-    }
-
-    .about-subtitle {
-        font-size: 14px !important;
-        line-height: 1.4;
-        padding: 0 8px;
-    }
-
-    .about-section {
-        padding: 16px;
-        margin-bottom: 12px;
-        border-radius: 12px;
-    }
-
-    .section-heading {
-        font-size: 18px;
-        margin-bottom: 12px;
-    }
-
-    .section-text {
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    /* Profile card - mobile optimized */
-    .profile-card-3d {
-        margin: 16px 0;
-        max-width: 100%;
-        perspective: none;
-    }
-
-    .profile-card-3d:hover .profile-card-inner {
-        transform: none;
-    }
-
-    .profile-card-inner {
-        padding: 20px 16px !important;
-    }
-
-    .profile-avatar-wrapper {
-        width: 100px !important;
-        height: 100px !important;
-        margin: 0 auto 16px !important;
-    }
-
-    .profile-avatar {
-        width: 100px !important;
-        height: 100px !important;
-        font-size: 40px !important;
-        box-shadow: 0 4px 16px rgba(99, 102, 241, 0.3) !important;
-    }
-
-    .avatar-ring {
-        top: -8px !important;
-        left: -8px !important;
-        right: -8px !important;
-        bottom: -8px !important;
-        border-width: 2px !important;
-    }
-
-    .profile-name {
-        font-size: 22px !important;
-        line-height: 1.3 !important;
-    }
-
-    .profile-title {
-        font-size: 14px !important;
-        line-height: 1.4 !important;
-    }
-
-    .profile-details {
-        margin-top: 20px !important;
-    }
-
-    .detail-item {
-        padding: 10px 0;
-        font-size: 13px;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .detail-icon {
-        font-size: 18px;
-        flex-shrink: 0;
-        width: 24px;
-        text-align: center;
-    }
-
-    .detail-text {
-        flex: 1;
-        word-break: break-word;
-        line-height: 1.5;
-    }
-
-    /* Stats grid - mobile optimized */
-    .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-        margin: 16px 0;
-    }
-
-    .stat-box {
-        padding: 16px 12px;
-        text-align: center;
-        background: var(--bg-tertiary);
-        border-radius: 12px;
-    }
-
-    .stat-number {
-        font-size: 28px !important;
-        margin-bottom: 8px !important;
-    }
-
-    .stat-label {
-        font-size: 11px !important;
-        line-height: 1.3;
-    }
-
-    /* Profile bio - mobile optimized */
-    .profile-bio {
-        margin-top: 16px !important;
-    }
-
-    .bio-text {
-        font-size: 14px !important;
-        line-height: 1.6 !important;
-        margin-bottom: 12px !important;
-    }
-
-    /* Quote section - mobile optimized */
-    .quote-section {
-        padding: 24px 16px !important;
-        margin: 16px 0 !important;
-    }
-
-    .quote-section::before {
-        font-size: 80px !important;
-        top: -10px !important;
-        left: 10px !important;
-    }
-
-    .quote-text {
-        font-size: 16px !important;
-        line-height: 1.6 !important;
-        margin-bottom: 16px !important;
-    }
-
-    .quote-author {
-        font-size: 14px !important;
-    }
-
-    /* Contact cards - mobile optimized */
-    .contact-cards {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
-    .contact-card-interactive {
-        padding: 16px 12px;
-        text-align: center;
-        background: var(--bg-tertiary);
-        border-radius: 12px;
-    }
-
-    .contact-icon-large {
-        font-size: 32px !important;
-        margin-bottom: 8px !important;
-    }
-
-    .contact-label {
-        font-size: 13px !important;
-        margin-bottom: 4px !important;
-    }
-
-    .contact-value {
-        font-size: 12px !important;
-    }
-
-    /* Action buttons - mobile optimized */
-    .action-buttons {
-        padding: 0 16px;
-        gap: 8px;
-        margin-bottom: 16px;
-    }
-
-    .cta-buttons {
-        flex-direction: column;
-        gap: 8px;
-    }
-
-    .cta-buttons .btn {
-        width: 100%;
-        justify-content: center;
-    }
-
-    /* List items - mobile optimized */
-    .services-list {
-        gap: 12px;
-        padding: 0 16px;
-    }
-
-    .service-card {
-        padding: 16px;
-        gap: 12px;
-        border-radius: 12px;
-    }
-
-    /* Disaster guides - mobile optimized */
-    .disaster-guides {
-        gap: 12px;
-        padding: 0 16px;
-    }
-
-    .disaster-header {
-        padding: 16px;
-        border-radius: 12px;
-    }
-
-    .disaster-body {
-        padding: 16px;
-        margin-top: 8px;
-        border-radius: 12px;
-    }
-
-    /* Empty state - mobile optimized */
-    .empty-state {
-        padding: 48px 16px;
-    }
-
-    .empty-icon {
-        font-size: 64px;
-    }
-
-    /* Ripple effect for touch feedback */
+    /* Button Touch Targets */
     .btn,
-    .nav-link,
-    .access-card,
-    .feature-card,
-    .contact-card,
-    .guide-card,
-    .filter-tab {
-        position: relative;
-        overflow: hidden;
-    }
-
-    .btn::after,
-    .nav-link::after,
-    .access-card::after,
-    .feature-card::after,
-    .contact-card::after,
-    .guide-card::after,
-    .filter-tab::after {
-        content: '';
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        width: 0;
-        height: 0;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.3);
-        transform: translate(-50%, -50%);
-        transition: width 0.3s, height 0.3s;
-    }
-
-    .btn:active::after,
-    .nav-link:active::after,
-    .access-card:active::after,
-    .feature-card:active::after,
-    .contact-card:active::after,
-    .guide-card:active::after,
-    .filter-tab:active::after {
-        width: 200px;
-        height: 200px;
-    }
-
-    /* Smooth scrolling */
-    html {
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    /* Remove hover effects on mobile */
-    .hover-lift:hover {
-        transform: none;
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    }
-
-    /* Status bar spacing for notched devices */
-    @supports (padding-top: env(safe-area-inset-top)) {
-        .navbar {
-            padding-top: env(safe-area-inset-top);
-            height: calc(56px + env(safe-area-inset-top));
-        }
-
-        .main-content {
-            margin-top: calc(56px + env(safe-area-inset-top));
-        }
+    .filter-pill,
+    .contact-btn-call {
+        min-height: 44px;
     }
 }
 
-/* Tablet adjustments (768px - 1024px) */
-@media (min-width: 769px) and (max-width: 1024px) {
-    .container {
-        max-width: 100%;
-        padding: 0 24px;
-    }
-
-    .quick-access-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .features-grid {
-        grid-template-columns: repeat(2, 1fr);
+@media (min-width: 769px) {
+    .mobile-bottom-nav,
+    .nav-drawer-backdrop,
+    .nav-drawer-header,
+    .modal-sheet-handle {
+        display: none !important;
     }
 }
