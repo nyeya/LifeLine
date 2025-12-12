@@ -1,8 +1,6 @@
-// Storage Manager for LifeLine
-// Handles all localStorage operations for contacts, guides, and settings
+// Storage Manager for LifeLine Ghana
 
 const StorageManager = {
-    // Storage keys
     KEYS: {
         CONTACTS: 'lifeline_contacts',
         SAVED_GUIDES: 'lifeline_saved_guides',
@@ -10,7 +8,6 @@ const StorageManager = {
         NOTES: 'lifeline_notes'
     },
 
-    // Get all custom contacts
     getContacts() {
         try {
             const contacts = localStorage.getItem(this.KEYS.CONTACTS);
@@ -21,13 +18,12 @@ const StorageManager = {
         }
     },
 
-    // Save a new contact
     saveContact(contact) {
         try {
             const contacts = this.getContacts();
-            contact.id = Date.now().toString();
+            contact.id = 'custom_' + Date.now().toString();
             contact.custom = true;
-            contacts.push(contact);
+            contacts.unshift(contact);
             localStorage.setItem(this.KEYS.CONTACTS, JSON.stringify(contacts));
             return true;
         } catch (error) {
@@ -36,7 +32,6 @@ const StorageManager = {
         }
     },
 
-    // Update an existing contact
     updateContact(id, updatedContact) {
         try {
             const contacts = this.getContacts();
@@ -53,7 +48,6 @@ const StorageManager = {
         }
     },
 
-    // Delete a contact
     deleteContact(id) {
         try {
             const contacts = this.getContacts();
@@ -66,7 +60,6 @@ const StorageManager = {
         }
     },
 
-    // Get saved guides
     getSavedGuides() {
         try {
             const guides = localStorage.getItem(this.KEYS.SAVED_GUIDES);
@@ -77,13 +70,12 @@ const StorageManager = {
         }
     },
 
-    // Save a guide
     saveGuide(guide) {
         try {
             const guides = this.getSavedGuides();
             if (!guides.find(g => g.id === guide.id)) {
                 guide.savedAt = new Date().toISOString();
-                guides.push(guide);
+                guides.unshift(guide);
                 localStorage.setItem(this.KEYS.SAVED_GUIDES, JSON.stringify(guides));
                 return true;
             }
@@ -94,7 +86,6 @@ const StorageManager = {
         }
     },
 
-    // Remove a saved guide
     removeSavedGuide(id) {
         try {
             const guides = this.getSavedGuides();
@@ -107,13 +98,11 @@ const StorageManager = {
         }
     },
 
-    // Check if guide is saved
     isGuideSaved(id) {
         const guides = this.getSavedGuides();
         return guides.some(g => g.id === id);
     },
 
-    // Get user notes
     getNotes() {
         try {
             const notes = localStorage.getItem(this.KEYS.NOTES);
@@ -124,13 +113,12 @@ const StorageManager = {
         }
     },
 
-    // Save a note
     saveNote(note) {
         try {
             const notes = this.getNotes();
-            note.id = Date.now().toString();
+            note.id = 'note_' + Date.now().toString();
             note.createdAt = new Date().toISOString();
-            notes.push(note);
+            notes.unshift(note);
             localStorage.setItem(this.KEYS.NOTES, JSON.stringify(notes));
             return true;
         } catch (error) {
@@ -139,7 +127,6 @@ const StorageManager = {
         }
     },
 
-    // Delete a note
     deleteNote(id) {
         try {
             const notes = this.getNotes();
@@ -152,7 +139,6 @@ const StorageManager = {
         }
     },
 
-    // Get settings
     getSettings() {
         try {
             const settings = localStorage.getItem(this.KEYS.SETTINGS);
@@ -163,11 +149,10 @@ const StorageManager = {
         }
     },
 
-    // Get default settings
     getDefaultSettings() {
         return {
             darkMode: false,
-            theme: 'blue',
+            theme: 'emerald', // Ghana Heritage (Emerald & Gold)
             fontSize: 1,
             reduceMotion: false,
             highContrast: false,
@@ -175,7 +160,6 @@ const StorageManager = {
         };
     },
 
-    // Save settings
     saveSettings(settings) {
         try {
             localStorage.setItem(this.KEYS.SETTINGS, JSON.stringify(settings));
@@ -186,20 +170,6 @@ const StorageManager = {
         }
     },
 
-    // Update a specific setting
-    updateSetting(key, value) {
-        try {
-            const settings = this.getSettings();
-            settings[key] = value;
-            this.saveSettings(settings);
-            return true;
-        } catch (error) {
-            console.error('Error updating setting:', error);
-            return false;
-        }
-    },
-
-    // Clear all data
     clearAll() {
         try {
             Object.values(this.KEYS).forEach(key => {
@@ -207,24 +177,12 @@ const StorageManager = {
             });
             return true;
         } catch (error) {
-            console.error('Error clearing data:', error);
+            console.error('Error clearing storage:', error);
             return false;
         }
-    },
-
-    // Get storage size
-    getStorageSize() {
-        let total = 0;
-        for (let key in localStorage) {
-            if (localStorage.hasOwnProperty(key)) {
-                total += localStorage[key].length + key.length;
-            }
-        }
-        return total;
     }
 };
 
-// Make it available globally
 if (typeof window !== 'undefined') {
     window.StorageManager = StorageManager;
 }
