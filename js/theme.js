@@ -1,37 +1,35 @@
-// Theme Manager for LifeLine
-// Handles dark mode, color themes, and accessibility settings
+// Theme & Accessibility Manager for LifeLine Ghana
 
 const ThemeManager = {
-    // Initialize theme on page load
     init() {
         const settings = StorageManager.getSettings();
         this.applyTheme(settings);
         this.setupEventListeners();
     },
 
-    // Apply all theme settings
     applyTheme(settings) {
-        // Dark mode
+        // Dark Mode
         if (settings.darkMode) {
             document.documentElement.setAttribute('data-theme', 'dark');
         } else {
             document.documentElement.removeAttribute('data-theme');
         }
 
-        // Color theme
-        document.documentElement.setAttribute('data-color-theme', settings.theme);
+        // Color Theme
+        const theme = settings.theme || 'emerald';
+        document.documentElement.setAttribute('data-color-theme', theme);
 
-        // Font size
-        document.documentElement.setAttribute('data-font-size', settings.fontSize);
+        // Font Size Scale
+        document.documentElement.setAttribute('data-font-size', settings.fontSize ?? 1);
 
-        // Reduce motion
+        // Reduce Motion
         if (settings.reduceMotion) {
             document.documentElement.setAttribute('data-reduce-motion', 'true');
         } else {
             document.documentElement.removeAttribute('data-reduce-motion');
         }
 
-        // High contrast
+        // High Contrast
         if (settings.highContrast) {
             document.documentElement.setAttribute('data-high-contrast', 'true');
         } else {
@@ -39,7 +37,6 @@ const ThemeManager = {
         }
     },
 
-    // Toggle dark mode
     toggleDarkMode() {
         const settings = StorageManager.getSettings();
         settings.darkMode = !settings.darkMode;
@@ -48,7 +45,6 @@ const ThemeManager = {
         return settings.darkMode;
     },
 
-    // Change color theme
     changeColorTheme(theme) {
         const settings = StorageManager.getSettings();
         settings.theme = theme;
@@ -56,7 +52,6 @@ const ThemeManager = {
         this.applyTheme(settings);
     },
 
-    // Change font size
     changeFontSize(size) {
         const settings = StorageManager.getSettings();
         settings.fontSize = Math.max(0, Math.min(3, size));
@@ -65,19 +60,16 @@ const ThemeManager = {
         return settings.fontSize;
     },
 
-    // Increase font size
     increaseFontSize() {
         const settings = StorageManager.getSettings();
-        return this.changeFontSize(settings.fontSize + 1);
+        return this.changeFontSize((settings.fontSize ?? 1) + 1);
     },
 
-    // Decrease font size
     decreaseFontSize() {
         const settings = StorageManager.getSettings();
-        return this.changeFontSize(settings.fontSize - 1);
+        return this.changeFontSize((settings.fontSize ?? 1) - 1);
     },
 
-    // Toggle reduce motion
     toggleReduceMotion() {
         const settings = StorageManager.getSettings();
         settings.reduceMotion = !settings.reduceMotion;
@@ -86,7 +78,6 @@ const ThemeManager = {
         return settings.reduceMotion;
     },
 
-    // Toggle high contrast
     toggleHighContrast() {
         const settings = StorageManager.getSettings();
         settings.highContrast = !settings.highContrast;
@@ -95,7 +86,6 @@ const ThemeManager = {
         return settings.highContrast;
     },
 
-    // Toggle text-to-speech
     toggleTextToSpeech() {
         const settings = StorageManager.getSettings();
         settings.textToSpeech = !settings.textToSpeech;
@@ -103,25 +93,26 @@ const ThemeManager = {
         return settings.textToSpeech;
     },
 
-    // Setup event listeners for settings page
     setupEventListeners() {
         // Dark mode toggle
         const darkModeToggle = document.getElementById('darkModeToggle');
         if (darkModeToggle) {
             darkModeToggle.addEventListener('change', () => {
-                this.toggleDarkMode();
+                const isDark = this.toggleDarkMode();
+                UIManager.showToast(`Dark Mode ${isDark ? 'Enabled' : 'Disabled'}`, 'info');
             });
         }
 
-        // Theme select
+        // Theme Select
         const themeSelect = document.getElementById('themeSelect');
         if (themeSelect) {
             themeSelect.addEventListener('change', (e) => {
                 this.changeColorTheme(e.target.value);
+                UIManager.showToast('Color scheme updated', 'success');
             });
         }
 
-        // Font size controls
+        // Font Size Steppers
         const increaseFontBtn = document.getElementById('increaseFontBtn');
         const decreaseFontBtn = document.getElementById('decreaseFontBtn');
         
@@ -139,51 +130,47 @@ const ThemeManager = {
             });
         }
 
-        // Reduce motion toggle
+        // Reduce Motion Toggle
         const reduceMotionToggle = document.getElementById('reduceMotionToggle');
         if (reduceMotionToggle) {
             reduceMotionToggle.addEventListener('change', () => {
-                this.toggleReduceMotion();
+                const reduced = this.toggleReduceMotion();
+                UIManager.showToast(`Motion animations ${reduced ? 'minimized' : 'restored'}`, 'info');
             });
         }
 
-        // High contrast toggle
+        // High Contrast Toggle
         const highContrastToggle = document.getElementById('highContrastToggle');
         if (highContrastToggle) {
             highContrastToggle.addEventListener('change', () => {
-                this.toggleHighContrast();
+                const high = this.toggleHighContrast();
+                UIManager.showToast(`High Contrast Mode ${high ? 'Enabled' : 'Disabled'}`, 'info');
             });
         }
 
-        // Text-to-speech toggle
+        // Text-to-Speech Toggle
         const ttsToggle = document.getElementById('ttsToggle');
         if (ttsToggle) {
             ttsToggle.addEventListener('change', () => {
-                this.toggleTextToSpeech();
+                const enabled = this.toggleTextToSpeech();
+                UIManager.showToast(`Text-to-speech audio ${enabled ? 'enabled' : 'disabled'}`, 'info');
             });
         }
     },
 
-    // Update font size display
     updateFontSizeDisplay(size) {
         const fontSizeValue = document.getElementById('fontSizeValue');
         if (fontSizeValue) {
-            const sizes = ['Small', 'Medium', 'Large', 'Extra Large'];
-            fontSizeValue.textContent = sizes[size];
+            const labels = ['Small (14px)', 'Standard (16px)', 'Large (18px)', 'Extra Large (20px)'];
+            fontSizeValue.textContent = labels[size] || 'Standard';
         }
     }
 };
 
-// Initialize theme when DOM is ready
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-        ThemeManager.init();
-    });
-} else {
+document.addEventListener('DOMContentLoaded', () => {
     ThemeManager.init();
-}
+});
 
-// Make it available globally
 if (typeof window !== 'undefined') {
     window.ThemeManager = ThemeManager;
 }
