@@ -1,16 +1,17 @@
-// Emergency Contacts Manager for LifeLine
-// Handles displaying and managing emergency contacts
+// Emergency Contacts Manager for LifeLine Ghana
 
 let DEFAULT_CONTACTS = [];
-
 let allContacts = [];
-let currentFilter = 'all';
+let currentCategoryFilter = 'all';
+let currentRegionFilter = 'all';
+let currentSearchQuery = '';
 
 document.addEventListener('DOMContentLoaded', () => {
     initializeEmergencyPage();
 });
 
 async function initializeEmergencyPage() {
+    UIManager.showLoading('contactsGrid');
     await loadContacts();
     setupEventListeners();
     renderContacts();
@@ -23,18 +24,44 @@ async function loadContacts() {
 }
 
 function setupEventListeners() {
-    // Search functionality
+    // Search input
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
         searchInput.addEventListener('input', UIManager.debounce((e) => {
-            filterAndRenderContacts(e.target.value);
-        }, 300));
+            currentSearchQuery = e.target.value;
+            applyFiltersAndRender();
+        }, 200));
     }
 
-    // Add contact button
+    // Category filter pills
+    document.querySelectorAll('[data-category-filter]').forEach(pill => {
+        pill.addEventListener('click', (e) => {
+            document.querySelectorAll('[data-category-filter]').forEach(p => p.classList.remove('active'));
+            const target = e.currentTarget;
+            target.classList.add('active');
+            currentCategoryFilter = target.dataset.categoryFilter;
+            applyFiltersAndRender();
+        });
+    });
+
+    // Region dropdown selector
+    const regionSelect = document.getElementById('regionSelect');
+    if (regionSelect) {
+        regionSelect.addEventListener('change', (e) => {
+            currentRegionFilter = e.target.value;
+            applyFiltersAndRender();
+        });
+    }
+
+    // Add custom contact button
     const addContactBtn = document.getElementById('addContactBtn');
     if (addContactBtn) {
         addContactBtn.addEventListener('click', () => {
+            const form = document.getElementById('contactForm');
+            if (form) form.reset();
+            const idInput = document.getElementById('contactId');
+            if (idInput) idInput.value = '';
+            document.getElementById('modalTitleText').textContent = 'Add Custom Emergency Contact';
             UIManager.openModal('addContactModal');
         });
     }
@@ -49,25 +76,52 @@ function setupEventListeners() {
 function handleContactSubmit(e) {
     e.preventDefault();
     
-    const contact = {
-        name: document.getElementById('contactName').value,
-        phone: document.getElementById('contactPhone').value,
+    const contactId = document.getElementById('contactId')?.value;
+    const contactData = {
+        name: document.getElementById('contactName').value.trim(),
+        phone: document.getElementById('contactPhone').value.trim(),
         category: document.getElementById('contactCategory').value,
-        description: document.getElementById('contactDescription').value
+        region: document.getElementById('contactRegion')?.value || 'national',
+        description: document.getElementById('contactDescription').value.trim()
     };
 
-    if (StorageManager.saveContact(contact)) {
-        UIManager.showToast('Contact added successfully!', 'success');
-        UIManager.closeModal('addContactModal');
-        loadContacts();
-        renderContacts();
+    if (contactId) {
+        if (StorageManager.updateContact(contactId, contactData)) {
+            UIManager.showToast('Contact updated successfully!', 'success');
+            UIManager.closeModal('addContactModal');
+            loadContacts().then(renderContacts);
+        } else {
+            UIManager.showToast('Failed to update contact', 'error');
+        }
     } else {
-        UIManager.showToast('Failed to add contact', 'error');
+        if (StorageManager.saveContact(contactData)) {
+            UIManager.showToast('Custom contact saved!', 'success');
+            UIManager.closeModal('addContactModal');
+            loadContacts().then(renderContacts);
+        } else {
+            UIManager.showToast('Failed to save contact', 'error');
+        }
     }
 }
 
-function filterAndRenderContacts(query) {
-    const filtered = UIManager.filterItems(allContacts, query, ['name', 'phone', 'description', 'category']);
+function applyFiltersAndRender() {
+    let filtered = allContacts;
+
+    // Filter by category
+    if (currentCategoryFilter !== 'all') {
+        filtered = filtered.filter(c => c.category === currentCategoryFilter);
+    }
+
+    // Filter by region
+    if (currentRegionFilter !== 'all') {
+        filtered = filtered.filter(c => c.region === currentRegionFilter || c.region === 'national');
+    }
+
+    // Filter by search query
+    if (currentSearchQuery.trim()) {
+        filtered = UIManager.filterItems(filtered, currentSearchQuery, ['name', 'phone', 'description', 'category', 'region']);
+    }
+
     renderContacts(filtered);
 }
 
@@ -76,66 +130,73 @@ function renderContacts(contacts = allContacts) {
     if (!grid) return;
 
     if (contacts.length === 0) {
-        grid.style.display = 'none';
-        const container = grid.parentElement;
-        let emptyState = container.querySelector('.empty-state');
-        if (!emptyState) {
-            emptyState = document.createElement('div');
-            emptyState.className = 'empty-state';
-            container.appendChild(emptyState);
-        }
-        emptyState.innerHTML = `
-            <div class="empty-icon">📞</div>
-            <h3 class="empty-title">No Contacts Found</h3>
-            <p class="empty-description">Try adjusting your search or add a new contact</p>
+        grid.innerHTML = `
+            <div class="empty-state">
+                <div class="empty-icon">${UIManager.getIcon('search')}</div>
+                <h3 class="empty-title">No Emergency Contacts Found</h3>
+                <p class="empty-desc">Try clearing your search filters or add a new custom contact below.</p>
+            </div>
         `;
         return;
     }
 
-    grid.style.display = '';
-    const emptyState = grid.parentElement.querySelector('.empty-state');
-    if (emptyState) {
-        emptyState.remove();
-    }
-    
     grid.innerHTML = contacts.map(contact => createContactCard(contact)).join('');
-    
-    // Add event listeners to action buttons
     setupContactActions();
 }
 
 function createContactCard(contact) {
-    const categoryColors = {
-        emergency: 'background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);',
-        medical: 'background: linear-gradient(135deg, #10b981 0%, #059669 100%);',
-        utility: 'background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);',
-        other: 'background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);'
+    const categoryBadgeClass = {
+        emergency: 'badge-emergency',
+        medical: 'badge-medical',
+        police: 'badge-police',
+        support: 'badge-support',
+        utility: 'badge-utility'
+    }[contact.category] || 'badge-support';
+
+    const regionNames = {
+        national: 'National',
+        northern: 'Northern (Tamale)',
+        'greater-accra': 'Greater Accra',
+        ashanti: 'Ashanti (Kumasi)',
+        central: 'Central',
+        western: 'Western',
+        volta: 'Volta',
+        eastern: 'Eastern (Koforidua)',
+        bono: 'Bono (Sunyani)',
+        'upper-east': 'Upper East (Bolga)',
+        'upper-west': 'Upper West (Wa)'
     };
 
+    const regionDisplay = regionNames[contact.region] || (contact.region ? contact.region.toUpperCase() : 'National');
+
     return `
-        <div class="contact-card glass-card" data-contact-id="${contact.id}">
-            <div class="contact-header">
-                <div class="contact-info">
-                    <h3>${contact.name}</h3>
-                    <span class="contact-category" style="${categoryColors[contact.category] || categoryColors.other}">
-                        ${contact.category}
-                    </span>
+        <div class="contact-card" data-contact-id="${contact.id}">
+            <div class="contact-card-top">
+                <div class="contact-badge-group">
+                    <span class="badge ${categoryBadgeClass}">${contact.category}</span>
+                    <span class="badge badge-region">${regionDisplay}</span>
                 </div>
                 ${contact.custom ? `
-                    <div class="contact-actions">
-                        <button class="btn-icon edit-contact" data-id="${contact.id}" title="Edit">
-                            ✏️
+                    <div style="display: flex; gap: 4px;">
+                        <button class="btn-icon edit-contact" data-id="${contact.id}" title="Edit" style="width: 32px; height: 32px;">
+                            ${UIManager.getIcon('edit')}
                         </button>
-                        <button class="btn-icon delete-contact" data-id="${contact.id}" title="Delete">
-                            🗑️
+                        <button class="btn-icon delete-contact" data-id="${contact.id}" title="Delete" style="width: 32px; height: 32px; color: var(--emergency);">
+                            ${UIManager.getIcon('trash')}
                         </button>
                     </div>
                 ` : ''}
             </div>
-            <div class="contact-phone">${contact.phone}</div>
-            <p class="contact-description">${contact.description}</p>
-            <a href="tel:${contact.phone}" class="contact-call-btn">
-                <span>📞</span> Call Now
+
+            <h3 class="contact-name">${contact.name}</h3>
+            <div class="contact-phone-display">
+                <span style="color: var(--primary); display: flex;">${UIManager.getIcon('phone')}</span>
+                ${contact.phone}
+            </div>
+            <p class="contact-desc">${contact.description || 'Emergency contact line for rapid assistance.'}</p>
+            
+            <a href="tel:${contact.phone}" class="contact-btn-call">
+                ${UIManager.getIcon('phone')} Call ${contact.phone}
             </a>
         </div>
     `;
@@ -145,14 +206,13 @@ function setupContactActions() {
     // Delete buttons
     document.querySelectorAll('.delete-contact').forEach(btn => {
         btn.addEventListener('click', (e) => {
-            const id = e.target.dataset.id;
+            const id = e.currentTarget.dataset.id;
             UIManager.confirm(
-                'Are you sure you want to delete this contact?',
+                'Are you sure you want to delete this custom emergency contact?',
                 () => {
                     if (StorageManager.deleteContact(id)) {
-                        UIManager.showToast('Contact deleted', 'success');
-                        loadContacts();
-                        renderContacts();
+                        UIManager.showToast('Contact removed', 'info');
+                        loadContacts().then(applyFiltersAndRender);
                     }
                 }
             );
@@ -162,19 +222,20 @@ function setupContactActions() {
     // Edit buttons
     document.querySelectorAll('.edit-contact').forEach(btn => {
         btn.addEventListener('click', (e) => {
-            const id = e.target.dataset.id;
+            const id = e.currentTarget.dataset.id;
             const contact = allContacts.find(c => c.id === id);
             if (contact) {
-                populateEditForm(contact);
+                document.getElementById('contactId').value = contact.id;
+                document.getElementById('contactName').value = contact.name;
+                document.getElementById('contactPhone').value = contact.phone;
+                document.getElementById('contactCategory').value = contact.category;
+                if (document.getElementById('contactRegion')) {
+                    document.getElementById('contactRegion').value = contact.region || 'national';
+                }
+                document.getElementById('contactDescription').value = contact.description || '';
+                document.getElementById('modalTitleText').textContent = 'Edit Custom Emergency Contact';
                 UIManager.openModal('addContactModal');
             }
         });
     });
-}
-
-function populateEditForm(contact) {
-    document.getElementById('contactName').value = contact.name;
-    document.getElementById('contactPhone').value = contact.phone;
-    document.getElementById('contactCategory').value = contact.category;
-    document.getElementById('contactDescription').value = contact.description || '';
 }
