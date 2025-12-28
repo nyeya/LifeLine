@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Find nearby emergency services using your location">
-    <title>Nearby Services - LifeLine</title>
+    <meta name="description" content="Find nearest hospitals, police stations, and 24/7 pharmacies across Ghana with real-time distance and directions.">
+    <meta name="theme-color" content="#059669">
+    <title>Nearby Emergency Services - LifeLine Ghana</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="assets/icon-192.png">
     <link rel="stylesheet" href="css/style.css">
@@ -12,17 +13,53 @@
     <link rel="stylesheet" href="css/mobile-native.css">
 </head>
 <body>
+    <!-- Ghana Emergency Top Quick SOS Bar -->
+    <div class="sos-topbar">
+        <div class="container">
+            <div class="sos-topbar-content">
+                <div class="sos-topbar-label">
+                    <span class="sos-live-indicator"></span>
+                    Ghana Priority Emergency
+                </div>
+                <div class="sos-quick-chips">
+                    <a href="tel:112" class="sos-chip sos-chip-primary" title="National Emergency Line">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        112 National
+                    </a>
+                    <a href="tel:193" class="sos-chip" title="National Ambulance Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        193 Ambulance
+                    </a>
+                    <a href="tel:192" class="sos-chip" title="Ghana National Fire Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                        192 Fire
+                    </a>
+                    <a href="tel:191" class="sos-chip" title="Ghana Police Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        191 Police
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-icon">🆘</span>
-                <span class="brand-text">LifeLine</span>
-            </div>
+            <a href="index.html" class="nav-brand">
+                <div class="brand-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="brand-text-group">
+                    <span class="brand-title">LifeLine</span>
+                    <span class="brand-tagline">Emergency Ghana</span>
+                </div>
+            </a>
+
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
+
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
@@ -36,57 +73,108 @@
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <section class="page-header">
             <div class="container">
-                <h1 class="page-title gradient-text">Nearby Services</h1>
-                <p class="page-description">Find emergency services near your location</p>
+                <div class="page-header-content">
+                    <span class="section-eyebrow">Geolocation Finder</span>
+                    <h1 class="page-title">Nearby Emergency Services</h1>
+                    <p class="page-subtitle">Locate the nearest emergency hospitals, police commands, and 24/7 pharmacies sorted by calculated distance.</p>
+                </div>
             </div>
         </section>
 
-        <section class="content-section">
+        <section style="padding: var(--space-8) 0 var(--space-12);">
             <div class="container">
-                <div class="location-status glass-card" id="locationStatus">
-                    <span class="status-icon">📍</span>
-                    <span class="status-text">Click "Find My Location" to discover nearby services</span>
-                </div>
-
-                <div class="action-buttons">
-                    <button class="btn btn-primary" id="findLocationBtn">
-                        <span>📍</span> Find My Location
-                    </button>
-                </div>
-
-                <div class="filter-tabs">
-                    <button class="filter-tab active" data-filter="all">All Services</button>
-                    <button class="filter-tab" data-filter="hospital">🏥 Hospitals</button>
-                    <button class="filter-tab" data-filter="police">👮 Police</button>
-                    <button class="filter-tab" data-filter="pharmacy">💊 Pharmacies</button>
-                </div>
-
-                <div class="services-list" id="servicesList">
-                    <div class="empty-state">
-                        <div class="empty-icon">📍</div>
-                        <h3 class="empty-title">Location Required</h3>
-                        <p class="empty-description">Enable location access to find nearby emergency services</p>
+                <!-- Location Status Card -->
+                <div class="card" style="margin-bottom: var(--space-6); background: var(--bg-surface); padding: var(--space-5);">
+                    <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap;">
+                        <div id="locationStatus" style="display: flex; align-items: center; gap: 12px; flex: 1;">
+                            <span style="color: var(--primary); display: flex;">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </span>
+                            <span style="font-size: 0.9375rem; font-weight: 600;">Detecting emergency facilities across Ghana...</span>
+                        </div>
+                        <button class="btn btn-primary" id="findLocationBtn" style="padding: 10px 18px; font-size: 0.875rem;">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polygon points="12 8 8 12 12 16 16 12 12 8"/></svg>
+                            Detect My GPS Location
+                        </button>
                     </div>
+                </div>
+
+                <!-- Filters & Region fallback -->
+                <div class="filter-wrapper">
+                    <div class="filter-row">
+                        <div class="filter-pills">
+                            <button class="filter-pill active" data-service-filter="all">All Facilities</button>
+                            <button class="filter-pill" data-service-filter="hospital">🏥 Hospitals & Trauma</button>
+                            <button class="filter-pill" data-service-filter="police">👮 Police Stations</button>
+                            <button class="filter-pill" data-service-filter="pharmacy">💊 24/7 Pharmacies</button>
+                        </div>
+
+                        <select id="regionSelect" class="region-select" aria-label="Select Ghana Region">
+                            <option value="all">📍 All Ghana Regions</option>
+                            <option value="northern">Northern Region (Tamale)</option>
+                            <option value="greater-accra">Greater Accra</option>
+                            <option value="ashanti">Ashanti Region (Kumasi)</option>
+                            <option value="central">Central Region (Cape Coast)</option>
+                            <option value="western">Western Region (Takoradi)</option>
+                            <option value="volta">Volta Region (Ho)</option>
+                            <option value="eastern">Eastern Region (Koforidua)</option>
+                            <option value="bono">Bono Region (Sunyani)</option>
+                            <option value="upper-east">Upper East (Bolgatanga)</option>
+                            <option value="upper-west">Upper West (Wa)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Services List -->
+                <div style="display: flex; flex-direction: column; gap: var(--space-4);" id="servicesList">
+                    <!-- Dynamically populated via js/geo.js -->
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="brand-icon">🆘</span>
-                    <span class="brand-text">LifeLine</span>
+            <div class="footer-bottom">
+                <div class="footer-flag-badge">
+                    <span>🇬🇭</span> Ghana Emergency Assistant &bull; Offline Capable
                 </div>
-                <p class="footer-text">Built with ❤️ for communities in need</p>
+                <div>
+                    &copy; <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen.
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Home</span>
+        </a>
+        <a href="emergency.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Contacts</span>
+        </a>
+        <button class="mobile-nav-sos" data-action="open-sos" aria-label="Quick Emergency SOS">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </button>
+        <a href="guides.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>First Aid</span>
+        </a>
+        <a href="settings.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+        </a>
+    </nav>
+
+    <!-- Core Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/theme.js"></script>
     <script src="js/ui.js"></script>
