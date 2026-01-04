@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Your saved guides and custom notes">
-    <title>Saved Guides - LifeLine</title>
+    <meta name="description" content="Saved Guides & Custom Emergency Notes - Access your bookmarked life-saving protocols and personal health records offline.">
+    <meta name="theme-color" content="#059669">
+    <title>Saved Library & Notes - LifeLine Ghana</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="assets/icon-192.png">
     <link rel="stylesheet" href="css/style.css">
@@ -12,17 +13,53 @@
     <link rel="stylesheet" href="css/mobile-native.css">
 </head>
 <body>
+    <!-- Ghana Emergency Top Quick SOS Bar -->
+    <div class="sos-topbar">
+        <div class="container">
+            <div class="sos-topbar-content">
+                <div class="sos-topbar-label">
+                    <span class="sos-live-indicator"></span>
+                    Ghana Priority Emergency
+                </div>
+                <div class="sos-quick-chips">
+                    <a href="tel:112" class="sos-chip sos-chip-primary" title="National Emergency Line">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        112 National
+                    </a>
+                    <a href="tel:193" class="sos-chip" title="National Ambulance Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        193 Ambulance
+                    </a>
+                    <a href="tel:192" class="sos-chip" title="Ghana National Fire Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                        192 Fire
+                    </a>
+                    <a href="tel:191" class="sos-chip" title="Ghana Police Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        191 Police
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-icon">🆘</span>
-                <span class="brand-text">LifeLine</span>
-            </div>
+            <a href="index.html" class="nav-brand">
+                <div class="brand-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="brand-text-group">
+                    <span class="brand-title">LifeLine</span>
+                    <span class="brand-tagline">Emergency Ghana</span>
+                </div>
+            </a>
+
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
+
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
@@ -36,70 +73,107 @@
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <section class="page-header">
             <div class="container">
-                <h1 class="page-title gradient-text">Saved Guides & Notes</h1>
-                <p class="page-description">Quick access to your bookmarked content</p>
+                <div class="page-header-content">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px;">
+                        <div>
+                            <span class="section-eyebrow">Offline Storage</span>
+                            <h1 class="page-title">Saved Library & Notes</h1>
+                            <p class="page-subtitle">Your personal emergency repository. Always stored securely on this device for zero-connectivity access.</p>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <button class="btn btn-primary" id="addNoteBtn">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                                Add Note
+                            </button>
+                            <button class="btn btn-secondary" id="clearAllBtn" style="color: var(--emergency);">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                                Clear All
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="content-section">
-            <div class="container">
-                <div class="action-buttons">
-                    <button class="btn btn-primary" id="addNoteBtn">
-                        <span>📝</span> Add Note
-                    </button>
-                    <button class="btn btn-secondary" id="clearAllBtn">
-                        <span>🗑️</span> Clear All
-                    </button>
-                </div>
-
-                <div class="saved-content" id="savedContent">
-                    <!-- Saved items will be dynamically loaded here -->
-                </div>
+        <section style="padding: var(--space-8) 0 var(--space-12);">
+            <div class="container" id="savedContent">
+                <!-- Dynamically populated via js/saved.js -->
             </div>
         </section>
     </main>
 
     <!-- Add Note Modal -->
     <div class="modal" id="addNoteModal">
-        <div class="modal-content glass-card">
+        <div class="modal-content">
+            <div class="modal-sheet-handle"></div>
             <div class="modal-header">
-                <h2 class="modal-title">Add Custom Note</h2>
-                <button class="modal-close" id="closeNoteModal">&times;</button>
+                <h2 class="modal-title" id="noteModalTitle">Add Emergency Note</h2>
+                <button class="modal-close" onclick="UIManager.closeModal('addNoteModal')">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
             </div>
             <div class="modal-body">
                 <form id="noteForm">
+                    <input type="hidden" id="noteId">
                     <div class="form-group">
                         <label for="noteTitle" class="form-label">Note Title</label>
-                        <input type="text" id="noteTitle" class="form-input" required>
+                        <input type="text" id="noteTitle" class="form-input" placeholder="e.g. Grandma's Medication Schedule / Tamale House Address" required>
                     </div>
                     <div class="form-group">
-                        <label for="noteContent" class="form-label">Note Content</label>
-                        <textarea id="noteContent" class="form-input" rows="6" required></textarea>
+                        <label for="noteContent" class="form-label">Note Details</label>
+                        <textarea id="noteContent" class="form-input" rows="6" placeholder="Important medical conditions, blood groups, insurance details, or specific directions..." required></textarea>
                     </div>
                     <div class="form-actions">
-                        <button type="button" class="btn btn-secondary" id="cancelNoteBtn">Cancel</button>
-                        <button type="submit" class="btn btn-primary">Save Note</button>
+                        <button type="button" class="btn btn-secondary" onclick="UIManager.closeModal('addNoteModal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Emergency Note</button>
                     </div>
                 </form>
             </div>
         </div>
     </div>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="brand-icon">🆘</span>
-                    <span class="brand-text">LifeLine</span>
+            <div class="footer-bottom">
+                <div class="footer-flag-badge">
+                    <span>🇬🇭</span> Ghana Emergency Assistant &bull; 100% Client-Side Privacy
                 </div>
-                <p class="footer-text">Built with ❤️ for communities in need</p>
+                <div>
+                    &copy; <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen.
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Home</span>
+        </a>
+        <a href="emergency.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Contacts</span>
+        </a>
+        <button class="mobile-nav-sos" data-action="open-sos" aria-label="Quick Emergency SOS">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </button>
+        <a href="guides.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>First Aid</span>
+        </a>
+        <a href="settings.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+        </a>
+    </nav>
+
+    <!-- Core Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/theme.js"></script>
     <script src="js/ui.js"></script>
