@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="LifeLine - Community Emergency Assistant for rapid response and emergency information">
-    <meta name="theme-color" content="#6366f1">
-    <title>LifeLine - Community Emergency Assistant</title>
+    <meta name="description" content="LifeLine Ghana - Community Emergency & Rapid Response Assistant for instant emergency contacts, first aid, and location services.">
+    <meta name="theme-color" content="#059669">
+    <title>LifeLine - Ghana Emergency Assistant</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="assets/icon-192.png">
     <link rel="stylesheet" href="css/style.css">
@@ -13,18 +13,62 @@
     <link rel="stylesheet" href="css/mobile-native.css">
 </head>
 <body>
+    <!-- Ghana Emergency Top Quick SOS Bar -->
+    <div class="sos-topbar">
+        <div class="container">
+            <div class="sos-topbar-content">
+                <div class="sos-topbar-label">
+                    <span class="sos-live-indicator"></span>
+                    Ghana Priority Emergency
+                </div>
+                <div class="sos-quick-chips">
+                    <a href="tel:112" class="sos-chip sos-chip-primary" title="National Emergency Line">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        112 National
+                    </a>
+                    <a href="tel:193" class="sos-chip" title="National Ambulance Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        193 Ambulance
+                    </a>
+                    <a href="tel:192" class="sos-chip" title="Ghana National Fire Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                        192 Fire
+                    </a>
+                    <a href="tel:191" class="sos-chip" title="Ghana Police Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        191 Police
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-icon">🆘</span>
-                <span class="brand-text">LifeLine</span>
-            </div>
+            <a href="index.html" class="nav-brand">
+                <div class="brand-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="brand-text-group">
+                    <span class="brand-title">LifeLine</span>
+                    <span class="brand-tagline">Emergency Ghana</span>
+                </div>
+            </a>
+
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
+
             <ul class="nav-menu" id="navMenu">
+                <div class="nav-drawer-header">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <div class="brand-badge" style="width: 32px; height: 32px;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <span class="brand-title" style="font-size: 1.125rem;">LifeLine Menu</span>
+                    </div>
+                </div>
                 <li><a href="index.html" class="nav-link active">Home</a></li>
                 <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
                 <li><a href="nearby.html" class="nav-link">Nearby Services</a></li>
@@ -37,31 +81,44 @@
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
+        <!-- Hero Section -->
         <section class="hero-section">
-            <div class="hero-container">
+            <div class="container">
                 <div class="hero-content fade-in">
+                    <div class="hero-pill">
+                        <span class="sos-live-indicator" style="background: #34d399;"></span>
+                        100% Offline Capable &bull; Built for Ghana Communities
+                    </div>
                     <h1 class="hero-title">
-                        <span class="gradient-text">LifeLine</span>
-                        <span class="hero-subtitle">Community Emergency Assistant</span>
+                        Instant Crisis Response & <br>
+                        <span class="hero-highlight">Life-Saving Guidance</span>
                     </h1>
                     <p class="hero-description">
-                        Your trusted companion for emergency information, first aid guidance, 
-                        and rapid response support. Access critical resources instantly, even offline.
+                        Immediate access to Ghana emergency lines, regional teaching hospitals, 
+                        step-by-step first aid protocols, and local disaster preparedness. Works without internet connection once loaded.
                     </p>
-                    <div class="hero-stats">
-                        <div class="stat-card glass-card">
-                            <span class="stat-icon">📞</span>
-                            <span class="stat-value" id="contactCount">15+</span>
+                    <div class="hero-actions">
+                        <a href="emergency.html" class="btn btn-emergency" style="padding: 14px 28px; font-size: 1rem;">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Emergency Contacts (112)
+                        </a>
+                        <a href="guides.html" class="btn btn-secondary" style="padding: 14px 28px; font-size: 1rem; background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color: #fff;">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                            First Aid Guides
+                        </a>
+                    </div>
+                    <div class="hero-stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-value" id="contactCount">25+</span>
                             <span class="stat-label">Emergency Contacts</span>
                         </div>
-                        <div class="stat-card glass-card">
-                            <span class="stat-icon">🏥</span>
-                            <span class="stat-value" id="serviceCount">50+</span>
-                            <span class="stat-label">Service Locations</span>
+                        <div class="stat-card">
+                            <span class="stat-value" id="serviceCount">25+</span>
+                            <span class="stat-label">Ghana Facilities</span>
                         </div>
-                        <div class="stat-card glass-card">
-                            <span class="stat-icon">📚</span>
+                        <div class="stat-card">
                             <span class="stat-value" id="guideCount">12+</span>
                             <span class="stat-label">First Aid Guides</span>
                         </div>
@@ -70,100 +127,156 @@
             </div>
         </section>
 
-        <section class="quick-access-section">
+        <!-- Quick Access Dashboard -->
+        <section style="padding: var(--space-12) 0 var(--space-8);">
             <div class="container">
-                <h2 class="section-title">Quick Access</h2>
-                <div class="quick-access-grid">
-                    <a href="emergency.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon emergency-icon">🚨</div>
-                        <h3 class="card-title">Emergency Contacts</h3>
-                        <p class="card-description">Instant access to police, ambulance, fire service, and more</p>
-                        <span class="card-arrow">→</span>
-                    </a>
-
-                    <a href="nearby.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon location-icon">📍</div>
-                        <h3 class="card-title">Nearby Services</h3>
-                        <p class="card-description">Find hospitals, pharmacies, and police stations near you</p>
-                        <span class="card-arrow">→</span>
-                    </a>
-
-                    <a href="guides.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon guide-icon">🩹</div>
-                        <h3 class="card-title">First Aid Guides</h3>
-                        <p class="card-description">Step-by-step instructions for CPR, bleeding, burns, and more</p>
-                        <span class="card-arrow">→</span>
-                    </a>
-
-                    <a href="disaster.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon disaster-icon">⚠️</div>
-                        <h3 class="card-title">Disaster Response</h3>
-                        <p class="card-description">Preparedness guides for floods, fires, and emergencies</p>
-                        <span class="card-arrow">→</span>
-                    </a>
-
-                    <a href="saved.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon saved-icon">⭐</div>
-                        <h3 class="card-title">Saved Guides</h3>
-                        <p class="card-description">Your bookmarked guides and custom notes</p>
-                        <span class="card-arrow">→</span>
-                    </a>
-
-                    <a href="settings.html" class="access-card glass-card hover-lift">
-                        <div class="card-icon settings-icon">⚙️</div>
-                        <h3 class="card-title">Settings</h3>
-                        <p class="card-description">Customize theme, font size, and preferences</p>
-                        <span class="card-arrow">→</span>
-                    </a>
+                <div class="section-header">
+                    <div class="section-title-group">
+                        <span class="section-eyebrow">Instant Utilities</span>
+                        <h2 class="section-title">Emergency Resource Hub</h2>
+                    </div>
                 </div>
-            </div>
-        </section>
 
-        <section class="features-section">
-            <div class="container">
-                <h2 class="section-title">Why Choose LifeLine?</h2>
-                <div class="features-grid">
-                    <div class="feature-card glass-card fade-in-up">
-                        <div class="feature-icon">⚡</div>
-                        <h3 class="feature-title">Lightning Fast</h3>
-                        <p class="feature-description">Access critical information in seconds with our optimized interface</p>
-                    </div>
-                    <div class="feature-card glass-card fade-in-up">
-                        <div class="feature-icon">📱</div>
-                        <h3 class="feature-title">Works Offline</h3>
-                        <p class="feature-description">Full functionality even without internet connection</p>
-                    </div>
-                    <div class="feature-card glass-card fade-in-up">
-                        <div class="feature-icon">🔒</div>
-                        <h3 class="feature-title">Privacy First</h3>
-                        <p class="feature-description">All data stored locally on your device</p>
-                    </div>
-                    <div class="feature-card glass-card fade-in-up">
-                        <div class="feature-icon">🌍</div>
-                        <h3 class="feature-title">Location Aware</h3>
-                        <p class="feature-description">Find nearest emergency services automatically</p>
-                    </div>
+                <div class="quick-access-grid">
+                    <a href="emergency.html" class="quick-card" style="--card-accent: var(--emergency); --card-bg-light: var(--emergency-light);">
+                        <div class="quick-card-header">
+                            <div class="quick-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <span class="quick-card-badge">National & Regional</span>
+                        </div>
+                        <h3 class="quick-card-title">Emergency Contacts</h3>
+                        <p class="quick-card-desc">1-tap priority calling for Police, Ambulance, Fire, NADMO, DOVVSU, and Regional Commands.</p>
+                        <span class="quick-card-cta">
+                            Access Directory
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </span>
+                    </a>
+
+                    <a href="nearby.html" class="quick-card" style="--card-accent: #2563eb; --card-bg-light: #eff6ff;">
+                        <div class="quick-card-header">
+                            <div class="quick-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <span class="quick-card-badge">GPS Distance</span>
+                        </div>
+                        <h3 class="quick-card-title">Nearby Facilities</h3>
+                        <p class="quick-card-desc">Find closest Teaching Hospitals, Regional Police Commands, and 24/7 pharmacies across Ghana.</p>
+                        <span class="quick-card-cta">
+                            Locate Services
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </span>
+                    </a>
+
+                    <a href="guides.html" class="quick-card" style="--card-accent: var(--primary); --card-bg-light: var(--primary-light);">
+                        <div class="quick-card-header">
+                            <div class="quick-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </div>
+                            <span class="quick-card-badge">Audio & Metronome</span>
+                        </div>
+                        <h3 class="quick-card-title">First Aid Protocols</h3>
+                        <p class="quick-card-desc">Step-by-step CPR with 110 BPM metronome, severe bleeding control, snakebite protocol, and speech audio reader.</p>
+                        <span class="quick-card-cta">
+                            View Guides
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </span>
+                    </a>
+
+                    <a href="disaster.html" class="quick-card" style="--card-accent: #d97706; --card-bg-light: #fef3c7;">
+                        <div class="quick-card-header">
+                            <div class="quick-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                            </div>
+                            <span class="quick-card-badge">Checklists</span>
+                        </div>
+                        <h3 class="quick-card-title">Disaster Preparedness</h3>
+                        <p class="quick-card-desc">Actionable safety checklists for June-July floods, Bagre dam spillage, market fires, and LPG gas leaks.</p>
+                        <span class="quick-card-cta">
+                            Prepare Now
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </span>
+                    </a>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="brand-icon">🆘</span>
-                    <span class="brand-text">LifeLine</span>
+            <div class="footer-top">
+                <div class="footer-brand-info">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div class="brand-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <span class="brand-title">LifeLine Ghana</span>
+                    </div>
+                    <p style="font-size: 0.875rem; color: var(--text-secondary); line-height: 1.6;">
+                        A community emergency assistant designed to empower residents in Tamale, Accra, Kumasi, and every district of Ghana with rapid emergency access.
+                    </p>
                 </div>
-                <p class="footer-text">Built with ❤️ for communities in need</p>
-                <p class="footer-text">© <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen. Open Source Project.</p>
+                <div class="footer-links-group">
+                    <div>
+                        <div class="footer-col-title">Navigation</div>
+                        <ul class="footer-nav">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="emergency.html">Emergency Contacts</a></li>
+                            <li><a href="nearby.html">Nearby Services</a></li>
+                            <li><a href="guides.html">First Aid Guides</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="footer-col-title">Resources</div>
+                        <ul class="footer-nav">
+                            <li><a href="disaster.html">Disaster Prep</a></li>
+                            <li><a href="saved.html">Saved Notes</a></li>
+                            <li><a href="about.html">About Developer</a></li>
+                            <li><a href="settings.html">Settings</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-flag-badge">
+                    <span>🇬🇭</span> Engineered with ❤️ for communities in Ghana
+                </div>
+                <div>
+                    &copy; <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen. Open Source Project.
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Mobile App Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Home</span>
+        </a>
+        <a href="emergency.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Contacts</span>
+        </a>
+        <button class="mobile-nav-sos" data-action="open-sos" aria-label="Quick Emergency SOS">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </button>
+        <a href="guides.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>First Aid</span>
+        </a>
+        <a href="settings.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+        </a>
+    </nav>
+
+    <!-- Core Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/theme.js"></script>
     <script src="js/ui.js"></script>
+    <script src="js/data-loader.js"></script>
     <script src="js/app.js"></script>
 </body>
 </html>

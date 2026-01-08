@@ -3,66 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clear Cache - LifeLine</title>
+    <title>Clear Cache - LifeLine Ghana</title>
+    <link rel="stylesheet" href="css/style.css">
     <style>
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             display: flex;
             align-items: center;
             justify-content: center;
             min-height: 100vh;
-            margin: 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background: var(--bg-main);
+            padding: 20px;
         }
-        .container {
+        .cache-box {
             text-align: center;
-            padding: 2rem;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 1rem;
-            max-width: 500px;
-        }
-        h1 {
-            margin-bottom: 1rem;
-        }
-        button {
-            padding: 1rem 2rem;
-            font-size: 1rem;
-            background: white;
-            color: #667eea;
-            border: none;
-            border-radius: 0.5rem;
-            cursor: pointer;
-            font-weight: 600;
-            margin: 0.5rem;
-        }
-        button:hover {
-            transform: scale(1.05);
+            max-width: 480px;
+            width: 100%;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            box-shadow: var(--shadow-lg);
         }
         #status {
-            margin-top: 1rem;
-            padding: 1rem;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 0.5rem;
+            margin-top: 16px;
+            padding: 12px 16px;
+            border-radius: var(--radius-md);
+            font-size: 0.875rem;
+            font-weight: 600;
             display: none;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🔧 Cache Management</h1>
-        <p>Use this page to clear the service worker cache and force fresh content.</p>
-        
-        <button onclick="clearAllCaches()">Clear All Caches</button>
-        <button onclick="unregisterServiceWorker()">Unregister Service Worker</button>
-        <button onclick="reloadPage()">Reload Page</button>
-        
-        <div id="status"></div>
-        
-        <p style="margin-top: 2rem; font-size: 0.875rem;">
-            <a href="index.html" style="color: white;">← Back to Home</a>
+    <div class="cache-box">
+        <div class="card-icon-wrapper" style="margin: 0 auto 16px; width: 56px; height: 56px;">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </div>
+        <h1 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 8px;">Cache Management</h1>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 24px;">
+            Clear local service worker caches and refresh the latest Ghana emergency directory records.
         </p>
+
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+            <button class="btn btn-primary" onclick="clearAllCaches()">Clear All Offline Caches</button>
+            <button class="btn btn-secondary" onclick="unregisterServiceWorker()">Unregister Service Worker</button>
+            <button class="btn btn-secondary" onclick="reloadPage()">Return to App</button>
+        </div>
+
+        <div id="status"></div>
     </div>
 
     <script>
@@ -70,7 +58,8 @@
 
         function showStatus(message, isError = false) {
             status.style.display = 'block';
-            status.style.background = isError ? 'rgba(239, 68, 68, 0.3)' : 'rgba(16, 185, 129, 0.3)';
+            status.style.background = isError ? 'var(--emergency-light)' : 'var(--primary-light)';
+            status.style.color = isError ? 'var(--emergency)' : 'var(--primary)';
             status.textContent = message;
         }
 
@@ -78,9 +67,9 @@
             try {
                 const cacheNames = await caches.keys();
                 await Promise.all(cacheNames.map(name => caches.delete(name)));
-                showStatus(`✅ Cleared ${cacheNames.length} cache(s) successfully!`);
+                showStatus(`Cleared ${cacheNames.length} cache store(s) successfully!`);
             } catch (error) {
-                showStatus('❌ Error clearing caches: ' + error.message, true);
+                showStatus('Error clearing caches: ' + error.message, true);
             }
         }
 
@@ -88,24 +77,14 @@
             try {
                 const registrations = await navigator.serviceWorker.getRegistrations();
                 await Promise.all(registrations.map(reg => reg.unregister()));
-                showStatus(`✅ Unregistered ${registrations.length} service worker(s)!`);
+                showStatus(`Unregistered ${registrations.length} service worker(s)!`);
             } catch (error) {
-                showStatus('❌ Error unregistering service worker: ' + error.message, true);
+                showStatus('Error unregistering: ' + error.message, true);
             }
         }
 
         function reloadPage() {
-            window.location.href = 'about.html';
-        }
-
-        // Auto-clear on load if requested
-        const urlParams = new URLSearchParams(window.location.search);
-        if (urlParams.get('auto') === 'true') {
-            clearAllCaches().then(() => {
-                setTimeout(() => {
-                    window.location.href = 'about.html';
-                }, 1000);
-            });
+            window.location.href = 'index.html';
         }
     </script>
 </body>

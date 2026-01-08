@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Customize your LifeLine experience">
-    <title>Settings - LifeLine</title>
+    <meta name="description" content="Customize your LifeLine experience - Dark mode, Ghana Heritage color themes, accessibility controls, and data storage tools.">
+    <meta name="theme-color" content="#059669">
+    <title>Settings & Preferences - LifeLine Ghana</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="assets/icon-192.png">
     <link rel="stylesheet" href="css/style.css">
@@ -12,17 +13,53 @@
     <link rel="stylesheet" href="css/mobile-native.css">
 </head>
 <body>
+    <!-- Ghana Emergency Top Quick SOS Bar -->
+    <div class="sos-topbar">
+        <div class="container">
+            <div class="sos-topbar-content">
+                <div class="sos-topbar-label">
+                    <span class="sos-live-indicator"></span>
+                    Ghana Priority Emergency
+                </div>
+                <div class="sos-quick-chips">
+                    <a href="tel:112" class="sos-chip sos-chip-primary" title="National Emergency Line">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        112 National
+                    </a>
+                    <a href="tel:193" class="sos-chip" title="National Ambulance Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        193 Ambulance
+                    </a>
+                    <a href="tel:192" class="sos-chip" title="Ghana National Fire Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                        192 Fire
+                    </a>
+                    <a href="tel:191" class="sos-chip" title="Ghana Police Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        191 Police
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-icon">🆘</span>
-                <span class="brand-text">LifeLine</span>
-            </div>
+            <a href="index.html" class="nav-brand">
+                <div class="brand-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="brand-text-group">
+                    <span class="brand-title">LifeLine</span>
+                    <span class="brand-tagline">Emergency Ghana</span>
+                </div>
+            </a>
+
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
+
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
@@ -36,205 +73,267 @@
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
         <section class="page-header">
             <div class="container">
-                <h1 class="page-title gradient-text">Settings</h1>
-                <p class="page-description">Customize your LifeLine experience</p>
+                <div class="page-header-content">
+                    <span class="section-eyebrow">Preferences</span>
+                    <h1 class="page-title">Settings & Accessibility</h1>
+                    <p class="page-subtitle">Configure theme aesthetics, high-contrast mode, typography sizing, text-to-speech, and offline cache storage.</p>
+                </div>
             </div>
         </section>
 
-        <section class="content-section">
-            <div class="container">
-                <div class="settings-grid">
-                    <div class="settings-card glass-card">
-                        <h2 class="settings-title">Appearance</h2>
-                        
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Dark Mode</span>
-                                <span class="setting-description">Toggle dark theme</span>
+        <section style="padding: var(--space-8) 0 var(--space-12);">
+            <div class="container container-narrow">
+                <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+                    
+                    <!-- Appearance Card -->
+                    <div class="card">
+                        <div class="section-header" style="margin-bottom: var(--space-4);">
+                            <div>
+                                <span class="section-eyebrow">Visual Interface</span>
+                                <h2 class="section-title" style="font-size: 1.25rem;">Appearance & Themes</h2>
                             </div>
-                            <label class="toggle-switch">
-                                <input type="checkbox" id="darkModeToggle">
-                                <span class="toggle-slider"></span>
-                            </label>
                         </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Color Theme</span>
-                                <span class="setting-description">Choose your preferred color scheme</span>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                            <!-- Dark Mode -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Dark Theme</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Optimized for nighttime and low-light environments</div>
+                                </div>
+                                <label style="position: relative; display: inline-block; width: 48px; height: 26px; cursor: pointer;">
+                                    <input type="checkbox" id="darkModeToggle" style="opacity: 0; width: 0; height: 0;">
+                                    <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--border); border-radius: 34px; transition: .3s;" class="slider-track"></span>
+                                </label>
                             </div>
-                            <select id="themeSelect" class="setting-select">
-                                <option value="blue">Ocean Blue</option>
-                                <option value="emerald">Emerald Green</option>
-                                <option value="violet">Violet Purple</option>
-                                <option value="rose">Rose Pink</option>
-                            </select>
-                        </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Font Size</span>
-                                <span class="setting-description">Adjust text size for better readability</span>
+                            <!-- Color Palette -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 8px;">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Color Scheme</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Choose your tailored visual accent palette</div>
+                                </div>
+                                <select id="themeSelect" class="form-input" style="width: auto; font-weight: 600;">
+                                    <option value="emerald">🇬🇭 Ghana Heritage (Emerald & Gold)</option>
+                                    <option value="blue">🌊 Ocean Blue</option>
+                                    <option value="violet">👑 Royal Purple</option>
+                                    <option value="rose">🌹 Crimson Rose</option>
+                                </select>
                             </div>
-                            <div class="font-size-controls">
-                                <button class="btn-icon" id="decreaseFontBtn">A-</button>
-                                <span class="font-size-value" id="fontSizeValue">Medium</span>
-                                <button class="btn-icon" id="increaseFontBtn">A+</button>
+
+                            <!-- Font Size -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; flex-wrap: wrap; gap: 8px;">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Typographic Scale</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);" id="fontSizeValue">Standard (16px)</div>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 8px;">
+                                    <button class="btn btn-secondary" id="decreaseFontBtn" style="padding: 6px 14px; font-weight: 700;">A-</button>
+                                    <button class="btn btn-secondary" id="increaseFontBtn" style="padding: 6px 14px; font-weight: 700;">A+</button>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="settings-card glass-card">
-                        <h2 class="settings-title">Accessibility</h2>
-                        
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Reduce Motion</span>
-                                <span class="setting-description">Minimize animations and transitions</span>
+                    <!-- Accessibility Card -->
+                    <div class="card">
+                        <div class="section-header" style="margin-bottom: var(--space-4);">
+                            <div>
+                                <span class="section-eyebrow">Inclusivity</span>
+                                <h2 class="section-title" style="font-size: 1.25rem;">Accessibility Features</h2>
                             </div>
-                            <label class="toggle-switch">
-                                <input type="checkbox" id="reduceMotionToggle">
-                                <span class="toggle-slider"></span>
-                            </label>
                         </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">High Contrast</span>
-                                <span class="setting-description">Increase contrast for better visibility</span>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                            <!-- High Contrast -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">High Contrast Mode</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">High contrast borders and deep text contrast for visual clarity</div>
+                                </div>
+                                <label style="position: relative; display: inline-block; width: 48px; height: 26px; cursor: pointer;">
+                                    <input type="checkbox" id="highContrastToggle" style="opacity: 0; width: 0; height: 0;">
+                                    <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--border); border-radius: 34px; transition: .3s;" class="slider-track"></span>
+                                </label>
                             </div>
-                            <label class="toggle-switch">
-                                <input type="checkbox" id="highContrastToggle">
-                                <span class="toggle-slider"></span>
-                            </label>
-                        </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Text-to-Speech</span>
-                                <span class="setting-description">Enable voice reading for guides</span>
+                            <!-- Reduce Motion -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Reduce Motion</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Disable transitions and floating animations</div>
+                                </div>
+                                <label style="position: relative; display: inline-block; width: 48px; height: 26px; cursor: pointer;">
+                                    <input type="checkbox" id="reduceMotionToggle" style="opacity: 0; width: 0; height: 0;">
+                                    <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--border); border-radius: 34px; transition: .3s;" class="slider-track"></span>
+                                </label>
                             </div>
-                            <label class="toggle-switch">
-                                <input type="checkbox" id="ttsToggle" checked>
-                                <span class="toggle-slider"></span>
-                            </label>
+
+                            <!-- Text to Speech -->
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0;">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Voice Read-Aloud (Text-to-Speech)</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Enable voice reading assistant for first aid guides</div>
+                                </div>
+                                <label style="position: relative; display: inline-block; width: 48px; height: 26px; cursor: pointer;">
+                                    <input type="checkbox" id="ttsToggle" checked style="opacity: 0; width: 0; height: 0;">
+                                    <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--border); border-radius: 34px; transition: .3s;" class="slider-track"></span>
+                                </label>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="settings-card glass-card">
-                        <h2 class="settings-title">Data & Storage</h2>
-                        
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Storage Used</span>
-                                <span class="setting-description" id="storageInfo">Calculating...</span>
+                    <!-- Storage & Cache Card -->
+                    <div class="card">
+                        <div class="section-header" style="margin-bottom: var(--space-4);">
+                            <div>
+                                <span class="section-eyebrow">Device Memory</span>
+                                <h2 class="section-title" style="font-size: 1.25rem;">Data & Offline Cache</h2>
                             </div>
                         </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Clear Cache</span>
-                                <span class="setting-description">Remove temporary files</span>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border);">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Local Storage Used</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);" id="storageInfo">Calculating usage...</div>
+                                </div>
                             </div>
-                            <button class="btn btn-secondary" id="clearCacheBtn">Clear</button>
-                        </div>
 
-                        <div class="setting-item">
-                            <div class="setting-info">
-                                <span class="setting-label">Reset All Data</span>
-                                <span class="setting-description">Delete all saved contacts and notes</span>
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 8px;">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem;">Clear Service Worker Cache</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Reload cached scripts and Ghana directory updates</div>
+                                </div>
+                                <button class="btn btn-secondary" id="clearCacheBtn" style="padding: 8px 16px; font-size: 0.875rem;">
+                                    Clear Cache
+                                </button>
                             </div>
-                            <button class="btn btn-danger" id="resetDataBtn">Reset</button>
+
+                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; flex-wrap: wrap; gap: 8px;">
+                                <div>
+                                    <div style="font-weight: 700; font-size: 0.9375rem; color: var(--emergency);">Reset All Saved Data</div>
+                                    <div style="font-size: 0.8125rem; color: var(--text-secondary);">Erase custom emergency contacts, checklist states, and notes</div>
+                                </div>
+                                <button class="btn btn-danger" id="resetDataBtn" style="padding: 8px 16px; font-size: 0.875rem;">
+                                    Reset Storage
+                                </button>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="settings-card glass-card">
-                        <h2 class="settings-title">About App</h2>
-                        
-                        <div class="app-info">
-                            <div class="info-item">
-                                <span class="info-label">Version</span>
-                                <span class="info-value">1.0.0</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Last Updated</span>
-                                <span class="info-value">November 2025</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Developer</span>
-                                <span class="info-value">Muhammad Kamaldeen</span>
-                            </div>
-                        </div>
-
-                        <div class="app-actions">
-                            <a href="about.html" class="btn btn-primary">About Developer</a>
-                            <a href="https://github.com/nyeya" target="_blank" class="btn btn-secondary">GitHub</a>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="brand-icon">🆘</span>
-                    <span class="brand-text">LifeLine</span>
+            <div class="footer-bottom">
+                <div class="footer-flag-badge">
+                    <span>🇬🇭</span> LifeLine Ghana &bull; Enterprise Reliability
                 </div>
-                <p class="footer-text">Built with ❤️ for communities in need</p>
+                <div>
+                    &copy; <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen.
+                </div>
             </div>
         </div>
     </footer>
 
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Home</span>
+        </a>
+        <a href="emergency.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Contacts</span>
+        </a>
+        <button class="mobile-nav-sos" data-action="open-sos" aria-label="Quick Emergency SOS">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </button>
+        <a href="guides.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>First Aid</span>
+        </a>
+        <a href="settings.html" class="mobile-nav-item active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+        </a>
+    </nav>
+
+    <!-- Core Scripts -->
     <script src="js/storage.js"></script>
     <script src="js/theme.js"></script>
     <script src="js/ui.js"></script>
     <script>
-        // Settings page specific functionality
         document.addEventListener('DOMContentLoaded', () => {
             const settings = StorageManager.getSettings();
             
-            // Initialize all settings controls
-            document.getElementById('darkModeToggle').checked = settings.darkMode;
-            document.getElementById('themeSelect').value = settings.theme;
-            document.getElementById('reduceMotionToggle').checked = settings.reduceMotion;
-            document.getElementById('highContrastToggle').checked = settings.highContrast;
-            document.getElementById('ttsToggle').checked = settings.textToSpeech;
-            
-            // Update font size display
-            const fontSizes = ['Small', 'Medium', 'Large', 'Extra Large'];
-            document.getElementById('fontSizeValue').textContent = fontSizes[settings.fontSize];
-            
-            // Calculate storage usage
-            const storageSize = new Blob([JSON.stringify(localStorage)]).size;
-            document.getElementById('storageInfo').textContent = `${(storageSize / 1024).toFixed(2)} KB used`;
-            
-            // Clear cache button
-            document.getElementById('clearCacheBtn').addEventListener('click', () => {
-                if (confirm('Clear cached data? This will not delete your saved contacts or notes.')) {
+            // Sync form controls
+            if (document.getElementById('darkModeToggle')) {
+                document.getElementById('darkModeToggle').checked = !!settings.darkMode;
+            }
+            if (document.getElementById('themeSelect')) {
+                document.getElementById('themeSelect').value = settings.theme || 'emerald';
+            }
+            if (document.getElementById('reduceMotionToggle')) {
+                document.getElementById('reduceMotionToggle').checked = !!settings.reduceMotion;
+            }
+            if (document.getElementById('highContrastToggle')) {
+                document.getElementById('highContrastToggle').checked = !!settings.highContrast;
+            }
+            if (document.getElementById('ttsToggle')) {
+                document.getElementById('ttsToggle').checked = settings.textToSpeech !== false;
+            }
+
+            // Sync toggle background states
+            const syncToggles = () => {
+                document.querySelectorAll('input[type="checkbox"]').forEach(input => {
+                    const track = input.nextElementSibling;
+                    if (track && track.classList.contains('slider-track')) {
+                        track.style.backgroundColor = input.checked ? 'var(--primary)' : 'var(--border)';
+                    }
+                });
+            };
+
+            syncToggles();
+            document.querySelectorAll('input[type="checkbox"]').forEach(input => {
+                input.addEventListener('change', syncToggles);
+            });
+
+            // Storage Calculation
+            const storageInfo = document.getElementById('storageInfo');
+            if (storageInfo) {
+                const totalBytes = new Blob([JSON.stringify(localStorage)]).size;
+                storageInfo.textContent = `${(totalBytes / 1024).toFixed(2)} KB utilized in browser cache`;
+            }
+
+            // Clear Cache
+            document.getElementById('clearCacheBtn')?.addEventListener('click', () => {
+                UIManager.confirm('Clear temporary service worker cache? Your saved notes will be preserved.', () => {
                     if ('caches' in window) {
                         caches.keys().then(names => {
                             names.forEach(name => caches.delete(name));
                         });
                     }
-                    alert('Cache cleared successfully!');
-                }
+                    UIManager.showToast('Application cache refreshed!', 'success');
+                });
             });
-            
-            // Reset data button
-            document.getElementById('resetDataBtn').addEventListener('click', () => {
-                if (confirm('Are you sure? This will delete all your custom contacts, saved guides, and notes. This action cannot be undone.')) {
-                    if (confirm('Final confirmation: Delete all data?')) {
-                        localStorage.clear();
-                        alert('All data has been reset. The page will now reload.');
-                        window.location.reload();
-                    }
-                }
+
+            // Reset Data
+            document.getElementById('resetDataBtn')?.addEventListener('click', () => {
+                UIManager.confirm('PERMANENT ACTION: Delete all custom contacts and emergency notes?', () => {
+                    StorageManager.clearAll();
+                    UIManager.showToast('All stored records cleared. Reloading...', 'info');
+                    setTimeout(() => window.location.reload(), 800);
+                });
             });
         });
     </script>
