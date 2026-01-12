@@ -3,27 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About LifeLine and the developer Muhammad Kamaldeen">
-    <title>About - LifeLine</title>
+    <meta name="description" content="About LifeLine Ghana and Software Engineer Muhammad Kamaldeen - Building open-source technology for community emergency response in Ghana.">
+    <meta name="theme-color" content="#059669">
+    <title>About - LifeLine Ghana</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="assets/icon-192.png">
-    <link rel="stylesheet" href="css/style.css?v=1.1.0">
-    <link rel="stylesheet" href="css/animations.css?v=1.1.0">
-    <link rel="stylesheet" href="css/about.css?v=1.1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/mobile-native.css">
 </head>
 <body>
+    <!-- Ghana Emergency Top Quick SOS Bar -->
+    <div class="sos-topbar">
+        <div class="container">
+            <div class="sos-topbar-content">
+                <div class="sos-topbar-label">
+                    <span class="sos-live-indicator"></span>
+                    Ghana Priority Emergency
+                </div>
+                <div class="sos-quick-chips">
+                    <a href="tel:112" class="sos-chip sos-chip-primary" title="National Emergency Line">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        112 National
+                    </a>
+                    <a href="tel:193" class="sos-chip" title="National Ambulance Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        193 Ambulance
+                    </a>
+                    <a href="tel:192" class="sos-chip" title="Ghana National Fire Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                        192 Fire
+                    </a>
+                    <a href="tel:191" class="sos-chip" title="Ghana Police Service">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        191 Police
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-icon">🆘</span>
-                <span class="brand-text">LifeLine</span>
-            </div>
+            <a href="index.html" class="nav-brand">
+                <div class="brand-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="brand-text-group">
+                    <span class="brand-title">LifeLine</span>
+                    <span class="brand-tagline">Emergency Ghana</span>
+                </div>
+            </a>
+
             <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
+
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="emergency.html" class="nav-link">Emergency Contacts</a></li>
@@ -37,212 +74,179 @@
         </div>
     </nav>
 
+    <!-- Main Content -->
     <main class="main-content">
-        <section class="about-hero gradient-bg-animated" style="padding-bottom: 0;">
-            <div class="particles-container"></div>
-            <div class="container" style="position: relative; z-index: 1;padding-bottom: 20px;">
-                <div class="about-header glass-card fade-in" style="margin-bottom: 20px;">
-                    <div class="about-icon">👨‍💻</div>
-                    <h1 class="about-title glow-text" style="color: white;">About LifeLine</h1>
-                    <p class="about-subtitle" style="color: rgba(255,255,255,0.9);">Building technology that saves lives and empowers communities</p>
+        <!-- Developer Profile Hero -->
+        <section class="about-hero-section">
+            <div class="container">
+                <div class="developer-card-wrapper fade-in">
+                    <div class="developer-avatar-container">
+                        <div class="developer-avatar">MK</div>
+                        <div class="developer-avatar-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                    </div>
+                    <h1 class="developer-name">Muhammad Kamaldeen</h1>
+                    <div class="developer-role">Software Engineer & Computer Science Graduate</div>
+                    <div class="developer-location">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Tamale, Northern Region, Ghana
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="content-section">
-            <div class="container">
-                <div class="about-content">
-                    <div class="about-section glass-card fade-in-up">
-                        <h2 class="section-heading">The Mission</h2>
-                        <p class="section-text">
-                            LifeLine was created to bridge the gap between emergency situations and critical information. 
-                            In moments of crisis, every second counts. This application provides instant access to emergency 
-                            contacts, nearby services, and life-saving first aid instructions—all without requiring an 
-                            internet connection once loaded.
+        <!-- Main Narrative Content -->
+        <section style="padding: var(--space-8) 0 var(--space-12);">
+            <div class="container container-narrow">
+                
+                <!-- Impact Metrics Ribbon -->
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <span class="metric-num">100%</span>
+                        <span class="metric-label">Offline Ready</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-num">16</span>
+                        <span class="metric-label">Ghana Regions</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-num">0s</span>
+                        <span class="metric-label">Server Latency</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-num">MIT</span>
+                        <span class="metric-label">Open Source</span>
+                    </div>
+                </div>
+
+                <!-- Story 1: The Mission -->
+                <div class="story-card">
+                    <h2 class="story-heading">
+                        <div class="story-heading-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        The LifeLine Ghana Mission
+                    </h2>
+                    <div class="story-body">
+                        <p>
+                            In emergency medical crises, traffic trauma on national highways, sudden fire outbreaks, or flash floods, seconds make the difference between survival and tragedy. In many parts of Ghana—from dense urban centers to rural communities—unreliable mobile network connectivity often creates catastrophic delays when trying to reach dispatch services or access vital first aid procedures.
                         </p>
-                        <p class="section-text">
-                            Built with communities in mind, LifeLine ensures that essential emergency resources are always 
-                            at your fingertips, whether you're in urban centers or remote areas with limited connectivity.
+                        <p>
+                            <strong>LifeLine was engineered with zero-dependency offline resilience</strong> to eliminate that barrier. Once loaded in any modern web browser, every priority emergency contact, verified healthcare facility, first aid protocol, CPR metronome, and disaster checklist is permanently cached on the device, remaining completely functional without internet access.
                         </p>
                     </div>
+                </div>
 
-                    <div class="about-section glass-card fade-in-up">
-                        <h2 class="section-heading">Why I Built LifeLine</h2>
-                        <p class="section-text">
-                            Growing up in Tamale, Northern Region of Ghana, I witnessed firsthand how access to timely 
-                            information during emergencies can make the difference between life and death. Many communities 
-                            lack quick access to emergency contacts, nearby medical facilities, or basic first aid knowledge.
-                        </p>
-                        <p class="section-text">
-                            This project represents my commitment to using technology as a force for good—creating tools 
-                            that are accessible, practical, and genuinely helpful to people in need. LifeLine is my 
-                            contribution to making emergency response more accessible to everyone.
-                        </p>
-                    </div>
-
-                    <div class="about-section glass-card fade-in-up">
-                        <h2 class="section-heading">About the Developer</h2>
-                        
-                        <!-- 3D Interactive Profile Card -->
-                        <div class="profile-card-3d">
-                            <div class="profile-card-inner glass-card" style="padding: var(--spacing-2xl);">
-                                <div class="profile-avatar-wrapper">
-                                    <div class="avatar-ring"></div>
-                                    <div class="profile-avatar">MK</div>
-                                </div>
-                                <h3 class="profile-name" style="font-size: 1.75rem; margin-bottom: var(--spacing-sm); text-align: center;">Muhammad Kamaldeen</h3>
-                                <p class="profile-title" style="text-align: center; color: var(--primary); font-weight: 600; margin-bottom: var(--spacing-xl);">Computer Scientist & Web Developer</p>
-                                
-                                <div class="profile-details">
-                                    <div class="detail-item">
-                                        <span class="detail-icon">📍</span>
-                                        <span class="detail-text">Tamale, Northern Region, Ghana</span>
-                                    </div>
-                                    <div class="detail-item">
-                                        <span class="detail-icon">🎓</span>
-                                        <span class="detail-text">BSc. Computer Science Student</span>
-                                    </div>
-                                    <div class="detail-item">
-                                        <span class="detail-icon">🏫</span>
-                                        <span class="detail-text">C.K. Tedam University of Technology and Applied Sciences</span>
-                                    </div>
-                                    <div class="detail-item">
-                                        <span class="detail-icon">💼</span>
-                                        <span class="detail-text">Web Developer, Data Scientist, Python Developer</span>
-                                    </div>
-                                </div>
-                            </div>
+                <!-- Story 2: Background -->
+                <div class="story-card">
+                    <h2 class="story-heading">
+                        <div class="story-heading-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                         </div>
-
-                        <!-- Animated Statistics -->
-                        <div class="stats-grid">
-                            <div class="stat-box">
-                                <span class="stat-number" data-target="4" data-suffix="+">0+</span>
-                                <span class="stat-label">Years Coding</span>
-                            </div>
-                            <div class="stat-box">
-                                <span class="stat-number" data-target="15" data-suffix="+">0+</span>
-                                <span class="stat-label">Projects Built</span>
-                            </div>
-                            <div class="stat-box">
-                                <span class="stat-number" data-target="24">0</span>
-                                <span class="stat-label">Hours available</span>
-                            </div>
-                            <div class="stat-box">
-                                <span class="stat-number" data-target="100" data-suffix="%">0%</span>
-                                <span class="stat-label">Dedication</span>
-                            </div>
-                        </div>
-
-                        <!-- Bio Section -->
-                        <div class="profile-bio" style="margin-top: var(--spacing-2xl);">
-                            <p class="bio-text" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--spacing-md);">
-                                I am a final-year Computer Science student with a deep passion for data science, 
-                                machine learning, and web development. My journey in technology has been driven by 
-                                a desire to create meaningful solutions that address real-world problems.
-                            </p>
-                            <p class="bio-text" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--spacing-md);">
-                                Throughout my academic career, I've gained hands-on experience through internships 
-                                at Tamale West Hospital, Tamale College of Education, and IT support at SpringFields 
-                                Academy. These experiences have shaped my understanding of how technology can transform 
-                                healthcare, education, and community services.
-                            </p>
-                            <p class="bio-text" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--spacing-md);">
-                                I am deeply motivated by my family—my wife, children, and the cherished memory of my 
-                                grandmother, whose values and wisdom continue to guide me. My goal is to become one of 
-                                the best in my field, not just for personal achievement, but to create opportunities 
-                                and solutions that uplift others.
-                            </p>
-                            <p class="bio-text" style="color: var(--text-secondary); line-height: 1.8;">
-                                As a low-key and hardworking individual, I believe in letting my work speak for itself. 
-                                I'm committed to continuous learning, staying updated with emerging technologies, and 
-                                building tools that make a genuine difference in people's lives.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="about-section glass-card fade-in-up">
-                        <h2 class="section-heading">Open Source Philosophy</h2>
-                        <p class="section-text">
-                            LifeLine is an open-source project built with transparency and community collaboration in mind. 
-                            I believe that life-saving tools should be accessible to everyone, and that includes the code 
-                            that powers them.
+                        Engineering Leadership
+                    </h2>
+                    <div class="story-body">
+                        <p>
+                            Muhammad Kamaldeen is a Software Engineer and Computer Science graduate from C.K. Tedam University of Technology and Applied Sciences, based in Tamale, Northern Ghana. With a track record of architecting high-performance web systems, resilient offline-first platforms, and data-driven solutions, he focuses on engineering practical digital infrastructure for societal impact.
                         </p>
-                        <p class="section-text">
-                            By making this project open source, I hope to inspire other developers to contribute, adapt, 
-                            and improve upon this foundation. Whether you want to add features, translate content, or 
-                            customize it for your local community, you're welcome to do so.
+                        <p>
+                            LifeLine stands as an open-source civic technology initiative dedicated to Ghanaian families, first responders, and community organizations striving to make emergency preparedness universal, accessible, and instantaneous.
                         </p>
-                        <div class="cta-buttons">
-                            <a href="https://github.com/nyeya" target="_blank" class="btn btn-primary">
-                                <span>🔗</span> View on GitHub
-                            </a>
-                            <a href="https://github.com/nyeya" target="_blank" class="btn btn-secondary">
-                                <span>⭐</span> Star the Project
-                            </a>
-                        </div>
-                    </div>
 
-                    <!-- Inspirational Quote -->
-                    <div class="quote-section">
-                        <div class="quote-text">
-                            "Technology is best when it brings people together and solves real problems. 
-                            My mission is to create tools that make a genuine difference in people's lives."
-                        </div>
-                        <div class="quote-author">— Muhammad Kamaldeen</div>
-                    </div>
-
-                    <!-- Interactive Contact Cards -->
-                    <div class="about-section glass-card fade-in-up">
-                        <h2 class="section-heading">Get in Touch</h2>
-                        <p class="section-text" style="text-align: center; margin-bottom: var(--spacing-xl);">
-                            I'm always open to feedback, collaboration opportunities, and discussions about technology 
-                            and its potential to create positive change. Feel free to reach out!
-                        </p>
-                        <div class="contact-cards">
-                            <div class="contact-card-interactive">
-                                <div class="contact-icon-large">🌐</div>
-                                <div class="contact-label">GitHub</div>
-                                <div class="contact-value">@nyeya</div>
+                        <div style="margin-top: 24px;">
+                            <div style="font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px;">
+                                Core Technical Expertise & Stack
                             </div>
-                            <div class="contact-card-interactive">
-                                <div class="contact-icon-large">💼</div>
-                                <div class="contact-label">LinkedIn</div>
-                                <div class="contact-value">Connect with me</div>
-                            </div>
-                            <div class="contact-card-interactive">
-                                <div class="contact-icon-large">📧</div>
-                                <div class="contact-label">Email</div>
-                                <div class="contact-value">Open to collaboration</div>
-                            </div>
-                            <div class="contact-card-interactive">
-                                <div class="contact-icon-large">🚀</div>
-                                <div class="contact-label">Projects</div>
-                                <div class="contact-value">View my portfolio</div>
+                            <div class="skills-badge-list">
+                                <span class="tech-tag">⚡ Full-Stack Web Engineering</span>
+                                <span class="tech-tag">🌐 Offline-First PWA Systems</span>
+                                <span class="tech-tag">🎨 Modern UI/UX Architecture</span>
+                                <span class="tech-tag">📊 Data Science & Machine Learning</span>
+                                <span class="tech-tag">💾 Distributed Client Storage & Caching</span>
+                                <span class="tech-tag">📍 Spatial Geolocation & Routing APIs</span>
+                                <span class="tech-tag">🔊 Web Speech & Real-Time Audio APIs</span>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Connect Options -->
+                <div class="story-card">
+                    <h2 class="story-heading">
+                        <div class="story-heading-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                        </div>
+                        Get in Touch & Collaborate
+                    </h2>
+                    <div class="story-body">
+                        <p>
+                            LifeLine is fully open-source. Contributions, localized translations into Twi, Dagbani, Ewe, Hausa, Ga, and suggestions for additional emergency centers are warmly welcomed.
+                        </p>
+                        <div class="connect-grid">
+                            <a href="https://github.com/nyeya" target="_blank" rel="noopener" class="connect-card">
+                                <div class="connect-icon-box">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </div>
+                                <div class="connect-title">GitHub Profile</div>
+                                <div class="connect-subtitle">@nyeya</div>
+                            </a>
+
+                            <a href="https://github.com/nyeya/LifeLine" target="_blank" rel="noopener" class="connect-card">
+                                <div class="connect-icon-box">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <div class="connect-title">Repository</div>
+                                <div class="connect-subtitle">Star on GitHub</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="brand-icon">🆘</span>
-                    <span class="brand-text">LifeLine</span>
+            <div class="footer-bottom">
+                <div class="footer-flag-badge">
+                    <span>🇬🇭</span> LifeLine Ghana &bull; Open Source for Public Good
                 </div>
-                <p class="footer-text">Built with ❤️ for communities in need</p>
-                <p class="footer-text">© <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen. Open Source Project.</p>
+                <div>
+                    &copy; <script>document.write(new Date().getFullYear());</script> Muhammad Kamaldeen.
+                </div>
             </div>
         </div>
     </footer>
 
-    <script src="js/storage.js?v=1.1.0"></script>
-    <script src="js/theme.js?v=1.1.0"></script>
-    <script src="js/ui.js?v=1.1.0"></script>
-    <script src="js/about.js?v=1.1.0"></script>
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Home</span>
+        </a>
+        <a href="emergency.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Contacts</span>
+        </a>
+        <button class="mobile-nav-sos" data-action="open-sos" aria-label="Quick Emergency SOS">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </button>
+        <a href="guides.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>First Aid</span>
+        </a>
+        <a href="settings.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Settings</span>
+        </a>
+    </nav>
+
+    <!-- Core Scripts -->
+    <script src="js/storage.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/ui.js"></script>
 </body>
 </html>

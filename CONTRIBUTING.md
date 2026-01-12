@@ -1,6 +1,6 @@
-# Contributing to LifeLine
+# Contributing to LifeLine Ghana
 
-Thank you for considering contributing to LifeLine! This document provides guidelines and instructions for contributing to this project.
+Thank you for contributing to LifeLine Ghana! This document provides technical guidelines for contributing to this project.
 
 ## How Can I Contribute?
 
@@ -12,17 +12,16 @@ Before creating bug reports, please check existing issues to avoid duplicates. W
 - Steps to reproduce the issue
 - Expected behavior vs actual behavior
 - Screenshots if applicable
-- Browser and version information
-- Any error messages from the console
+- Browser and device version information
+- Any error messages from the browser console
 
 ### Suggesting Enhancements
 
 Enhancement suggestions are welcome! Please provide:
 
 - Clear description of the enhancement
-- Why this enhancement would be useful
-- Examples of how it would work
-- Any potential drawbacks or considerations
+- Why this enhancement is beneficial for emergency response in Ghana
+- Examples or workflow of how it would work
 
 ### Code Contributions
 
@@ -36,15 +35,15 @@ Enhancement suggestions are welcome! Please provide:
    ```
 
 3. **Make Your Changes**
-   - Write clean, readable code
-   - Follow the existing code style
-   - Add comments where necessary
-   - Test your changes thoroughly
+   - Write clean, modern ES6+ vanilla JavaScript
+   - Follow the CSS design token system (`css/style.css`)
+   - Maintain 100% offline PWA compatibility
+   - Test your changes thoroughly across desktop and mobile
 
 4. **Commit Your Changes**
    ```bash
    git add .
-   git commit -m "Add feature: brief description"
+   git commit -m "feat(directory): add new Ashanti emergency clinics"
    ```
 
 5. **Push to Your Fork**
@@ -53,161 +52,85 @@ Enhancement suggestions are welcome! Please provide:
    ```
 
 6. **Create a Pull Request**
-   - Go to the original repository
-   - Click "New Pull Request"
-   - Select your fork and branch
-   - Provide a clear description of your changes
+   - Go to the original repository and click "New Pull Request"
+   - Provide a clear, detailed description of your changes
 
-## Code Style Guidelines
+---
 
-### HTML
-- Use semantic HTML5 elements
-- Maintain proper indentation (2 spaces)
-- Include alt text for images
-- Use meaningful class names
+## Technical Data Architecture
 
-### CSS
-- Use CSS custom properties for theming
-- Follow BEM-like naming conventions
-- Keep selectors specific but not overly complex
-- Group related properties together
+LifeLine stores all core datasets in localized JSON format under `data/`:
 
-### JavaScript
-- Use ES6+ features where appropriate
-- Write descriptive variable and function names
-- Add comments for complex logic
-- Handle errors gracefully
-- Avoid global variables
-
-### Commit Messages
-- Use present tense ("Add feature" not "Added feature")
-- Keep first line under 50 characters
-- Provide detailed description if needed
-- Reference issues when applicable
-
-## Priority Areas for Contribution
-
-### High Priority
-- Adding emergency contacts for other countries
-- Translating content to local languages
-- Improving accessibility features
-- Mobile responsiveness enhancements
-- Bug fixes
-
-### Medium Priority
-- Additional first aid guides
-- More disaster preparedness content
-- UI/UX improvements
-- Performance optimizations
-- Documentation improvements
-
-### Low Priority
-- New features
-- Design enhancements
-- Code refactoring
-- Additional customization options
-
-## Testing Your Changes
-
-Before submitting a pull request:
-
-1. Test in multiple browsers (Chrome, Firefox, Safari, Edge)
-2. Test on mobile devices or using browser dev tools
-3. Test offline functionality
-4. Verify all links and buttons work
-5. Check console for errors
-6. Test with different settings (dark mode, font sizes, etc.)
-
-## Adding New Emergency Contacts
-
-To add contacts for a new region:
-
-1. Open `js/emergency.js`
-2. Add contacts to the `DEFAULT_CONTACTS` array
-3. Follow the existing format:
-```javascript
+### 1. Adding Emergency Contacts (`data/contacts.json`)
+```json
 {
-    id: 'unique-id',
-    name: 'Service Name',
-    phone: 'Phone Number',
-    category: 'emergency|medical|utility|other',
-    description: 'Brief description',
-    custom: false
+  "id": "tth_accident",
+  "name": "Tamale Teaching Hospital (Accident & Emergency)",
+  "phone": "0372022545",
+  "category": "medical",
+  "region": "northern",
+  "description": "24/7 Major Trauma & Referral Center, Hospital Road, Tamale.",
+  "custom": false
 }
 ```
 
-## Adding New Service Locations
-
-To add service locations:
-
-1. Open `js/geo.js`
-2. Add locations to the `SERVICE_LOCATIONS` array
-3. Include accurate coordinates:
-```javascript
+### 2. Adding Emergency Facilities (`data/services.json`)
+```json
 {
-    id: 'unique-id',
-    name: 'Location Name',
-    type: 'hospital|police|pharmacy',
-    address: 'Full Address',
-    lat: latitude,
-    lng: longitude,
-    phone: 'Phone Number'
+  "id": "tth",
+  "name": "Tamale Teaching Hospital (TTH)",
+  "type": "hospital",
+  "region": "northern",
+  "address": "Hospital Road, Tamale, Northern Region",
+  "lat": 9.4034,
+  "lng": -0.8424,
+  "phone": "0372022545"
 }
 ```
 
-## Adding New First Aid Guides
-
-To add a new guide:
-
-1. Open `js/guides.js`
-2. Add to the `FIRST_AID_GUIDES` array
-3. Follow this structure:
-```javascript
+### 3. Adding First Aid Protocols (`data/guides.json`)
+```json
 {
-    id: 'unique-id',
-    title: 'Guide Title',
-    icon: '🏥',
-    description: 'Brief description',
-    steps: [
-        {
-            title: 'Step Title',
-            description: 'Detailed instructions'
-        }
-    ]
+  "id": "cpr",
+  "title": "Cardiopulmonary Resuscitation (CPR)",
+  "category": "critical",
+  "icon": "heart",
+  "description": "Life-saving procedure for cardiac arrest.",
+  "steps": [
+    {
+      "title": "Check Responsiveness & Breathing",
+      "description": "Tap shoulders firmly and shout..."
+    }
+  ]
 }
 ```
 
-## Translation Guidelines
+### 4. Adding Disaster Checklists (`data/disasters.json`)
+```json
+{
+  "id": "ghana-floods",
+  "title": "Ghana Urban Flash Floods",
+  "severity": "High Annual Risk (June - July)",
+  "sections": [
+    {
+      "title": "Pre-Flood Readiness (Dry Season / Early Rains)",
+      "content": [
+        "Clear gutters and private drainage channels...",
+        "Store vital documents in waterproof pouches..."
+      ]
+    }
+  ]
+}
+```
 
-When translating content:
+---
 
-1. Maintain the same HTML structure
-2. Translate all user-facing text
-3. Keep technical terms consistent
-4. Test that UI elements fit properly
-5. Update the README with language support info
+## Local Translations
 
-## Questions?
+Community contributions for localized Ghanaian language translations (Twi, Dagbani, Ewe, Hausa, Ga) are especially encouraged.
 
-If you have questions about contributing:
+---
 
-- Open an issue with the "question" label
-- Check existing documentation
-- Review closed issues for similar questions
+## 👨‍💻 Maintainer
 
-## Code of Conduct
-
-- Be respectful and inclusive
-- Welcome newcomers
-- Focus on constructive feedback
-- Help others learn and grow
-- Prioritize the community's needs
-
-## Recognition
-
-Contributors will be recognized in:
-- The project README
-- Release notes
-- GitHub contributors page
-
-Thank you for helping make LifeLine better for everyone!
+- **Muhammad Kamaldeen** ([@nyeya](https://github.com/nyeya)) — Software Engineer & Computer Science Graduate, Tamale, Ghana.
